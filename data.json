@@ -1,7 +1,7 @@
 {
   "slug": "middenmeer",
   "repo_dir": "",
-  "registry_count": 1599,
+  "registry_count": 1563,
   "org": {
     "id": "org:middenmeer",
     "name": "Microsoft Middenmeer Data Center",
@@ -61,12 +61,13 @@
       }
     ],
     "sensitivity_policy": "public_only",
+    "language": "nl",
     "door": {
       "token": "8D9MjrWFanmcCft_j-2_KyFY"
     },
     "updated_at": "2026-12-20T20:35:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>@media(prefers-reduced-motion:no-preference){svg[data-forma] > g{animation:spawn .56s cubic-bezier(.36,.05,.16,1) both}}@keyframes spawn{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(125% at 50% 50%)}}</style><g style=\"animation-delay:0ms\"><path d=\"M2 1H5v1H2ZM8 1H11v1H8Z\"/></g><g style=\"animation-delay:45ms\"><path d=\"M1 2H5v1H1ZM7 2H11v1H7Z\"/></g><g style=\"animation-delay:90ms\"><path d=\"M1 3H5v1H1ZM7 3H11v1H7Z\"/></g><g style=\"animation-delay:135ms\"><path d=\"M1 4H5v1H1ZM7 4H11v1H7Z\"/></g><g style=\"animation-delay:180ms\"><path d=\"M1 5H5v1H1ZM7 5H11v1H7Z\"/></g><g style=\"animation-delay:225ms\"><path d=\"M1 6H5v1H1ZM7 6H11v1H7Z\"/></g><g style=\"animation-delay:270ms\"><path d=\"M4 8H11v1H4Z\"/></g><g style=\"animation-delay:315ms\"><path d=\"M2 9H11v1H2Z\"/></g><g style=\"animation-delay:360ms\"><path d=\"M1 10H11v1H1Z\"/></g></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n\n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n\n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"2.5\" cy=\"6\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"2.5 6\" style=\"--x:25%;--y:50%;animation-delay:0ms\" d=\"M0 2L2 0H5V7H0Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"9.5\" cy=\"6\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"9.5 6\" style=\"--x:75%;--y:50%;animation-delay:85ms\" d=\"M7 2L9 0H12V7H7Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"11\" cy=\"11\" r=\".32\" opacity=\"0\" style=\"animation-delay:170ms\"/><path data-seed=\"11 11\" style=\"--x:85.71428571428571%;--y:85.71428571428571%;animation-delay:170ms\" d=\"M0 12L3 9H12V12Z\"/></g></svg>",
   "translations": {
     "nl": {
       "Microsoft Middenmeer Data Center": "Microsoft Middenmeer Datacenter",
@@ -422,71 +423,49 @@
       "Sets thermal and 800V DC power envelopes for high-density Azure AI training.": "Stelt de thermische en 800V DC-vermogensgrenzen voor AI-training met hoge dichtheid op Azure.",
       "Requires higher-density power distribution and 800V DC switchgear.": "Vereist stroomverdeling met hogere dichtheid en 800V DC-schakelinstallaties.",
       "Advanced Semiconductor Packaging (CoWoS, Foveros)": "Geavanceerde halfgeleiderverpakking (CoWoS, Foveros)",
-      "TSMC's CoWoS and Intel's Foveros 3D packaging technologies stack chiplets and high-bandwidth memory into integrated packages, becoming the key bottleneck in AI chip supply, while CHIPS Act funds dedicated US packaging facilities": "De 3D-verpakkingstechnologieën CoWoS van TSMC en Foveros van Intel stapelen chiplets en geheugen met hoge bandbreedte tot geïntegreerde pakketten en worden het belangrijkste knelpunt in de levering van AI-chips, terwijl gelden uit de CHIPS Act speciale Amerikaanse verpakkingsfabrieken financieren",
       "Transition from air + conditional evaporative cooling toward closed-loop zero-evaporation direct-to-chip liquid cooling.": "Overgang van lucht- met aanvullende verdampingskoeling naar direct-to-chip-vloeistofkoeling in gesloten circuit zonder verdamping.",
       "Closed-loop zero-evaporation direct-to-chip loops upgrade CDU plant.": "Direct-to-chip-circuits zonder verdamping vernieuwen de CDU-installaties.",
       "Displaces legacy outside-air + conditional evaporative cooling on AI halls.": "Vervangt de bestaande koeling met buitenlucht en aanvullende verdamping in AI-hallen.",
       "Directly matures campus liquid-cooling thermal engineering.": "Maakt de techniek voor vloeistofkoeling van de campus direct volwassener.",
       "Tropical-Climate Data Center Cooling": "Datacenterkoeling in tropisch klimaat",
-      "Southeast Asian data centers are developing liquid immersion cooling and heat recovery systems optimized for equatorial climates where ambient temperatures exceed 30°C year-round.": "Datacenters in Zuidoost-Azië ontwikkelen dompelkoeling en systemen voor warmteterugwinning die zijn geoptimaliseerd voor equatoriale klimaten met het hele jaar temperaturen boven 30°C.",
       "Hyperscale Data Center Corridor": "Corridor van hyperscale datacenters",
-      "Malaysia's Johor state is scaling to 5,800MW of data center capacity with $15B+ in investments from Microsoft, Google, and AWS driven by AI compute demand.": "De Maleisische deelstaat Johor schaalt op naar 5.800MW datacentercapaciteit met meer dan $15B aan investeringen van Microsoft, Google en AWS, gedreven door de vraag naar AI-rekenkracht.",
       "In-Orbit Data Centers": "Datacenters in een baan om de aarde",
-      "Data centers in orbit using space's vacuum and cold for passive cooling": "Datacenters in een baan om de aarde die het vacuüm en de kou van de ruimte gebruiken voor passieve koeling",
       "Hyperscale AI Data Center Infrastructure": "Infrastructuur voor hyperscale AI-datacenters",
-      "US hyperscalers are investing over $300 billion in AI data centers in 2025-2026, with Microsoft, Google, Amazon, and Meta each planning multi-gigawatt campuses that consume as much power as small cities.": "Amerikaanse hyperscalers investeren in 2025-2026 meer dan $300 miljard in AI-datacenters; Microsoft, Google, Amazon en Meta plannen elk campussen van meerdere gigawatts die evenveel stroom verbruiken als kleine steden.",
       "Next-generation on-site BESS for AI load smoothing, UPS ride-through and negative-EPEX arbitrage.": "Volgende generatie BESS op de locatie voor afvlakking van de AI-belasting, overbrugging met UPS en arbitrage op negatieve EPEX-prijzen.",
       "Next-gen solid-state BESS for AI load smoothing and UPS ride-through.": "BESS met vaste-stofbatterijen van de volgende generatie voor afvlakking van de AI-belasting en overbrugging met UPS.",
       "Extends emergency ride-through and lowers reliance on HVO generators.": "Verlengt de noodoverbrugging en vermindert de afhankelijkheid van HVO-aggregaten.",
       "Solid-State Batteries": "Vaste-stofbatterijen",
-      "Batteries using solid electrolytes instead of liquids for safer, denser energy storage": "Batterijen met vaste in plaats van vloeibare elektrolyten voor veiligere energieopslag met hogere dichtheid",
-      "Batteries using solid electrolytes instead of liquid for safer, higher-capacity energy storage": "Batterijen met vaste in plaats van vloeibare elektrolyt voor veiligere energieopslag met hogere capaciteit",
       "All-Solid-State Batteries": "Volledig vaste batterijen",
-      "Toyota and Idemitsu Kosan broke ground on a solid electrolyte pilot plant in January 2026, targeting 1,000km range and 10-minute charging": "Toyota en Idemitsu Kosan begonnen in januari 2026 met de bouw van een proeffabriek voor vaste elektrolyt, met als doel een bereik van 1.000km en laden in 10 minuten",
       "Improves regional power-vs-compute forecasting under grid bottlenecks.": "Verbetert de regionale prognose van stroom tegenover rekenkracht bij knelpunten in het net.",
       "Grid Digital Twins": "Digitale tweelingen van het stroomnet",
-      "Virtual replicas of power grids that mirror real-time conditions for testing and optimization": "Virtuele kopieën van stroomnetten die de actuele toestand spiegelen om te testen en te optimaliseren",
       "Self-Healing Grid Algorithms": "Algoritmen voor zelfherstellende netten",
-      "AI systems that detect grid faults and automatically reroute power to maintain reliability": "AI-systemen die storingen in het net opsporen en de stroom automatisch omleiden om de betrouwbaarheid te behouden",
       "AI Demand Forecasting & Load Prediction": "AI-voorspelling van vraag en belasting",
-      "Machine learning models that predict electricity consumption patterns for grid operators and utilities": "Machinelearningmodellen die patronen in het stroomverbruik voorspellen voor netbeheerders en energiebedrijven",
       "Industrial Demand Flexibility": "Industriële vraagflexibiliteit",
-      "Energy-intensive facilities adjust power use in real time to stabilize the grid and reduce costs": "Energie-intensieve installaties passen hun stroomverbruik in realtime aan om het net te stabiliseren en kosten te verlagen",
       "Supports grid-interactive campus battery storage and TenneT/Liander flex contracts (CBC/CSC) under North Holland net congestion.": "Ondersteunt netinteractieve batterijopslag op de campus en flexcontracten met TenneT en Liander (CBC/CSC) bij netcongestie in Noord-Holland.",
       "Enables on-site BESS to provide grid-interactive voltage/frequency support.": "Maakt het mogelijk dat BESS op de locatie netinteractieve ondersteuning van spanning en frequentie levert.",
       "Unlocks TenneT/Liander CBC/CSC flex contracts under North Holland congestion.": "Maakt CBC/CSC-flexcontracten met TenneT en Liander mogelijk bij netcongestie in Noord-Holland.",
       "Grid-Forming Inverters": "Netvormende omvormers",
-      "Power electronics that actively stabilize grid voltage and frequency without rotating generators": "Vermogenselektronica die spanning en frequentie van het net actief stabiliseert zonder draaiende generatoren",
       "Resilient Microgrids": "Weerbare microgrids",
-      "Self-contained power systems that disconnect from the main grid during outages to serve critical loads": "Zelfstandige stroomsystemen die bij uitval loskoppelen van het hoofdnet om kritieke verbruikers te voeden",
       "Solid-State Transformers": "Solid-statetransformatoren",
-      "Semiconductor-based transformers enabling precise voltage control and bidirectional power flow in modern grids": "Transformatoren op basis van halfgeleiders die nauwkeurige spanningsregeling en tweerichtingsstroom in moderne netten mogelijk maken",
       "Middenmeer at Agriport A7 is one of two designated Dutch hyperscale clusters alongside Eemshaven.": "Middenmeer op Agriport A7 is naast Eemshaven een van de twee aangewezen Nederlandse hyperscaleclusters.",
       "Agriport A7 is one of two designated Dutch hyperscale clusters.": "Agriport A7 is een van de twee aangewezen Nederlandse hyperscaleclusters.",
       "Frames Campus West MER spatial permitting and corridor infrastructure.": "Geeft het kader voor de m.e.r. en ruimtelijke vergunningen van Campus West en de infrastructuur in de corridor.",
       "Hyperscale AI Data Center Build-out": "Uitbouw van hyperscale AI-datacenters",
-      "Gulf states are deploying $100B+ in AI data center infrastructure, including Saudi Arabia's $2.7B Hexagon initiative and the UAE's planned 1GW Stargate cluster.": "De Golfstaten zetten meer dan $100B in voor AI-datacenterinfrastructuur, waaronder het Hexagon-initiatief van $2,7B van Saudi-Arabië en het geplande Stargate-cluster van 1GW van de VAE.",
       "Required to upgrade low-grade server waste heat to Agriport's ~85°C greenhouse heat network or Wcw municipal networks.": "Nodig om laagwaardige restwarmte van servers op te waarderen naar het kassenwarmtenet van Agriport van ~85°C of naar gemeentelijke netten onder de Wcw.",
       "Upgrades low-grade server exhaust to ~85°C greenhouse / Wcw heat networks.": "Waardeert laagwaardige afvoerwarmte van servers op naar warmtenetten van ~85°C voor kassen of onder de Wcw.",
       "Supports EU EED waste-heat reuse disclosure and Agriport greenhouse offtake.": "Ondersteunt de EED-rapportage over hergebruik van restwarmte en de afname door de kassen van Agriport.",
       "High-Temperature Industrial Heat Pumps": "Industriële warmtepompen voor hoge temperaturen",
-      "Electric heat pumps delivering 150–200°C process steam for industrial decarbonization": "Elektrische warmtepompen die processtoom van 150–200°C leveren voor verduurzaming van de industrie",
       "hardware": "hardware",
       "Supercritical CO₂ Turbines": "Superkritische CO₂-turbines",
-      "High-efficiency turbines using supercritical CO₂ for compact thermal power generation": "Turbines met hoog rendement die superkritisch CO₂ gebruiken voor compacte thermische stroomopwekking",
       "Thermoelectric Generators": "Thermo-elektrische generatoren",
-      "Solid-state devices converting waste heat from industrial processes into electricity": "Solid-state-apparaten die restwarmte uit industriële processen omzetten in elektriciteit",
       "Directly tied to EU Data Boundary positioning vs. AWS European Sovereign Cloud and Dutch national sovereign cloud plans.": "Direct verbonden met de positionering van de EU Data Boundary tegenover de AWS European Sovereign Cloud en de Nederlandse plannen voor een nationale soevereine cloud.",
       "Underpins Microsoft EU Data Boundary positioning for European tenants.": "Onderbouwt de positionering van de EU Data Boundary van Microsoft voor Europese huurders.",
       "Strengthens sovereign-cloud compliance against AWS and Dutch public-cloud rivals.": "Versterkt de naleving voor soevereine cloud tegenover AWS en Nederlandse concurrenten in de publieke cloud.",
       "Trusted Data-Trust Infrastructures": "Vertrouwde infrastructuren voor datatrusts",
-      "Cryptographic frameworks enabling cross-border data sharing while preserving sovereignty and compliance": "Cryptografische raamwerken die gegevensdeling over grenzen mogelijk maken met behoud van soevereiniteit en naleving",
       "Secure Multi-Party Computation Platforms": "Platforms voor secure multi-party computation",
       "Collaborative data analysis across organizations without exposing underlying datasets": "Gezamenlijke data-analyse tussen organisaties zonder de onderliggende datasets bloot te geven",
       "Genomic Data Sovereignty": "Soevereiniteit over genetische gegevens",
-      "National control over population genetic data through secure biobanks and localized storage": "Nationale zeggenschap over genetische bevolkingsgegevens via beveiligde biobanken en lokale opslag",
       "Climate Adaptation Infrastructure": "Infrastructuur voor klimaatadaptatie",
-      "Infrastructure engineered to withstand shifting climate conditions and extreme weather patterns": "Infrastructuur ontworpen om veranderende klimaatomstandigheden en extreme weerpatronen te weerstaan",
       "Agriport A7 hub blueprint": "Blauwdruk voor de hub Agriport A7",
       "Agriport A7 coordinates electricity, 85°C heat and rainwater bank": "Agriport A7 coördineert stroom, warmte van 85°C en een regenwaterbank",
       "AMD MI400 Helios racks": "AMD MI400 Helios-racks",
@@ -3900,6 +3879,7 @@
       }
     ]
   },
+  "doc_links": [],
   "starlings_live": null,
   "watchlists": [
     {
@@ -4376,7 +4356,7 @@
       "posture_updated_at": "2026-12-20T10:25:00Z",
       "last_scanned_at": "2026-12-19T10:50:00Z",
       "canonical_title": "Advanced Semiconductor Packaging (CoWoS, Foveros)",
-      "canonical_summary": "TSMC's CoWoS and Intel's Foveros 3D packaging technologies stack chiplets and high-bandwidth memory into integrated packages, becoming the key bottleneck in AI chip supply, while CHIPS Act funds dedicated US packaging facilities",
+      "canonical_summary": "Advanced semiconductor packaging stacks chiplets and HBM, critical for AI chips, facing supply constraints",
       "collection_label": null,
       "metric1": 8,
       "adjacent_neighbors": []
@@ -4409,26 +4389,26 @@
       "posture_updated_at": "2026-12-20T10:25:00Z",
       "last_scanned_at": "2026-12-19T10:50:00Z",
       "canonical_title": "Tropical-Climate Data Center Cooling",
-      "canonical_summary": "Southeast Asian data centers are developing liquid immersion cooling and heat recovery systems optimized for equatorial climates where ambient temperatures exceed 30°C year-round.",
+      "canonical_summary": "Tropical data centers adopt liquid immersion and heat recovery for equatorial climates",
       "collection_label": null,
       "metric1": 7,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:hyperscale-data-center-corridor-0a3aa986-9bbb-4df7-8d83-b14bcd9b4780",
           "title": "Hyperscale Data Center Corridor",
-          "summary": "Malaysia's Johor state is scaling to 5,800MW of data center capacity with $15B+ in investments from Microsoft, Google, and AWS driven by AI compute demand.",
+          "summary": "Malaysia's Johor scales to 5.8GW data center capacity, attracting $15B+ investment for AI compute",
           "score": 0.677007
         },
         {
           "tech_id": "tech:in-orbit-data-centers-92fda016-f1f5-4703-9de4-66a77ab50945",
           "title": "In-Orbit Data Centers",
-          "summary": "Data centers in orbit using space's vacuum and cold for passive cooling",
+          "summary": "Orbital data centers leverage space vacuum and cold for passive cooling and processing",
           "score": 0.671067
         },
         {
           "tech_id": "tech:hyperscale-ai-data-center-infrastructure-b8c10b15-deb8-4a07-80ee-3dcd8298e980",
           "title": "Hyperscale AI Data Center Infrastructure",
-          "summary": "US hyperscalers are investing over $300 billion in AI data centers in 2025-2026, with Microsoft, Google, Amazon, and Meta each planning multi-gigawatt campuses that consume as much power as small cities.",
+          "summary": "Hyperscalers invest $300B+ in multi-gigawatt AI data centers, consuming city-level power",
           "score": 0.641932
         }
       ]
@@ -4456,26 +4436,26 @@
       "posture_updated_at": "2026-12-20T10:25:00Z",
       "last_scanned_at": "2026-12-19T10:50:00Z",
       "canonical_title": "Solid-State Batteries",
-      "canonical_summary": "Batteries using solid electrolytes instead of liquids for safer, denser energy storage",
+      "canonical_summary": "Solid-state batteries use solid electrolytes for safer, denser energy storage",
       "collection_label": null,
       "metric1": 6,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:solid-state-batteries-0f476923-17bc-44ef-b5b1-880ab3dd6404",
           "title": "Solid-State Batteries",
-          "summary": "Batteries using solid electrolytes instead of liquid for safer, higher-capacity energy storage",
+          "summary": "Solid-state batteries use solid electrolytes for safer, higher-density energy storage",
           "score": 0.992121
         },
         {
           "tech_id": "tech:solid-state-batteries-2df8d421-4e67-42df-92fa-5173d3f951bb",
           "title": "Solid-State Batteries",
-          "summary": "Batteries using solid electrolytes instead of liquids for safer, denser energy storage",
+          "summary": "Solid-state batteries use solid electrolytes for safer, denser energy storage",
           "score": 0.989234
         },
         {
           "tech_id": "tech:all-solid-state-batteries-fa82a983-c89b-4460-a7ee-6e85778545fc",
           "title": "All-Solid-State Batteries",
-          "summary": "Toyota and Idemitsu Kosan broke ground on a solid electrolyte pilot plant in January 2026, targeting 1,000km range and 10-minute charging",
+          "summary": "Toyota and Idemitsu Kosan pilot plant for solid-state batteries, targeting 1000km range",
           "score": 0.773783
         }
       ]
@@ -4503,26 +4483,26 @@
       "posture_updated_at": "2026-12-20T10:25:00Z",
       "last_scanned_at": "2026-12-19T10:50:00Z",
       "canonical_title": "Grid Digital Twins",
-      "canonical_summary": "Virtual replicas of power grids that mirror real-time conditions for testing and optimization",
+      "canonical_summary": "Virtual grid replicas mirroring real-time conditions for testing and optimization",
       "collection_label": null,
       "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:self-healing-grid-algorithms-fa1595c7-97c8-4623-952a-0c0a7d4e14c2",
           "title": "Self-Healing Grid Algorithms",
-          "summary": "AI systems that detect grid faults and automatically reroute power to maintain reliability",
+          "summary": "AI grid algorithms autonomously detect faults, reroute power, and restore service in milliseconds",
           "score": 0.727581
         },
         {
           "tech_id": "tech:ai-demand-forecasting-load-prediction-9ec3be0c-1f71-4d6c-a903-ed24d8689cd7",
           "title": "AI Demand Forecasting & Load Prediction",
-          "summary": "Machine learning models that predict electricity consumption patterns for grid operators and utilities",
+          "summary": "AI models predict electricity demand using diverse data for grid operators and utilities",
           "score": 0.694199
         },
         {
           "tech_id": "tech:industrial-demand-flexibility-b41c0c5c-3560-4e7d-a29e-c436def84994",
           "title": "Industrial Demand Flexibility",
-          "summary": "Energy-intensive facilities adjust power use in real time to stabilize the grid and reduce costs",
+          "summary": "Energy-intensive facilities modulate power use to balance the grid and cut costs",
           "score": 0.691706
         }
       ]
@@ -4550,26 +4530,26 @@
       "posture_updated_at": "2026-12-20T10:25:00Z",
       "last_scanned_at": "2026-12-19T10:50:00Z",
       "canonical_title": "Grid-Forming Inverters",
-      "canonical_summary": "Power electronics that actively stabilize grid voltage and frequency without rotating generators",
+      "canonical_summary": "Inverters actively set grid voltage/frequency, emulating synchronous generators for stability",
       "collection_label": null,
       "metric1": 8,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:grid-digital-twins-0cf34342-77f4-462f-808b-a3ce9cf11d2c",
           "title": "Grid Digital Twins",
-          "summary": "Virtual replicas of power grids that mirror real-time conditions for testing and optimization",
+          "summary": "Virtual grid replicas mirroring real-time conditions for testing and optimization",
           "score": 0.664441
         },
         {
           "tech_id": "tech:resilient-microgrids-98803174-7adf-41f2-a91d-d47e1837be2f",
           "title": "Resilient Microgrids",
-          "summary": "Self-contained power systems that disconnect from the main grid during outages to serve critical loads",
+          "summary": "Self-contained power systems that disconnect from the main grid during outages",
           "score": 0.676634
         },
         {
           "tech_id": "tech:solid-state-transformers-ce89129a-9c6c-4606-990a-8efdf2402463",
           "title": "Solid-State Transformers",
-          "summary": "Semiconductor-based transformers enabling precise voltage control and bidirectional power flow in modern grids",
+          "summary": "Semiconductor transformers for precise grid voltage control and bidirectional power flow",
           "score": 0.727445
         }
       ]
@@ -4597,26 +4577,26 @@
       "posture_updated_at": "2026-12-20T10:25:00Z",
       "last_scanned_at": "2026-12-19T10:50:00Z",
       "canonical_title": "Hyperscale Data Center Corridor",
-      "canonical_summary": "Malaysia's Johor state is scaling to 5,800MW of data center capacity with $15B+ in investments from Microsoft, Google, and AWS driven by AI compute demand.",
+      "canonical_summary": "Malaysia's Johor scales to 5.8GW data center capacity, attracting $15B+ investment for AI compute",
       "collection_label": null,
       "metric1": 9,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:tropical-climate-data-center-cooling-1432cd13-d38e-4b2d-96d2-346bc341628c",
           "title": "Tropical-Climate Data Center Cooling",
-          "summary": "Southeast Asian data centers are developing liquid immersion cooling and heat recovery systems optimized for equatorial climates where ambient temperatures exceed 30°C year-round.",
+          "summary": "Tropical data centers adopt liquid immersion and heat recovery for equatorial climates",
           "score": 0.677007
         },
         {
           "tech_id": "tech:hyperscale-ai-data-center-infrastructure-b8c10b15-deb8-4a07-80ee-3dcd8298e980",
           "title": "Hyperscale AI Data Center Infrastructure",
-          "summary": "US hyperscalers are investing over $300 billion in AI data centers in 2025-2026, with Microsoft, Google, Amazon, and Meta each planning multi-gigawatt campuses that consume as much power as small cities.",
+          "summary": "Hyperscalers invest $300B+ in multi-gigawatt AI data centers, consuming city-level power",
           "score": 0.693072
         },
         {
           "tech_id": "tech:hyperscale-ai-data-center-build-out-ff7fabae-6dfd-490e-bedb-f2884723ece6",
           "title": "Hyperscale AI Data Center Build-out",
-          "summary": "Gulf states are deploying $100B+ in AI data center infrastructure, including Saudi Arabia's $2.7B Hexagon initiative and the UAE's planned 1GW Stargate cluster.",
+          "summary": "Gulf states invest $100B+ in AI data centers, including Saudi Arabia's Hexagon and UAE's Stargate",
           "score": 0.715531
         }
       ]
@@ -4644,20 +4624,20 @@
       "posture_updated_at": "2026-12-20T10:25:00Z",
       "last_scanned_at": "2026-12-19T10:50:00Z",
       "canonical_title": "High-Temperature Industrial Heat Pumps",
-      "canonical_summary": "Electric heat pumps delivering 150–200°C process steam for industrial decarbonization",
+      "canonical_summary": "Electric heat pumps delivering 150–200°C steam for industrial decarbonization",
       "collection_label": "hardware",
       "metric1": 6,
       "adjacent_neighbors": [
         {
           "tech_id": "tech:supercritical-co-turbines-710858f8-9693-4035-ae72-b08faeef8c1e",
           "title": "Supercritical CO₂ Turbines",
-          "summary": "High-efficiency turbines using supercritical CO₂ for compact thermal power generation",
+          "summary": "Compact, high-efficiency turbines using supercritical CO₂ for power generation",
           "score": 0.691794
         },
         {
           "tech_id": "tech:thermoelectric-generators-cbcbbf6c-3263-4a2d-8581-c3599fb6b8d1",
           "title": "Thermoelectric Generators",
-          "summary": "Solid-state devices converting waste heat from industrial processes into electricity",
+          "summary": "Solid-state devices converting waste heat to electricity, with improving efficiency and modular designs",
           "score": 0.654955
         }
       ]
@@ -4685,7 +4665,7 @@
       "posture_updated_at": "2026-12-20T10:25:00Z",
       "last_scanned_at": "2026-12-19T10:50:00Z",
       "canonical_title": "Trusted Data-Trust Infrastructures",
-      "canonical_summary": "Cryptographic frameworks enabling cross-border data sharing while preserving sovereignty and compliance",
+      "canonical_summary": "Cryptographic frameworks for secure, sovereign cross-border data sharing and analysis",
       "collection_label": null,
       "metric1": 7,
       "adjacent_neighbors": [
@@ -4698,13 +4678,13 @@
         {
           "tech_id": "tech:genomic-data-sovereignty-b0160383-f564-4e22-8161-1b39a1a10162",
           "title": "Genomic Data Sovereignty",
-          "summary": "National control over population genetic data through secure biobanks and localized storage",
+          "summary": "National control over population genetic data via secure biobanks and localized storage",
           "score": 0.69814
         },
         {
           "tech_id": "tech:climate-adaptation-infrastructure-84b77af2-4b66-489b-8798-24d770fd998f",
           "title": "Climate Adaptation Infrastructure",
-          "summary": "Infrastructure engineered to withstand shifting climate conditions and extreme weather patterns",
+          "summary": "Infrastructure engineered for dynamic climate shifts and extreme weather resilience",
           "score": 0.6565
         }
       ]
@@ -5759,7 +5739,7 @@
       "status": "expected"
     }
   ],
-  "built_at": "2026-12-22T13:01:40.743Z",
+  "built_at": "2026-12-24T16:46:20.108Z",
   "implications": [
     {
       "id": "imp-380kv-consultation-gate",
@@ -6278,7 +6258,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:middenmeer",
-    "checked_at": "2026-12-22T13:01:40.732Z",
+    "checked_at": "2026-12-24T16:46:20.100Z",
     "gaps": [
       {
         "kind": "stale_measure",
@@ -6537,6 +6517,138 @@
         }
       ]
     },
+    "tech:solid-state-transformers-ce89129a-9c6c-4606-990a-8efdf2402463": {
+      "level": 7,
+      "explainer": "solid-state-transformers",
+      "explainer_text": {
+        "headline": "A solid-state transformer switches power at high frequency, so its magnetic core can be small.",
+        "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
+      },
+      "description": [
+        "Solid-state transformers (SSTs) replace conventional magnetic transformers with power electronics. They operate at frequencies much higher than the 50-60 Hz grid frequency, which allows much smaller magnetic components. The architecture typically has multiple stages: AC-AC or AC-DC conversion, DC links and control systems. Together these stages provide voltage transformation, galvanic isolation and power flow control.",
+        "Conventional transformers are passive and cannot regulate voltage dynamically or provide grid intelligence. SSTs enable bidirectional power flow and active voltage regulation, which is useful for V2G, rooftop solar and other renewables. They manage power flows between the transmission grid, local renewables, storage and loads. They allow AC and DC sources and loads to connect without separate conversion equipment. They also integrate fault isolation and built-in protection, which contains faults. Their much smaller footprint eases installation in dense urban sites.",
+        "As of 2026, prototypes and pilot deployments exist, and commercialization is advancing. Pilot programs in several countries explore SST integration at distribution substations. Early deployments are emerging in microgrids, data centres and rail traction. Applications include MV distribution grids, EV fast chargers and renewable integration. Data centers are a main application, where high power quality justifies a cost premium. Challenges include reliability under grid fault conditions and electromagnetic compatibility."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1968-04-16",
+          "event": "William McMurray (General Electric) filed US 3,517,300 for an 'electronic transformer': solid-state converters around a high-frequency transformer link, giving isolation and voltage regulation. It is a design with no experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US3517300A/en",
+            "title": "US3517300A - Power converter circuits having a high frequency link"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1995-08",
+          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
+            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2002-04",
+          "event": "Ronan, Sudhoff, Glover and Galloway reported a power electronic distribution transformer (7.2 kV primary, 120/240 V secondary, 10 kVA) that they analyzed, simulated, built as a prototype and tested in the lab.",
+          "confidence": "high",
+          "source": {
+            "url": "https://manuscript.isc.ac/Inventory/49/1276886.htm",
+            "title": "A power electronic-based distribution transformer (IEEE Trans. Power Delivery 17(2), 2002)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011",
+          "event": "ABB completed a pilot power-electronic traction transformer on an SBB Ee 933 shunting locomotive in mid-2011. The Swiss Federal Office of Transport homologated it by the end of 2011.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
+            "title": "Traction transformation"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2012-02",
+          "event": "ABB's PETT began shunting service on an SBB Ee 933 locomotive at Geneva Cornavin, after Swiss FOT homologation, as a pilot in real operation.",
+          "confidence": "high",
+          "source": {
+            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
+            "title": "Traction transformation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2011,
+          "statement": "Controlling the flow of electricity to stabilize the grid",
+          "verdict": null,
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-004"
+        },
+        {
+          "year": 2011,
+          "statement": "A test version of the silicon-carbon smart transformer is ready in two years.",
+          "verdict": "partial",
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-002"
+        },
+        {
+          "year": 2011,
+          "statement": "A smart transformer that utilities can test is ready in five years.",
+          "verdict": "miss",
+          "about": {
+            "title": "Smart Transformers",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-003"
+        }
+      ]
+    },
+    "tech:hyperscale-ai-data-center-build-out-ff7fabae-6dfd-490e-bedb-f2884723ece6": {
+      "level": 7,
+      "explainer": "hyperscale-ai-data-center-build-out",
+      "explainer_text": {
+        "headline": "Gulf states are building AI compute at home, closer to the users it serves.",
+        "caption": "Local halls, fed by low-cost fossil and renewable energy, are meant to cut latency and keep model training and deployment under domestic control. Full operation is still in progress."
+      },
+      "description": [
+        "The Gulf region is witnessing an unprecedented surge in data center construction, primarily focused on AI infrastructure. Saudi Arabia's $2.7 billion Hexagon Data Centre initiative and the UAE's ambitious Stargate project, targeting 1GW of AI compute, exemplify this trend. Major tech players like Google Cloud and Microsoft are committing billions to establish AI hubs, underscoring the region's strategic importance.",
+        "This rapid expansion is fueled by a desire for AI sovereignty, enabling domestic control over AI model training and deployment. Owning this physical infrastructure reduces latency for regional users and provides leverage in global tech partnerships. The convergence of abundant, low-cost energy (both fossil and renewable), a strategic geographical location bridging Europe and Asia, and substantial sovereign capital positions the Gulf as a prime location for hosting these critical compute facilities. The potential repurposing of projects like NEOM towards data center infrastructure highlights the pragmatic adaptation to market demands.",
+        "While significant progress has been made in establishing the physical infrastructure, the full operationalization and widespread commercial deployment of these AI-dedicated data centers are still in progress. The current phase represents a system prototype within operational environments, with ongoing construction and integration of advanced AI compute capabilities."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2024-09-12",
+          "event": "Groq and Aramco Digital announced a partnership to build the largest AI inference data center in Saudi Arabia, using Groq LPUs and offered through Aramco Digital's nawat marketplace.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://groq.com/blog/groq-aramco-data-center-partnership",
+            "title": "Groq and Aramco Digital Partner to Establish World-leading Data Center"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-02-10",
+          "event": "Groq said it was delivering AI inference to customers worldwide through GroqCloud from its Dammam data center, built with Aramco Digital. A trade report dated 2025-02-09 says GroqCloud was live on 19,000 LPUs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://groq.com/news/saudi-arabia-announces-1-5-billion-expansion-to-fuel-ai-powered-economy-with-ai-tech-leader-groq",
+            "title": "Saudi Arabia Announces $1.5 Billion Expansion to Fuel AI-powered Economy with AI Tech Leader Groq"
+          }
+        }
+      ]
+    },
     "tech:high-temperature-industrial-heat-pumps-2f6fc03d-6212-4b28-9714-aa7bfcc4dfdf": {
       "level": 6,
       "explainer": "industrial-heat-pumps",
@@ -6578,41 +6690,6 @@
           "source": {
             "url": "https://www.sintef.no/en/latest-news/2021/developing-the-worlds-hottest-heat-pump-ever/",
             "title": "Developing the world's hottest heat pump ever"
-          }
-        }
-      ]
-    },
-    "tech:hyperscale-ai-data-center-build-out-ff7fabae-6dfd-490e-bedb-f2884723ece6": {
-      "level": 7,
-      "explainer": "hyperscale-ai-data-center-build-out",
-      "explainer_text": {
-        "headline": "Gulf states are building AI compute at home, closer to the users it serves.",
-        "caption": "Local halls, fed by low-cost fossil and renewable energy, are meant to cut latency and keep model training and deployment under domestic control. Full operation is still in progress."
-      },
-      "description": [
-        "The Gulf region is witnessing an unprecedented surge in data center construction, primarily focused on AI infrastructure. Saudi Arabia's $2.7 billion Hexagon Data Centre initiative and the UAE's ambitious Stargate project, targeting 1GW of AI compute, exemplify this trend. Major tech players like Google Cloud and Microsoft are committing billions to establish AI hubs, underscoring the region's strategic importance.",
-        "This rapid expansion is fueled by a desire for AI sovereignty, enabling domestic control over AI model training and deployment. Owning this physical infrastructure reduces latency for regional users and provides leverage in global tech partnerships. The convergence of abundant, low-cost energy (both fossil and renewable), a strategic geographical location bridging Europe and Asia, and substantial sovereign capital positions the Gulf as a prime location for hosting these critical compute facilities. The potential repurposing of projects like NEOM towards data center infrastructure highlights the pragmatic adaptation to market demands.",
-        "While significant progress has been made in establishing the physical infrastructure, the full operationalization and widespread commercial deployment of these AI-dedicated data centers are still in progress. The current phase represents a system prototype within operational environments, with ongoing construction and integration of advanced AI compute capabilities."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2024-09-12",
-          "event": "Groq and Aramco Digital announced a partnership to build the largest AI inference data center in Saudi Arabia, using Groq LPUs and offered through Aramco Digital's nawat marketplace.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://groq.com/blog/groq-aramco-data-center-partnership",
-            "title": "Groq and Aramco Digital Partner to Establish World-leading Data Center"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-02-10",
-          "event": "Groq said it was delivering AI inference to customers worldwide through GroqCloud from its Dammam data center, built with Aramco Digital. A trade report dated 2025-02-09 says GroqCloud was live on 19,000 LPUs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://groq.com/news/saudi-arabia-announces-1-5-billion-expansion-to-fuel-ai-powered-economy-with-ai-tech-leader-groq",
-            "title": "Saudi Arabia Announces $1.5 Billion Expansion to Fuel AI-powered Economy with AI Tech Leader Groq"
           }
         }
       ]
@@ -6938,47 +7015,57 @@
         }
       ]
     },
-    "tech:hyperscale-data-center-corridor-0a3aa986-9bbb-4df7-8d83-b14bcd9b4780": {
-      "level": 9,
-      "explainer": "hyperscale-data-center-corridor",
+    "tech:secure-multi-party-computation-platforms-08db450e-7e2a-4cd1-9812-06bf4bff9b1b": {
+      "level": 7,
+      "explainer": "secure-multi-party-computation-platforms",
       "explainer_text": {
-        "headline": "A causeway pairs Singapore's finance and regulation with Johor's land and power to host AI compute.",
-        "caption": "Johor becomes an overflow market for land-constrained Singapore, while heavy reliance on natural gas leaves clean power as a major challenge."
+        "headline": "Organizations analyze data together by computing on split shares instead of pooling raw records.",
+        "caption": "No single participant can access another's raw information, yet all of them can draw a collective insight."
       },
       "description": [
-        "Malaysia's Johor state is rapidly emerging as a major hyperscale data center hub, with planned capacity scaling to 5,800MW and attracting over $15 billion in investments from tech giants like Microsoft, Google, and AWS. This surge is primarily fueled by the escalating demand for AI compute power. Johor's growth is also a consequence of land constraints in neighboring Singapore, positioning it as a critical overflow market.",
-        "The expansion presents significant energy challenges, as Malaysia relies heavily on natural gas. The country is actively pursuing renewable energy solutions, including solar and potentially nuclear power, to meet the immense electricity demands of AI infrastructure while adhering to climate commitments. This strategic development is reshaping Malaysia's economic identity, moving beyond its role as a semiconductor packaging center to become a foundational infrastructure platform for regional AI development.",
-        "The unique binational compute corridor formed with Singapore, connected by causeway, leverages Singapore's regulatory and financial strengths with Malaysia's advantages in land availability and power. This collaboration facilitates large-scale AI infrastructure deployment."
+        "Secure Multi-Party Computation (MPC) uses cryptographic protocols to allow multiple parties to jointly compute a function over their private inputs without revealing those inputs. This is achieved through techniques like secret sharing, homomorphic encryption, and garbled circuits, ensuring that participants only learn the final result. Even with potential collusion, privacy guarantees are maintained up to a defined threshold.",
+        "MPC is vital for trust and verification systems where collaboration is needed but data sharing is restricted by regulations, competition, or privacy concerns. It enables financial institutions to detect fraud collectively, identity services to verify users across watchlists, and supply chains to confirm provenance without exposing sensitive business data. This technology facilitates partnerships previously impossible due to regulations like GDPR or competitive sensitivities, reducing reliance on trusted central authorities.",
+        "Early deployments are appearing in finance, healthcare, and government for anti-money laundering, collaborative research, and secure voting. As efficiency and standardization improve, MPC is becoming a key component of zero-trust architectures and privacy-by-design systems. Its convergence with blockchain and trusted execution environments points to future distributed, privacy-preserving computations."
       ],
       "history": [
         {
+          "level": 1,
+          "reached_on": "1982-11",
+          "event": "Yao introduced secure two-party computation with the millionaires' problem: compute a function of two private inputs without revealing more.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Yao%27s_Millionaires%27_problem",
+            "title": "Yao's Millionaires' problem"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1987",
+          "event": "Goldreich, Micali and Wigderson generalised secure computation to many parties and any function.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
+            "title": "Secure multi-party computation"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2004-08",
+          "event": "Fairplay, the first full implementation of generic secure two-party computation, with a compiler and timed experiments in LAN and WAN settings.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.usenix.org/legacy/event/sec04/tech/malkhi/malkhi_html/index.html",
+            "title": "Fairplay: A Secure Two-Party Computation System"
+          }
+        },
+        {
           "level": 7,
-          "reached_on": "2022-10-20",
-          "event": "Bridge Data Centres and anchor tenant ByteDance opened phase 1 of the MY06 hyperscale data centre in Sedenak, Johor (first of three buildings, 110MW project).",
-          "confidence": "medium",
+          "reached_on": "2008-01-14",
+          "event": "Danish sugar beet contract auction ran on MPC with about 1,200 farmer bidders. Danisco, DKS and SIMAP acted as distributed auctioneers.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.mida.gov.my/media-release/bridge-data-centres-and-bytedance-celebrate-grand-opening-of-the-first-phase-hyperscale-data-centre-my06-in-johor-malaysia/",
-            "title": "Bridge Data Centres and ByteDance celebrate grand opening of the first phase hyperscale data centre MY06 in Johor, Malaysia"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2024-07-30",
-          "event": "AirTrunk's 150MW hyperscale data centre JHB1 in Johor Bahru began operations, with over 50MW in the first phases for large technology customers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.freemalaysiatoday.com/category/business/2024/07/30/australia-based-airtrunk-opens-ai-ready-data-centre-in-johor",
-            "title": "Australia-based AirTrunk opens AI-ready data centre in Johor"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-06",
-          "event": "Knight Frank reported Johor aggregate data centre capacity nearly doubled to 5.8GW in the 12 months to Q2 2025, with 1.1% vacancy and 260MW leased in H1 2025.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.malaymail.com/news/malaysia/2025/09/25/malaysias-policy-push-turns-johor-into-top-asia-pacific-data-centre-destination/192322",
-            "title": "Malaysia's policy push turns Johor into top Asia-Pacific data centre destination"
+            "url": "https://ercim-news.ercim.eu/en73/special/trading-sugar-beet-quotas-secure-multiparty-computation-in-practice",
+            "title": "Trading Sugar Beet Quotas: Secure Multiparty Computation in Practice"
           }
         }
       ]
@@ -7025,103 +7112,6 @@
             "url": "https://www.sttgdc.com/newsroom/stt-gdc-unveils-direct-to-chip-liquid-cooling-showcase-in-thailand",
             "title": "STT GDC unveils direct-to-chip liquid cooling showcase in Thailand"
           }
-        }
-      ]
-    },
-    "tech:solid-state-transformers-ce89129a-9c6c-4606-990a-8efdf2402463": {
-      "level": 7,
-      "explainer": "solid-state-transformers",
-      "explainer_text": {
-        "headline": "A solid-state transformer switches power at high frequency, so its magnetic core can be small.",
-        "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
-      },
-      "description": [
-        "Solid-state transformers (SSTs) replace conventional magnetic transformers with power electronics. They operate at frequencies much higher than the 50-60 Hz grid frequency, which allows much smaller magnetic components. The architecture typically has multiple stages: AC-AC or AC-DC conversion, DC links and control systems. Together these stages provide voltage transformation, galvanic isolation and power flow control.",
-        "Conventional transformers are passive and cannot regulate voltage dynamically or provide grid intelligence. SSTs enable bidirectional power flow and active voltage regulation, which is useful for V2G, rooftop solar and other renewables. They manage power flows between the transmission grid, local renewables, storage and loads. They allow AC and DC sources and loads to connect without separate conversion equipment. They also integrate fault isolation and built-in protection, which contains faults. Their much smaller footprint eases installation in dense urban sites.",
-        "As of 2026, prototypes and pilot deployments exist, and commercialization is advancing. Pilot programs in several countries explore SST integration at distribution substations. Early deployments are emerging in microgrids, data centres and rail traction. Applications include MV distribution grids, EV fast chargers and renewable integration. Data centers are a main application, where high power quality justifies a cost premium. Challenges include reliability under grid fault conditions and electromagnetic compatibility."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1968-04-16",
-          "event": "William McMurray (General Electric) filed US 3,517,300 for an 'electronic transformer': solid-state converters around a high-frequency transformer link, giving isolation and voltage regulation. It is a design with no experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US3517300A/en",
-            "title": "US3517300A - Power converter circuits having a high frequency link"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1995-08",
-          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
-            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2002-04",
-          "event": "Ronan, Sudhoff, Glover and Galloway reported a power electronic distribution transformer (7.2 kV primary, 120/240 V secondary, 10 kVA) that they analyzed, simulated, built as a prototype and tested in the lab.",
-          "confidence": "high",
-          "source": {
-            "url": "https://manuscript.isc.ac/Inventory/49/1276886.htm",
-            "title": "A power electronic-based distribution transformer (IEEE Trans. Power Delivery 17(2), 2002)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2011",
-          "event": "ABB completed a pilot power-electronic traction transformer on an SBB Ee 933 shunting locomotive in mid-2011. The Swiss Federal Office of Transport homologated it by the end of 2011.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
-            "title": "Traction transformation"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2012-02",
-          "event": "ABB's PETT began shunting service on an SBB Ee 933 locomotive at Geneva Cornavin, after Swiss FOT homologation, as a pilot in real operation.",
-          "confidence": "high",
-          "source": {
-            "url": "https://tdworld.com/grid-innovations/article/20964302/traction-transformation",
-            "title": "Traction transformation"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2011,
-          "statement": "Controlling the flow of electricity to stabilize the grid",
-          "verdict": null,
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-004"
-        },
-        {
-          "year": 2011,
-          "statement": "A test version of the silicon-carbon smart transformer is ready in two years.",
-          "verdict": "partial",
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-002"
-        },
-        {
-          "year": 2011,
-          "statement": "A smart transformer that utilities can test is ready in five years.",
-          "verdict": "miss",
-          "about": {
-            "title": "Smart Transformers",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-003"
         }
       ]
     },
@@ -7329,57 +7319,47 @@
         }
       ]
     },
-    "tech:secure-multi-party-computation-platforms-08db450e-7e2a-4cd1-9812-06bf4bff9b1b": {
-      "level": 7,
-      "explainer": "secure-multi-party-computation-platforms",
+    "tech:hyperscale-data-center-corridor-0a3aa986-9bbb-4df7-8d83-b14bcd9b4780": {
+      "level": 9,
+      "explainer": "hyperscale-data-center-corridor",
       "explainer_text": {
-        "headline": "Organizations analyze data together by computing on split shares instead of pooling raw records.",
-        "caption": "No single participant can access another's raw information, yet all of them can draw a collective insight."
+        "headline": "A causeway pairs Singapore's finance and regulation with Johor's land and power to host AI compute.",
+        "caption": "Johor becomes an overflow market for land-constrained Singapore, while heavy reliance on natural gas leaves clean power as a major challenge."
       },
       "description": [
-        "Secure Multi-Party Computation (MPC) uses cryptographic protocols to allow multiple parties to jointly compute a function over their private inputs without revealing those inputs. This is achieved through techniques like secret sharing, homomorphic encryption, and garbled circuits, ensuring that participants only learn the final result. Even with potential collusion, privacy guarantees are maintained up to a defined threshold.",
-        "MPC is vital for trust and verification systems where collaboration is needed but data sharing is restricted by regulations, competition, or privacy concerns. It enables financial institutions to detect fraud collectively, identity services to verify users across watchlists, and supply chains to confirm provenance without exposing sensitive business data. This technology facilitates partnerships previously impossible due to regulations like GDPR or competitive sensitivities, reducing reliance on trusted central authorities.",
-        "Early deployments are appearing in finance, healthcare, and government for anti-money laundering, collaborative research, and secure voting. As efficiency and standardization improve, MPC is becoming a key component of zero-trust architectures and privacy-by-design systems. Its convergence with blockchain and trusted execution environments points to future distributed, privacy-preserving computations."
+        "Malaysia's Johor state is rapidly emerging as a major hyperscale data center hub, with planned capacity scaling to 5,800MW and attracting over $15 billion in investments from tech giants like Microsoft, Google, and AWS. This surge is primarily fueled by the escalating demand for AI compute power. Johor's growth is also a consequence of land constraints in neighboring Singapore, positioning it as a critical overflow market.",
+        "The expansion presents significant energy challenges, as Malaysia relies heavily on natural gas. The country is actively pursuing renewable energy solutions, including solar and potentially nuclear power, to meet the immense electricity demands of AI infrastructure while adhering to climate commitments. This strategic development is reshaping Malaysia's economic identity, moving beyond its role as a semiconductor packaging center to become a foundational infrastructure platform for regional AI development.",
+        "The unique binational compute corridor formed with Singapore, connected by causeway, leverages Singapore's regulatory and financial strengths with Malaysia's advantages in land availability and power. This collaboration facilitates large-scale AI infrastructure deployment."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1982-11",
-          "event": "Yao introduced secure two-party computation with the millionaires' problem: compute a function of two private inputs without revealing more.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Yao%27s_Millionaires%27_problem",
-            "title": "Yao's Millionaires' problem"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1987",
-          "event": "Goldreich, Micali and Wigderson generalised secure computation to many parties and any function.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
-            "title": "Secure multi-party computation"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2004-08",
-          "event": "Fairplay, the first full implementation of generic secure two-party computation, with a compiler and timed experiments in LAN and WAN settings.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.usenix.org/legacy/event/sec04/tech/malkhi/malkhi_html/index.html",
-            "title": "Fairplay: A Secure Two-Party Computation System"
-          }
-        },
-        {
           "level": 7,
-          "reached_on": "2008-01-14",
-          "event": "Danish sugar beet contract auction ran on MPC with about 1,200 farmer bidders. Danisco, DKS and SIMAP acted as distributed auctioneers.",
-          "confidence": "high",
+          "reached_on": "2022-10-20",
+          "event": "Bridge Data Centres and anchor tenant ByteDance opened phase 1 of the MY06 hyperscale data centre in Sedenak, Johor (first of three buildings, 110MW project).",
+          "confidence": "medium",
           "source": {
-            "url": "https://ercim-news.ercim.eu/en73/special/trading-sugar-beet-quotas-secure-multiparty-computation-in-practice",
-            "title": "Trading Sugar Beet Quotas: Secure Multiparty Computation in Practice"
+            "url": "https://www.mida.gov.my/media-release/bridge-data-centres-and-bytedance-celebrate-grand-opening-of-the-first-phase-hyperscale-data-centre-my06-in-johor-malaysia/",
+            "title": "Bridge Data Centres and ByteDance celebrate grand opening of the first phase hyperscale data centre MY06 in Johor, Malaysia"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2024-07-30",
+          "event": "AirTrunk's 150MW hyperscale data centre JHB1 in Johor Bahru began operations, with over 50MW in the first phases for large technology customers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.freemalaysiatoday.com/category/business/2024/07/30/australia-based-airtrunk-opens-ai-ready-data-centre-in-johor",
+            "title": "Australia-based AirTrunk opens AI-ready data centre in Johor"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-06",
+          "event": "Knight Frank reported Johor aggregate data centre capacity nearly doubled to 5.8GW in the 12 months to Q2 2025, with 1.1% vacancy and 260MW leased in H1 2025.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.malaymail.com/news/malaysia/2025/09/25/malaysias-policy-push-turns-johor-into-top-asia-pacific-data-centre-destination/192322",
+            "title": "Malaysia's policy push turns Johor into top Asia-Pacific data centre destination"
           }
         }
       ]
