@@ -8,7 +8,7 @@
     "url": "https://local.microsoft.com/wp-content/uploads/2026/01/Informatie-markt-3-december-2025.pdf",
     "locale": "nl",
     "sector": "hyperscale_data_center",
-    "summary": "Microsoft runs a large data center campus among the greenhouses of Agriport A7 in Middenmeer, North Holland. This map follows what the campus depends on: power from a crowded grid, water for cooling on warm days, and permits.",
+    "summary": "Microsoft runs a large data center campus among the greenhouses of Agriport A7 in Middenmeer, North Holland. This map follows what the campus depends on: power from a crowded grid, water for cooling on warm days, and permits. It is an independent map from public pages. Microsoft did not make it or check it.",
     "latest_read": {
       "sentences": [
         {
@@ -72,7 +72,7 @@
     "nl": {
       "Microsoft Middenmeer Data Center": "Microsoft Middenmeer Datacenter",
       "hyperscale_data_center": "hyperscale_data_center",
-      "Microsoft runs a large data center campus among the greenhouses of Agriport A7 in Middenmeer, North Holland. This map follows what the campus depends on: power from a crowded grid, water for cooling on warm days, and permits.": "Microsoft heeft een groot datacentercomplex tussen de kassen van Agriport A7 in Middenmeer, Noord-Holland. Deze kaart volgt waar het complex van afhangt: stroom van een vol net, water om te koelen op warme dagen, en vergunningen.",
+      "Microsoft runs a large data center campus among the greenhouses of Agriport A7 in Middenmeer, North Holland. This map follows what the campus depends on: power from a crowded grid, water for cooling on warm days, and permits. It is an independent map from public pages. Microsoft did not make it or check it.": "Microsoft heeft een groot datacentercomplex tussen de kassen van Agriport A7 in Middenmeer, Noord-Holland. Deze kaart volgt waar het complex van afhangt: stroom van een vol net, water om te koelen op warme dagen, en vergunningen. Dit is een onafhankelijke kaart op basis van openbare pagina's. Microsoft heeft de kaart niet gemaakt en niet gecontroleerd.",
       "Microsoft's Middenmeer campus used about 1.17 TWh in 2025, close to 1 percent of Dutch electricity.": "De campus van Microsoft in Middenmeer gebruikte in 2025 ongeveer 1,17 TWh, bijna 1 procent van de Nederlandse elektriciteit.",
       "The public consultation on the 380 kV grid expansion in the north of Noord-Holland closed on 2026-12-03.": "De inspraak over de uitbreiding van het 380 kV-net in het noorden van Noord-Holland sloot op 2026-12-03.",
       "A Dutch court let TenneT refuse a 70 MVA data center connection.": "Een Nederlandse rechter stond TenneT toe een datacenteraansluiting van 70 MVA te weigeren.",
@@ -5739,7 +5739,7 @@
       "status": "expected"
     }
   ],
-  "built_at": "2026-12-24T22:49:59.362Z",
+  "built_at": "2026-12-25T21:09:43.179Z",
   "implications": [
     {
       "id": "imp-380kv-consultation-gate",
@@ -6258,7 +6258,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:middenmeer",
-    "checked_at": "2026-12-24T22:49:59.350Z",
+    "checked_at": "2026-12-25T21:09:43.164Z",
     "gaps": [
       {
         "kind": "stale_measure",
@@ -6343,6 +6343,15 @@
     "tech:self-healing-grid-algorithms-fa1595c7-97c8-4623-952a-0c0a7d4e14c2": {
       "level": 7,
       "explainer": "self-healing-grid-algorithms",
+      "explainer_text": {
+        "headline": "Software finds a fault, cuts out the damaged section and feeds the rest by another path.",
+        "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
+      },
+      "description": [
+        "Self-healing grid algorithms leverage AI and machine learning to create autonomous power networks capable of detecting, diagnosing, and responding to faults in milliseconds. These systems continuously monitor grid conditions via distributed sensors and smart meters, analyzing anomalies to identify potential failures before they escalate. Upon detecting a fault, the algorithms rapidly isolate the affected section and calculate optimal power rerouting strategies to restore service while maintaining system stability.",
+        "This technology is crucial for modernizing power infrastructure, especially with increasing grid complexity, distributed energy resources, and the impact of extreme weather. Self-healing algorithms can significantly reduce outage durations, enable predictive maintenance by identifying equipment degradation, and facilitate the integration of variable renewable energy sources. They help balance supply and demand across increasingly decentralized networks.",
+        "Early deployments in pilot programs across North America, Europe, and Asia have demonstrated measurable improvements in reliability and customer satisfaction. The convergence of advanced metering, edge computing, and improved communication networks makes widespread adoption increasingly feasible, positioning these algorithms as essential for resilient power systems."
+      ],
       "history": [
         {
           "level": 2,
@@ -6379,6 +6388,15 @@
     "tech:grid-digital-twins-0cf34342-77f4-462f-808b-a3ce9cf11d2c": {
       "level": 8,
       "explainer": "grid-digital-twins",
+      "explainer_text": {
+        "headline": "A live copy of the grid takes the fault first, so operators can test a response safely.",
+        "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
+      },
+      "description": [
+        "Grid digital twins are dynamic virtual replicas of electrical power systems, integrating real-time operational data with advanced simulation and physical modeling. They continuously ingest data from SCADA, AMI, and asset management systems to mirror grid conditions. This fusion of physics-based models and machine learning enables operators to test interventions and predict system responses with high accuracy.",
+        "The increasing complexity of modern grids, driven by variable renewables, distributed generation, and EV charging, challenges traditional planning tools. Digital twins offer a safe virtual environment to test contingency scenarios, evaluate infrastructure investments, validate new control algorithms, and optimize maintenance by predicting equipment degradation. This capability is crucial for maintaining reliability and accommodating cleaner, more flexible power systems.",
+        "Major utilities are deploying these platforms to support planning and operations, with early successes in renewable integration and outage response. As grids become more decentralized, digital twins are vital for stress-testing resilience against extreme weather and coordinating complex interactions across transmission, distribution, and smart devices."
+      ],
       "history": [
         {
           "level": 3,
@@ -6441,293 +6459,6 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-167"
-        }
-      ]
-    },
-    "tech:grid-forming-inverters-046bb48b-2274-4444-a159-6f5ed0a9f1f4": {
-      "level": 8,
-      "explainer": "grid-forming-inverters",
-      "explainer_text": {
-        "headline": "A grid-forming inverter sets voltage and frequency itself instead of following the grid.",
-        "caption": "Its software behaves like a spinning generator, so it can keep an islanded grid running."
-      },
-      "description": [
-        "Grid-forming inverters actively set and maintain grid voltage and frequency, unlike grid-following inverters, which synchronize to an existing grid. Their controls emulate synchronous generator behavior, including inertia, using droop control, virtual synchronous machine algorithms and fast current limiting. They can also provide black-start capability and fault current contribution. HVDC converters and offshore wind substations adopt similar grid-forming controls.",
-        "Grid-forming battery systems are deployed for synthetic inertia and stability services, and some can keep island grids stable. Regulatory frameworks are beginning to compensate grid-forming services, and policy rewards inertia.",
-        "By May 2026, grid-forming batteries operate commercially at transmission scale, for example Blackhillock (200 MW/400 MWh, 2025) and Western Downs (540 MW). Australia's grid operators have pioneered grid-forming requirements and deployments in renewable projects. The UK's Stability Pathfinder is a large grid-forming demonstration project."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1973",
-          "event": "Alberto patent (US 3864620) describes synchronizing parallel static inverters by power droops, the root of droop-based grid-forming control.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
-            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2007-10",
-          "event": "Beck and Hesse apply the virtual synchronous machine (VISMA), an inverter emulating a synchronous generator, at the 9th Int. Conf. on Electrical Power Quality and Utilisation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
-            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2010-05",
-          "event": "Zhong and Weiss publish the synchronverter, an inverter that mimics a synchronous generator. Its abstract reports simulation and experimental results, with a low-voltage, low-power unit tested on a grid. I did not open the paper's full text.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ablesci.com/scholar/paper?id=3DmpjpV6E",
-            "title": "Synchronverters: Inverters That Mimic Synchronous Generators"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2016-12-27",
-          "event": "The last PV unit with virtual synchronous machine control is connected and commissioned at the State Grid wind-solar-storage station in Zhangbei. The world's first VSM demonstration project starts trial operation.",
-          "confidence": "high",
-          "source": {
-            "url": "http://paper.people.com.cn/zgnyb/html/2017-01/02/content_1740630.htm",
-            "title": "虚拟同步机示范工程投运"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-12-27",
-          "event": "State Grid commissions the world's first renewable station with virtual synchronous machine function in Zhangbei: 59 retrofitted wind turbines (118 MW), 24 PV inverters (12 MW) and two new 5 MW station-type VSMs.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.escn.com.cn/news/show-486704.html",
-            "title": "世界首个具备虚拟同步机功能新能源电站建成投运"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09",
-          "event": "ElectraNet's Dalrymple North 30 MW/8 MWh battery on the Yorke Peninsula ran in islanding mode and supplied local consumers cut off from the main grid, while AGL's Wattle Point wind farm output was set to zero. Commissioning was still under way.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://reneweconomy.com.au/south-australias-second-big-battery-takes-peninsula-off-grid-as-tests-continue-83320",
-            "title": "South Australia's second big battery takes peninsula off grid as tests continue"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-07-27",
-          "event": "AEMO approves Neoen's Hornsdale Power Reserve to provide inertia services with Tesla grid-forming Virtual Machine Mode (about 2,000 MWs equivalent inertia).",
-          "confidence": "medium",
-          "source": {
-            "url": "http://www.pv-magazine.com/2022/07/27/tesla-big-battery-begins-providing-inertia-grid-services-at-scale-in-world-first-in-australia/",
-            "title": "Tesla big battery begins providing inertia grid services at scale in world first in Australia"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "As grids transition to renewable energy sources, challenges such as reduced inertia, extreme weather events, and increasing demand spikes make stability solutions more critical than ever.",
-          "verdict": null,
-          "about": {
-            "title": "Grid Instability",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-346"
-        }
-      ]
-    },
-    "tech:high-temperature-industrial-heat-pumps-2f6fc03d-6212-4b28-9714-aa7bfcc4dfdf": {
-      "level": 6,
-      "explainer": "industrial-heat-pumps",
-      "explainer_text": {
-        "headline": "An electric compressor lifts waste heat to the temperature of industrial steam.",
-        "caption": "Plants can retire fossil fuel boilers and run on heat they used to throw away."
-      },
-      "description": [
-        "Industrial heat pumps now utilize advanced refrigerants (hydrofluoroolefins, CO₂ transcritical cycles), magnetic compression, or vapor recompression to deliver 150–200°C steam with coefficients of performance above 3. They capture low-grade waste heat from sources like chillers, kilns, or wastewater and upgrade it to replace fossil fuel boilers in sectors such as food processing, pulp & paper, textiles, and chemical plants. Modular skid designs facilitate integration with existing steam networks, while predictive controls optimize operation based on electricity prices and demand-response signals.",
-        "Deployments in several markets demonstrate 30–60% energy savings and rapid paybacks, particularly when paired with renewable power purchase agreements. Corporations pursuing Science Based Targets are installing these heat pumps alongside electrified dryers or hydrogen-ready furnaces, creating hybrid heat systems that offer resilience against fuel price volatility. District heating operators are also leveraging large-scale heat pumps to utilize river or data center waste heat, contributing to urban network decarbonization.",
-        "The technology is currently at TRL 6–7. Key barriers include high initial capital costs, permitting challenges associated with flammable refrigerants, and a limited familiarity among engineering, procurement, and construction (EPC) contractors. Public incentives, such as the EU Innovation Fund, and green loans are stimulating early adoption. Concurrently, standards bodies are updating pressure vessel codes and developing training programs. As supply chains mature, high-temperature heat pumps are expected to become a standard component of industrial electrification strategies."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1852",
-          "event": "William Thomson (Lord Kelvin) proposed a machine that uses work to pull heat from the cold and concentrate it elsewhere, a 'heat multiplier': the heat pump principle.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.aveva.com/en/our-industrial-life/type/article/the-history-and-future-of-the-heat-pump/",
-            "title": "The history and future of the heat pump"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2021-08-31",
-          "event": "TNO and IBK built and tested a two-stage steam-producing heat pump (150 kW thermal) on a purpose-built test rig and reached the 150 °C, 4.8 bar steam design point. Test date is not given; this is the paper date.",
-          "confidence": "low",
-          "source": {
-            "url": "https://iifiir.org/en/fridoc/design-and-experimental-results-of-a-two-stage-steam-producing-145752",
-            "title": "Design and Experimental Results of a Two-Stage Steam Producing Industrial Heat Pump"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2021-04-28",
-          "event": "SINTEF, NTNU and Tocircle ran a water-based high-temperature heat pump delivering up to 180 °C at Tocircle's facility in Glomfjord (Free2Heat project).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.sintef.no/en/latest-news/2021/developing-the-worlds-hottest-heat-pump-ever/",
-            "title": "Developing the world's hottest heat pump ever"
-          }
-        }
-      ]
-    },
-    "tech:trusted-data-trust-infrastructures-30e82087-cd81-4344-a895-0427432856d4": {
-      "level": 7,
-      "explainer": "trusted-data-trust-infrastructures",
-      "explainer_text": {
-        "headline": "Partners analyze sensitive data together without exposing the raw records.",
-        "caption": "Each owner keeps control: access rules are enforced by the system itself, and an audit trail is built in."
-      },
-      "description": [
-        "Trusted Data-Trust Infrastructures combine confidential computing, homomorphic encryption, and secure multi-party computation with federated identity and programmable governance. This allows sensitive data to be analyzed collectively without exposing raw information, ensuring sovereignty, security, and regulatory compliance. Granular access controls and audit trails are embedded, enabling scenarios for intelligence agencies, critical infrastructure operators, and financial regulators to share threat indicators or vulnerabilities while maintaining strict compartmentalization.",
-        "The strategic value lies in overcoming trust deficits that hinder data collaboration on systemic risks. By making governance technically enforceable, these infrastructures address fears of losing control or violating regulations. This facilitates coordinated defence for allied nations on cyber threats and enables collective mechanisms for financial crime detection across jurisdictions, preventing data hoarding and ensuring reciprocity.",
-        "Early pilots are underway within NATO and Five Eyes for cyber threat intelligence sharing, and financial regulators are exploring frameworks for detecting cross-border illicit finance. These infrastructures align with data sovereignty and zero-trust trends, offering a path for continued collaboration amidst geopolitical fragmentation. Future development focuses on standardizing governance, expanding participation, and integrating real-time analytics."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1978",
-          "event": "Rivest, Adleman and Dertouzos propose privacy homomorphisms: computing on encrypted data.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Homomorphic_encryption",
-            "title": "Homomorphic encryption"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1982",
-          "event": "Yao formulates secure two-party computation (the Millionaires' Problem): parties compute a joint function without revealing inputs. He generalised it in 1986.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
-            "title": "Secure multi-party computation"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2004-08",
-          "event": "Fairplay, a full system for generic two-party secure function evaluation (compiler plus Yao-based evaluation), implemented and measured with several oblivious transfer variants.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.usenix.org/legacy/event/sec04/tech/malkhi.html",
-            "title": "Fairplay - A Secure Two-Party Computation System"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2023-07",
-          "event": "NCSC-NL runs SecureNed, an MPC platform (Roseman Labs) where participants submit attack reports and private analytics run on the pooled data. About 100 participants. It was used for a national ransomware review and for Ukraine-conflict risk analysis.",
-          "confidence": "low",
-          "source": {
-            "url": "https://mpc.cs.berkeley.edu/posts/Crypto-SecureNed",
-            "title": "Deployments NCSC-NL SecureNed"
-          }
-        }
-      ]
-    },
-    "tech:hyperscale-data-center-corridor-0a3aa986-9bbb-4df7-8d83-b14bcd9b4780": {
-      "level": 9,
-      "explainer": "hyperscale-data-center-corridor",
-      "explainer_text": {
-        "headline": "A causeway pairs Singapore's finance and regulation with Johor's land and power to host AI compute.",
-        "caption": "Johor becomes an overflow market for land-constrained Singapore, while heavy reliance on natural gas leaves clean power as a major challenge."
-      },
-      "description": [
-        "Malaysia's Johor state is rapidly emerging as a major hyperscale data center hub, with planned capacity scaling to 5,800MW and attracting over $15 billion in investments from tech giants like Microsoft, Google, and AWS. This surge is primarily fueled by the escalating demand for AI compute power. Johor's growth is also a consequence of land constraints in neighboring Singapore, positioning it as a critical overflow market.",
-        "The expansion presents significant energy challenges, as Malaysia relies heavily on natural gas. The country is actively pursuing renewable energy solutions, including solar and potentially nuclear power, to meet the immense electricity demands of AI infrastructure while adhering to climate commitments. This strategic development is reshaping Malaysia's economic identity, moving beyond its role as a semiconductor packaging center to become a foundational infrastructure platform for regional AI development.",
-        "The unique binational compute corridor formed with Singapore, connected by causeway, leverages Singapore's regulatory and financial strengths with Malaysia's advantages in land availability and power. This collaboration facilitates large-scale AI infrastructure deployment."
-      ],
-      "history": [
-        {
-          "level": 7,
-          "reached_on": "2022-10-20",
-          "event": "Bridge Data Centres and anchor tenant ByteDance opened phase 1 of the MY06 hyperscale data centre in Sedenak, Johor (first of three buildings, 110MW project).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.mida.gov.my/media-release/bridge-data-centres-and-bytedance-celebrate-grand-opening-of-the-first-phase-hyperscale-data-centre-my06-in-johor-malaysia/",
-            "title": "Bridge Data Centres and ByteDance celebrate grand opening of the first phase hyperscale data centre MY06 in Johor, Malaysia"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2024-07-30",
-          "event": "AirTrunk's 150MW hyperscale data centre JHB1 in Johor Bahru began operations, with over 50MW in the first phases for large technology customers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.freemalaysiatoday.com/category/business/2024/07/30/australia-based-airtrunk-opens-ai-ready-data-centre-in-johor",
-            "title": "Australia-based AirTrunk opens AI-ready data centre in Johor"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-06",
-          "event": "Knight Frank reported Johor aggregate data centre capacity nearly doubled to 5.8GW in the 12 months to Q2 2025, with 1.1% vacancy and 260MW leased in H1 2025.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.malaymail.com/news/malaysia/2025/09/25/malaysias-policy-push-turns-johor-into-top-asia-pacific-data-centre-destination/192322",
-            "title": "Malaysia's policy push turns Johor into top Asia-Pacific data centre destination"
-          }
-        }
-      ]
-    },
-    "tech:tropical-climate-data-center-cooling-1432cd13-d38e-4b2d-96d2-346bc341628c": {
-      "level": 7,
-      "explainer": "tropical-climate-data-center-cooling",
-      "explainer_text": {
-        "headline": "Servers sit in a liquid that does not conduct electricity, and it takes heat straight off the chips.",
-        "caption": "Pilots in Thailand show 40 to 50% less cooling energy than conventional air cooling, in a region where the air stays above 30°C."
-      },
-      "description": [
-        "Southeast Asian data centers are addressing the challenge of cooling servers in equatorial climates where ambient temperatures consistently exceed 30°C. Traditional air cooling methods are becoming energy-prohibitive, leading to the adoption of more efficient technologies such as liquid immersion cooling, direct-to-chip cooling, and waste heat recovery systems.",
-        "In Thailand, data centers within the EEC are piloting liquid immersion tanks, submerging servers in dielectric fluids. This approach has demonstrated a significant reduction in cooling energy consumption, ranging from 40-50% compared to conventional air cooling. Concurrently, facilities in Malaysia's Johor region are experimenting with capturing waste heat from servers for agricultural applications, including powering vertical farms and food dehydration processes.",
-        "These innovations, driven by substantial data center investments in the region, have the potential to become essential for any tropical country developing AI infrastructure. Solving equatorial data center efficiency at scale could provide a blueprint for Africa, South America, South Asia, and the Pacific Islands."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "2022-04-27",
-          "event": "STT GDC, Schneider Electric and Iceotope announced an immersion liquid cooling proof of concept at STT GDC's R&D Centre of Excellence in Singapore.",
-          "confidence": "low",
-          "source": {
-            "url": "https://datacentrereview.com/2022/04/st-telemedia-partners-with-iceotope-schneider-electric-in-liquid-cooling-poc/",
-            "title": "ST Telemedia partners with Iceotope & Schneider Electric in liquid cooling POC"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2023-11-29",
-          "event": "NUS and NTU launched the Sustainable Tropical Data Centre Testbed, a 770 m2 facility that is up and running and tests tropical cooling, including an immersion tank.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ntu.edu.sg/research/research-at-ntu/detail/boosting-singapore-s-competitiveness-in-sustainable-data-centres-with-the-world-s-first-tropical-climate-data-centre-testbed",
-            "title": "Boosting Singapore's competitiveness in sustainable data centres with the world's first tropical climate data centre testbed"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-04-24",
-          "event": "STT GDC launched a direct-to-chip liquid cooling showcase at STT Bangkok 1. The release says the system is already operational there and supports live AI customers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.sttgdc.com/newsroom/stt-gdc-unveils-direct-to-chip-liquid-cooling-showcase-in-thailand",
-            "title": "STT GDC unveils direct-to-chip liquid cooling showcase in Thailand"
-          }
         }
       ]
     },
@@ -6825,6 +6556,106 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2011-003"
+        }
+      ]
+    },
+    "tech:hyperscale-data-center-corridor-0a3aa986-9bbb-4df7-8d83-b14bcd9b4780": {
+      "level": 9,
+      "explainer": "hyperscale-data-center-corridor",
+      "explainer_text": {
+        "headline": "A causeway pairs Singapore's finance and regulation with Johor's land and power to host AI compute.",
+        "caption": "Johor becomes an overflow market for land-constrained Singapore, while heavy reliance on natural gas leaves clean power as a major challenge."
+      },
+      "description": [
+        "Malaysia's Johor state is rapidly emerging as a major hyperscale data center hub, with planned capacity scaling to 5,800MW and attracting over $15 billion in investments from tech giants like Microsoft, Google, and AWS. This surge is primarily fueled by the escalating demand for AI compute power. Johor's growth is also a consequence of land constraints in neighboring Singapore, positioning it as a critical overflow market.",
+        "The expansion presents significant energy challenges, as Malaysia relies heavily on natural gas. The country is actively pursuing renewable energy solutions, including solar and potentially nuclear power, to meet the immense electricity demands of AI infrastructure while adhering to climate commitments. This strategic development is reshaping Malaysia's economic identity, moving beyond its role as a semiconductor packaging center to become a foundational infrastructure platform for regional AI development.",
+        "The unique binational compute corridor formed with Singapore, connected by causeway, leverages Singapore's regulatory and financial strengths with Malaysia's advantages in land availability and power. This collaboration facilitates large-scale AI infrastructure deployment."
+      ],
+      "history": [
+        {
+          "level": 7,
+          "reached_on": "2022-10-20",
+          "event": "Bridge Data Centres and anchor tenant ByteDance opened phase 1 of the MY06 hyperscale data centre in Sedenak, Johor (first of three buildings, 110MW project).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.mida.gov.my/media-release/bridge-data-centres-and-bytedance-celebrate-grand-opening-of-the-first-phase-hyperscale-data-centre-my06-in-johor-malaysia/",
+            "title": "Bridge Data Centres and ByteDance celebrate grand opening of the first phase hyperscale data centre MY06 in Johor, Malaysia"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2024-07-30",
+          "event": "AirTrunk's 150MW hyperscale data centre JHB1 in Johor Bahru began operations, with over 50MW in the first phases for large technology customers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.freemalaysiatoday.com/category/business/2024/07/30/australia-based-airtrunk-opens-ai-ready-data-centre-in-johor",
+            "title": "Australia-based AirTrunk opens AI-ready data centre in Johor"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-06",
+          "event": "Knight Frank reported Johor aggregate data centre capacity nearly doubled to 5.8GW in the 12 months to Q2 2025, with 1.1% vacancy and 260MW leased in H1 2025.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.malaymail.com/news/malaysia/2025/09/25/malaysias-policy-push-turns-johor-into-top-asia-pacific-data-centre-destination/192322",
+            "title": "Malaysia's policy push turns Johor into top Asia-Pacific data centre destination"
+          }
+        }
+      ]
+    },
+    "tech:secure-multi-party-computation-platforms-08db450e-7e2a-4cd1-9812-06bf4bff9b1b": {
+      "level": 7,
+      "explainer": "secure-multi-party-computation-platforms",
+      "explainer_text": {
+        "headline": "Organizations analyze data together by computing on split shares instead of pooling raw records.",
+        "caption": "No single participant can access another's raw information, yet all of them can draw a collective insight."
+      },
+      "description": [
+        "Secure Multi-Party Computation (MPC) uses cryptographic protocols to allow multiple parties to jointly compute a function over their private inputs without revealing those inputs. This is achieved through techniques like secret sharing, homomorphic encryption, and garbled circuits, ensuring that participants only learn the final result. Even with potential collusion, privacy guarantees are maintained up to a defined threshold.",
+        "MPC is vital for trust and verification systems where collaboration is needed but data sharing is restricted by regulations, competition, or privacy concerns. It enables financial institutions to detect fraud collectively, identity services to verify users across watchlists, and supply chains to confirm provenance without exposing sensitive business data. This technology facilitates partnerships previously impossible due to regulations like GDPR or competitive sensitivities, reducing reliance on trusted central authorities.",
+        "Early deployments are appearing in finance, healthcare, and government for anti-money laundering, collaborative research, and secure voting. As efficiency and standardization improve, MPC is becoming a key component of zero-trust architectures and privacy-by-design systems. Its convergence with blockchain and trusted execution environments points to future distributed, privacy-preserving computations."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1982-11",
+          "event": "Yao introduced secure two-party computation with the millionaires' problem: compute a function of two private inputs without revealing more.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Yao%27s_Millionaires%27_problem",
+            "title": "Yao's Millionaires' problem"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1987",
+          "event": "Goldreich, Micali and Wigderson generalised secure computation to many parties and any function.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
+            "title": "Secure multi-party computation"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2004-08",
+          "event": "Fairplay, the first full implementation of generic secure two-party computation, with a compiler and timed experiments in LAN and WAN settings.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.usenix.org/legacy/event/sec04/tech/malkhi/malkhi_html/index.html",
+            "title": "Fairplay: A Secure Two-Party Computation System"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2008-01-14",
+          "event": "Danish sugar beet contract auction ran on MPC with about 1,200 farmer bidders. Danisco, DKS and SIMAP acted as distributed auctioneers.",
+          "confidence": "high",
+          "source": {
+            "url": "https://ercim-news.ercim.eu/en73/special/trading-sugar-beet-quotas-secure-multiparty-computation-in-practice",
+            "title": "Trading Sugar Beet Quotas: Secure Multiparty Computation in Practice"
+          }
         }
       ]
     },
@@ -7149,96 +6980,6 @@
         }
       ]
     },
-    "tech:secure-multi-party-computation-platforms-08db450e-7e2a-4cd1-9812-06bf4bff9b1b": {
-      "level": 7,
-      "explainer": "secure-multi-party-computation-platforms",
-      "explainer_text": {
-        "headline": "Organizations analyze data together by computing on split shares instead of pooling raw records.",
-        "caption": "No single participant can access another's raw information, yet all of them can draw a collective insight."
-      },
-      "description": [
-        "Secure Multi-Party Computation (MPC) uses cryptographic protocols to allow multiple parties to jointly compute a function over their private inputs without revealing those inputs. This is achieved through techniques like secret sharing, homomorphic encryption, and garbled circuits, ensuring that participants only learn the final result. Even with potential collusion, privacy guarantees are maintained up to a defined threshold.",
-        "MPC is vital for trust and verification systems where collaboration is needed but data sharing is restricted by regulations, competition, or privacy concerns. It enables financial institutions to detect fraud collectively, identity services to verify users across watchlists, and supply chains to confirm provenance without exposing sensitive business data. This technology facilitates partnerships previously impossible due to regulations like GDPR or competitive sensitivities, reducing reliance on trusted central authorities.",
-        "Early deployments are appearing in finance, healthcare, and government for anti-money laundering, collaborative research, and secure voting. As efficiency and standardization improve, MPC is becoming a key component of zero-trust architectures and privacy-by-design systems. Its convergence with blockchain and trusted execution environments points to future distributed, privacy-preserving computations."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1982-11",
-          "event": "Yao introduced secure two-party computation with the millionaires' problem: compute a function of two private inputs without revealing more.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Yao%27s_Millionaires%27_problem",
-            "title": "Yao's Millionaires' problem"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1987",
-          "event": "Goldreich, Micali and Wigderson generalised secure computation to many parties and any function.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
-            "title": "Secure multi-party computation"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2004-08",
-          "event": "Fairplay, the first full implementation of generic secure two-party computation, with a compiler and timed experiments in LAN and WAN settings.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.usenix.org/legacy/event/sec04/tech/malkhi/malkhi_html/index.html",
-            "title": "Fairplay: A Secure Two-Party Computation System"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2008-01-14",
-          "event": "Danish sugar beet contract auction ran on MPC with about 1,200 farmer bidders. Danisco, DKS and SIMAP acted as distributed auctioneers.",
-          "confidence": "high",
-          "source": {
-            "url": "https://ercim-news.ercim.eu/en73/special/trading-sugar-beet-quotas-secure-multiparty-computation-in-practice",
-            "title": "Trading Sugar Beet Quotas: Secure Multiparty Computation in Practice"
-          }
-        }
-      ]
-    },
-    "tech:hyperscale-ai-data-center-build-out-ff7fabae-6dfd-490e-bedb-f2884723ece6": {
-      "level": 7,
-      "explainer": "hyperscale-ai-data-center-build-out",
-      "explainer_text": {
-        "headline": "Gulf states are building AI compute at home, closer to the users it serves.",
-        "caption": "Local halls, fed by low-cost fossil and renewable energy, are meant to cut latency and keep model training and deployment under domestic control. Full operation is still in progress."
-      },
-      "description": [
-        "The Gulf region is witnessing an unprecedented surge in data center construction, primarily focused on AI infrastructure. Saudi Arabia's $2.7 billion Hexagon Data Centre initiative and the UAE's ambitious Stargate project, targeting 1GW of AI compute, exemplify this trend. Major tech players like Google Cloud and Microsoft are committing billions to establish AI hubs, underscoring the region's strategic importance.",
-        "This rapid expansion is fueled by a desire for AI sovereignty, enabling domestic control over AI model training and deployment. Owning this physical infrastructure reduces latency for regional users and provides leverage in global tech partnerships. The convergence of abundant, low-cost energy (both fossil and renewable), a strategic geographical location bridging Europe and Asia, and substantial sovereign capital positions the Gulf as a prime location for hosting these critical compute facilities. The potential repurposing of projects like NEOM towards data center infrastructure highlights the pragmatic adaptation to market demands.",
-        "While significant progress has been made in establishing the physical infrastructure, the full operationalization and widespread commercial deployment of these AI-dedicated data centers are still in progress. The current phase represents a system prototype within operational environments, with ongoing construction and integration of advanced AI compute capabilities."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2024-09-12",
-          "event": "Groq and Aramco Digital announced a partnership to build the largest AI inference data center in Saudi Arabia, using Groq LPUs and offered through Aramco Digital's nawat marketplace.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://groq.com/blog/groq-aramco-data-center-partnership",
-            "title": "Groq and Aramco Digital Partner to Establish World-leading Data Center"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-02-10",
-          "event": "Groq said it was delivering AI inference to customers worldwide through GroqCloud from its Dammam data center, built with Aramco Digital. A trade report dated 2025-02-09 says GroqCloud was live on 19,000 LPUs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://groq.com/news/saudi-arabia-announces-1-5-billion-expansion-to-fuel-ai-powered-economy-with-ai-tech-leader-groq",
-            "title": "Saudi Arabia Announces $1.5 Billion Expansion to Fuel AI-powered Economy with AI Tech Leader Groq"
-          }
-        }
-      ]
-    },
     "tech:all-solid-state-batteries-fa82a983-c89b-4460-a7ee-6e85778545fc": {
       "level": 6,
       "explainer": "all-solid-state-batteries",
@@ -7343,6 +7084,329 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-337"
+        }
+      ]
+    },
+    "tech:hyperscale-ai-data-center-build-out-ff7fabae-6dfd-490e-bedb-f2884723ece6": {
+      "level": 7,
+      "explainer": "hyperscale-ai-data-center-build-out",
+      "explainer_text": {
+        "headline": "Gulf states are building AI compute at home, closer to the users it serves.",
+        "caption": "Local halls, fed by low-cost fossil and renewable energy, are meant to cut latency and keep model training and deployment under domestic control. Full operation is still in progress."
+      },
+      "description": [
+        "The Gulf region is witnessing an unprecedented surge in data center construction, primarily focused on AI infrastructure. Saudi Arabia's $2.7 billion Hexagon Data Centre initiative and the UAE's ambitious Stargate project, targeting 1GW of AI compute, exemplify this trend. Major tech players like Google Cloud and Microsoft are committing billions to establish AI hubs, underscoring the region's strategic importance.",
+        "This rapid expansion is fueled by a desire for AI sovereignty, enabling domestic control over AI model training and deployment. Owning this physical infrastructure reduces latency for regional users and provides leverage in global tech partnerships. The convergence of abundant, low-cost energy (both fossil and renewable), a strategic geographical location bridging Europe and Asia, and substantial sovereign capital positions the Gulf as a prime location for hosting these critical compute facilities. The potential repurposing of projects like NEOM towards data center infrastructure highlights the pragmatic adaptation to market demands.",
+        "While significant progress has been made in establishing the physical infrastructure, the full operationalization and widespread commercial deployment of these AI-dedicated data centers are still in progress. The current phase represents a system prototype within operational environments, with ongoing construction and integration of advanced AI compute capabilities."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2024-09-12",
+          "event": "Groq and Aramco Digital announced a partnership to build the largest AI inference data center in Saudi Arabia, using Groq LPUs and offered through Aramco Digital's nawat marketplace.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://groq.com/blog/groq-aramco-data-center-partnership",
+            "title": "Groq and Aramco Digital Partner to Establish World-leading Data Center"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-02-10",
+          "event": "Groq said it was delivering AI inference to customers worldwide through GroqCloud from its Dammam data center, built with Aramco Digital. A trade report dated 2025-02-09 says GroqCloud was live on 19,000 LPUs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://groq.com/news/saudi-arabia-announces-1-5-billion-expansion-to-fuel-ai-powered-economy-with-ai-tech-leader-groq",
+            "title": "Saudi Arabia Announces $1.5 Billion Expansion to Fuel AI-powered Economy with AI Tech Leader Groq"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
+          "verdict": null,
+          "about": {
+            "title": "National AI compute infrastructure (AI hypercenters)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
+        },
+        {
+          "year": 2026,
+          "statement": "The race for AI supremacy has supercharged data centers. Hyperscale AI data centers pack powerful computer chips into synchronized clusters.",
+          "verdict": null,
+          "about": {
+            "title": "Hyperscale AI data centers",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2026-010"
+        }
+      ]
+    },
+    "tech:tropical-climate-data-center-cooling-1432cd13-d38e-4b2d-96d2-346bc341628c": {
+      "level": 7,
+      "explainer": "tropical-climate-data-center-cooling",
+      "explainer_text": {
+        "headline": "Servers sit in a liquid that does not conduct electricity, and it takes heat straight off the chips.",
+        "caption": "Pilots in Thailand show 40 to 50% less cooling energy than conventional air cooling, in a region where the air stays above 30°C."
+      },
+      "description": [
+        "Southeast Asian data centers are addressing the challenge of cooling servers in equatorial climates where ambient temperatures consistently exceed 30°C. Traditional air cooling methods are becoming energy-prohibitive, leading to the adoption of more efficient technologies such as liquid immersion cooling, direct-to-chip cooling, and waste heat recovery systems.",
+        "In Thailand, data centers within the EEC are piloting liquid immersion tanks, submerging servers in dielectric fluids. This approach has demonstrated a significant reduction in cooling energy consumption, ranging from 40-50% compared to conventional air cooling. Concurrently, facilities in Malaysia's Johor region are experimenting with capturing waste heat from servers for agricultural applications, including powering vertical farms and food dehydration processes.",
+        "These innovations, driven by substantial data center investments in the region, have the potential to become essential for any tropical country developing AI infrastructure. Solving equatorial data center efficiency at scale could provide a blueprint for Africa, South America, South Asia, and the Pacific Islands."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2022-04-27",
+          "event": "STT GDC, Schneider Electric and Iceotope announced an immersion liquid cooling proof of concept at STT GDC's R&D Centre of Excellence in Singapore.",
+          "confidence": "low",
+          "source": {
+            "url": "https://datacentrereview.com/2022/04/st-telemedia-partners-with-iceotope-schneider-electric-in-liquid-cooling-poc/",
+            "title": "ST Telemedia partners with Iceotope & Schneider Electric in liquid cooling POC"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2023-11-29",
+          "event": "NUS and NTU launched the Sustainable Tropical Data Centre Testbed, a 770 m2 facility that is up and running and tests tropical cooling, including an immersion tank.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ntu.edu.sg/research/research-at-ntu/detail/boosting-singapore-s-competitiveness-in-sustainable-data-centres-with-the-world-s-first-tropical-climate-data-centre-testbed",
+            "title": "Boosting Singapore's competitiveness in sustainable data centres with the world's first tropical climate data centre testbed"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-04-24",
+          "event": "STT GDC launched a direct-to-chip liquid cooling showcase at STT Bangkok 1. The release says the system is already operational there and supports live AI customers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sttgdc.com/newsroom/stt-gdc-unveils-direct-to-chip-liquid-cooling-showcase-in-thailand",
+            "title": "STT GDC unveils direct-to-chip liquid cooling showcase in Thailand"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "As hyperscale data centers continue to consume large amounts of water and AI workloads grow more intensive, traditional air-based cooling methods will likely become insufficient.",
+          "verdict": null,
+          "about": {
+            "title": "Advanced Cooling Technologies",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-454"
+        }
+      ]
+    },
+    "tech:high-temperature-industrial-heat-pumps-2f6fc03d-6212-4b28-9714-aa7bfcc4dfdf": {
+      "level": 6,
+      "explainer": "industrial-heat-pumps",
+      "explainer_text": {
+        "headline": "An electric compressor lifts waste heat to the temperature of industrial steam.",
+        "caption": "Plants can retire fossil fuel boilers and run on heat they used to throw away."
+      },
+      "description": [
+        "Industrial heat pumps now utilize advanced refrigerants (hydrofluoroolefins, CO₂ transcritical cycles), magnetic compression, or vapor recompression to deliver 150–200°C steam with coefficients of performance above 3. They capture low-grade waste heat from sources like chillers, kilns, or wastewater and upgrade it to replace fossil fuel boilers in sectors such as food processing, pulp & paper, textiles, and chemical plants. Modular skid designs facilitate integration with existing steam networks, while predictive controls optimize operation based on electricity prices and demand-response signals.",
+        "Deployments in several markets demonstrate 30–60% energy savings and rapid paybacks, particularly when paired with renewable power purchase agreements. Corporations pursuing Science Based Targets are installing these heat pumps alongside electrified dryers or hydrogen-ready furnaces, creating hybrid heat systems that offer resilience against fuel price volatility. District heating operators are also leveraging large-scale heat pumps to utilize river or data center waste heat, contributing to urban network decarbonization.",
+        "The technology is currently at TRL 6–7. Key barriers include high initial capital costs, permitting challenges associated with flammable refrigerants, and a limited familiarity among engineering, procurement, and construction (EPC) contractors. Public incentives, such as the EU Innovation Fund, and green loans are stimulating early adoption. Concurrently, standards bodies are updating pressure vessel codes and developing training programs. As supply chains mature, high-temperature heat pumps are expected to become a standard component of industrial electrification strategies."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1852",
+          "event": "William Thomson (Lord Kelvin) proposed a machine that uses work to pull heat from the cold and concentrate it elsewhere, a 'heat multiplier': the heat pump principle.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aveva.com/en/our-industrial-life/type/article/the-history-and-future-of-the-heat-pump/",
+            "title": "The history and future of the heat pump"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2021-08-31",
+          "event": "TNO and IBK built and tested a two-stage steam-producing heat pump (150 kW thermal) on a purpose-built test rig and reached the 150 °C, 4.8 bar steam design point. Test date is not given; this is the paper date.",
+          "confidence": "low",
+          "source": {
+            "url": "https://iifiir.org/en/fridoc/design-and-experimental-results-of-a-two-stage-steam-producing-145752",
+            "title": "Design and Experimental Results of a Two-Stage Steam Producing Industrial Heat Pump"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021-04-28",
+          "event": "SINTEF, NTNU and Tocircle ran a water-based high-temperature heat pump delivering up to 180 °C at Tocircle's facility in Glomfjord (Free2Heat project).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sintef.no/en/latest-news/2021/developing-the-worlds-hottest-heat-pump-ever/",
+            "title": "Developing the world's hottest heat pump ever"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Heat pumps are electric appliances that can both cool and heat buildings, and wider adoption could substantially reduce emissions",
+          "verdict": "hit",
+          "about": {
+            "title": "Heat pumps",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2024-009"
+        }
+      ]
+    },
+    "tech:grid-forming-inverters-046bb48b-2274-4444-a159-6f5ed0a9f1f4": {
+      "level": 8,
+      "explainer": "grid-forming-inverters",
+      "explainer_text": {
+        "headline": "A grid-forming inverter sets voltage and frequency itself instead of following the grid.",
+        "caption": "Its software behaves like a spinning generator, so it can keep an islanded grid running."
+      },
+      "description": [
+        "Grid-forming inverters actively set and maintain grid voltage and frequency, unlike grid-following inverters, which synchronize to an existing grid. Their controls emulate synchronous generator behavior, including inertia, using droop control, virtual synchronous machine algorithms and fast current limiting. They can also provide black-start capability and fault current contribution. HVDC converters and offshore wind substations adopt similar grid-forming controls.",
+        "Grid-forming battery systems are deployed for synthetic inertia and stability services, and some can keep island grids stable. Regulatory frameworks are beginning to compensate grid-forming services, and policy rewards inertia.",
+        "By May 2026, grid-forming batteries operate commercially at transmission scale, for example Blackhillock (200 MW/400 MWh, 2025) and Western Downs (540 MW). Australia's grid operators have pioneered grid-forming requirements and deployments in renewable projects. The UK's Stability Pathfinder is a large grid-forming demonstration project."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1973",
+          "event": "Alberto patent (US 3864620) describes synchronizing parallel static inverters by power droops, the root of droop-based grid-forming control.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
+            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2007-10",
+          "event": "Beck and Hesse apply the virtual synchronous machine (VISMA), an inverter emulating a synchronous generator, at the 9th Int. Conf. on Electrical Power Quality and Utilisation.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
+            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2010-05",
+          "event": "Zhong and Weiss publish the synchronverter, an inverter that mimics a synchronous generator. Its abstract reports simulation and experimental results, with a low-voltage, low-power unit tested on a grid. I did not open the paper's full text.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ablesci.com/scholar/paper?id=3DmpjpV6E",
+            "title": "Synchronverters: Inverters That Mimic Synchronous Generators"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2016-12-27",
+          "event": "The last PV unit with virtual synchronous machine control is connected and commissioned at the State Grid wind-solar-storage station in Zhangbei. The world's first VSM demonstration project starts trial operation.",
+          "confidence": "high",
+          "source": {
+            "url": "http://paper.people.com.cn/zgnyb/html/2017-01/02/content_1740630.htm",
+            "title": "虚拟同步机示范工程投运"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-12-27",
+          "event": "State Grid commissions the world's first renewable station with virtual synchronous machine function in Zhangbei: 59 retrofitted wind turbines (118 MW), 24 PV inverters (12 MW) and two new 5 MW station-type VSMs.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.escn.com.cn/news/show-486704.html",
+            "title": "世界首个具备虚拟同步机功能新能源电站建成投运"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-09",
+          "event": "ElectraNet's Dalrymple North 30 MW/8 MWh battery on the Yorke Peninsula ran in islanding mode and supplied local consumers cut off from the main grid, while AGL's Wattle Point wind farm output was set to zero. Commissioning was still under way.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://reneweconomy.com.au/south-australias-second-big-battery-takes-peninsula-off-grid-as-tests-continue-83320",
+            "title": "South Australia's second big battery takes peninsula off grid as tests continue"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-07-27",
+          "event": "AEMO approves Neoen's Hornsdale Power Reserve to provide inertia services with Tesla grid-forming Virtual Machine Mode (about 2,000 MWs equivalent inertia).",
+          "confidence": "medium",
+          "source": {
+            "url": "http://www.pv-magazine.com/2022/07/27/tesla-big-battery-begins-providing-inertia-grid-services-at-scale-in-world-first-in-australia/",
+            "title": "Tesla big battery begins providing inertia grid services at scale in world first in Australia"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "As grids transition to renewable energy sources, challenges such as reduced inertia, extreme weather events, and increasing demand spikes make stability solutions more critical than ever.",
+          "verdict": null,
+          "about": {
+            "title": "Grid Instability",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-346"
+        }
+      ]
+    },
+    "tech:trusted-data-trust-infrastructures-30e82087-cd81-4344-a895-0427432856d4": {
+      "level": 7,
+      "explainer": "trusted-data-trust-infrastructures",
+      "explainer_text": {
+        "headline": "Partners analyze sensitive data together without exposing the raw records.",
+        "caption": "Each owner keeps control: access rules are enforced by the system itself, and an audit trail is built in."
+      },
+      "description": [
+        "Trusted Data-Trust Infrastructures combine confidential computing, homomorphic encryption, and secure multi-party computation with federated identity and programmable governance. This allows sensitive data to be analyzed collectively without exposing raw information, ensuring sovereignty, security, and regulatory compliance. Granular access controls and audit trails are embedded, enabling scenarios for intelligence agencies, critical infrastructure operators, and financial regulators to share threat indicators or vulnerabilities while maintaining strict compartmentalization.",
+        "The strategic value lies in overcoming trust deficits that hinder data collaboration on systemic risks. By making governance technically enforceable, these infrastructures address fears of losing control or violating regulations. This facilitates coordinated defence for allied nations on cyber threats and enables collective mechanisms for financial crime detection across jurisdictions, preventing data hoarding and ensuring reciprocity.",
+        "Early pilots are underway within NATO and Five Eyes for cyber threat intelligence sharing, and financial regulators are exploring frameworks for detecting cross-border illicit finance. These infrastructures align with data sovereignty and zero-trust trends, offering a path for continued collaboration amidst geopolitical fragmentation. Future development focuses on standardizing governance, expanding participation, and integrating real-time analytics."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1978",
+          "event": "Rivest, Adleman and Dertouzos propose privacy homomorphisms: computing on encrypted data.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Homomorphic_encryption",
+            "title": "Homomorphic encryption"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1982",
+          "event": "Yao formulates secure two-party computation (the Millionaires' Problem): parties compute a joint function without revealing inputs. He generalised it in 1986.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
+            "title": "Secure multi-party computation"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2004-08",
+          "event": "Fairplay, a full system for generic two-party secure function evaluation (compiler plus Yao-based evaluation), implemented and measured with several oblivious transfer variants.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.usenix.org/legacy/event/sec04/tech/malkhi.html",
+            "title": "Fairplay - A Secure Two-Party Computation System"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2023-07",
+          "event": "NCSC-NL runs SecureNed, an MPC platform (Roseman Labs) where participants submit attack reports and private analytics run on the pooled data. About 100 participants. It was used for a national ransomware review and for Ukraine-conflict risk analysis.",
+          "confidence": "low",
+          "source": {
+            "url": "https://mpc.cs.berkeley.edu/posts/Crypto-SecureNed",
+            "title": "Deployments NCSC-NL SecureNed"
+          }
         }
       ]
     },
