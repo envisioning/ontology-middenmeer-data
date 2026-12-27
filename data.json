@@ -642,7 +642,41 @@
       "Behind the liquid-cooled AI racks of NVIDIA and AMD and the Maia 200 chip of Microsoft.": "Zit achter de vloeistofgekoelde AI-racks van NVIDIA en AMD en de Maia 200-chip van Microsoft.",
       "Packs more computing into the next AI racks (Vera Rubin, MI400, Maia 200).": "Brengt meer rekenkracht in de volgende AI-racks (Vera Rubin, MI400, Maia 200).",
       "Helps to plan capacity on the full grid of Noord-Holland Noord.": "Helpt bij het plannen van capaciteit op het volle net van Noord-Holland Noord.",
-      "Models the full grid in Noord-Holland, with balance data every 12 seconds.": "Modelleert het volle net in Noord-Holland, met balansdata per 12 seconden."
+      "Models the full grid in Noord-Holland, with balance data every 12 seconds.": "Modelleert het volle net in Noord-Holland, met balansdata per 12 seconden.",
+      "Dutch data center electricity consumption": "Elektriciteitsverbruik Nederlandse datacenters",
+      "Dutch data center electricity consumption (TWh)": "Elektriciteitsverbruik van Nederlandse datacenters (TWh)",
+      "Data center share of Dutch electricity": "Aandeel datacenters in Nederlands elektriciteitsverbruik",
+      "Data center share of Dutch electricity (%)": "Aandeel van datacenters in Nederlands stroomverbruik (%)",
+      "Dutch data center installed IT power capacity": "Opgesteld IT-vermogen Nederlandse datacenters",
+      "Dutch colocation data center power capacity": "Opgesteld vermogen Nederlandse colocatiedatacenters",
+      "Dutch data center installed power capacity (MW)": "Opgesteld vermogen van Nederlandse datacenters (MW)",
+      "North Holland grid congestion, the court-backed TenneT refusal precedent, HHNK's objection to a polder 380 kV substation, and 48-58 month transformer lead times lock Middenmeer's structural power expansion into a next-decade timeline even after the December 2026 380 kV consultation closed.": "Netcongestie in Noord-Holland, het door de rechter gesteunde weigeringsprecedent van TenneT, het bezwaar van HHNK tegen een 380 kV-station in de polder en levertijden van 48-58 maanden voor transformatoren schuiven structurele vermogensgroei in Middenmeer naar het volgende decennium, ook nadat de 380 kV-consultatie in december 2026 sloot.",
+      "The ministry and TenneT adopt a binding preferred decision for the 380 kV Noord-Holland Noord substation that resolves HHNK's polder flood-safety objection without relocating the station.": "Het ministerie en TenneT stellen een bindende voorkeursbeslissing voor het 380 kV-station Noord-Holland Noord vast die het waterveiligheidsbezwaar van HHNK oplost zonder het station te verplaatsen.",
+      "Microsoft secures a large flexible CBC/CSC grid contract paired with on-site BESS that unlocks interim MW before the 380 kV build finishes.": "Microsoft sluit een groot flexibel CBC/CSC-netcontract gekoppeld aan batterijopslag op locatie, waardoor tussentijdse MW vrijkomen vóór de 380 kV-bouw klaar is.",
+      "Microsoft's closed-loop zero-evaporation direct-to-chip design could sharply cut Middenmeer's cooling-water draw under summer drought and Lake IJsselmeer salinity stress, but it only reduces site dependency if deployed in new Campus West halls or retrofitted into legacy evaporative halls—neither of which is confirmed yet.": "Microsofts gesloten nul-verdampingskoeling direct op de chip kan het koelwaterverbruik van Middenmeer bij zomerdroogte en verzilting van het IJsselmeer sterk verlagen, maar verkleint de afhankelijkheid op locatie alleen als deze in nieuwe Campus West-hallen wordt gebouwd of in bestaande verdampingshallen wordt nagerefit—beide zijn nog niet bevestigd.",
+      "Microsoft's Campus West MER filing or environmental permit formally commits new Middenmeer halls to closed-loop zero-evaporation cooling with zero drinking-water draw.": "Microsofts MER-aanvraag of omgevingsvergunning voor Campus West legt nieuwe hallen in Middenmeer formeel vast op gesloten nul-verdampingskoeling zonder drinkwaterinname.",
+      "The EU enacts the Dutch cabinet's proposed ban on drinking water for data center cooling, forcing retrofits across existing Middenmeer halls.": "De EU voert het Nederlandse kabinetsvoorstel voor een verbod op drinkwaterkoeling voor datacenters in, waardoor aanpassing van bestaande hallen in Middenmeer verplicht wordt.",
+      "Campus West still requires completion of Noord-Holland's environmental impact assessment (MER) covering energy, water, noise, and landscape—under heightened scrutiny after RVO disclosed Middenmeer's 1.17 TWh (1% of Dutch electricity) draw—while the adjacent 37.5 ha agricultural parcel lacks both rezoning and concrete building plans.": "Campus West vereist nog afronding van de Noord-Hollandse milieueffectrapportage (MER) over energie, water, geluid en landschap—onder verscherpt toezicht nadat RVO het verbruik van 1,17 TWh (1% van de Nederlandse stroom) openbaar maakte—terwijl de aangekochte 37,5 ha landbouwgrond zowel bestemmingswijziging als concrete bouwplannen mist.",
+      "Provincie Noord-Holland approves the Campus West MER and grants the expansion permit without major capacity or water caps.": "Provincie Noord-Holland keurt de MER voor Campus West goed en verleent de uitbreidingsvergunning zonder zware capaciteits- of waterplafonds.",
+      "Hollands Kroon follows Amsterdam's restrictive cap precedent and declines to rezone the 37.5 ha agricultural parcel for data center use.": "Hollands Kroon volgt het Amsterdamse voorbeeld van strikte beperkingen en weigert de 37,5 ha landbouwgrond te herbestemmen voor datacentergebruik.",
+      "Adding waste-heat export from Middenmeer requires three aligned pieces: warm-water liquid cooling (~45 C) for recoverable heat quality, an early tie-in agreement with Hollands Kroon and Agriport A7's existing 85 C greenhouse heat network, and a majority-public Wcw heat utility structure taking effect January 1, 2027.": "Restwarmtelevering vanuit Middenmeer vereist drie op elkaar aansluitende schakels: warmwater-vloeistofkoeling (~45 °C) voor bruikbare warmtekwaliteit, vroege koppelafspraken met Hollands Kroon en het bestaande 85 °C-warmtenet van Agriport A7, en een publiek meerderheidsbelang onder de Wcw die per 1 januari 2027 ingaat.",
+      "Microsoft, Hollands Kroon, and Agriport A7 sign a binding heat-offtake and heat-pump investment agreement under a Wcw public heat company.": "Microsoft, Hollands Kroon en Agriport A7 tekenen een bindende warmteafname- en warmtepompinvesteringsovereenkomst onder een publiek Wcw-warmtebedrijf.",
+      "Agriport greenhouses meet their heating demand via geothermal expansion instead of data center heat, removing the local anchor offtaker.": "Tuinders op Agriport voorzien in hun warmtevraag via uitbreiding van geothermie in plaats van datacenterwarmte, waardoor de lokale ankerafnemer wegvalt.",
+      "AWS's physically separate European Sovereign Cloud (with a planned NL Local Zone) and the Dutch Interior Ministry's sovereign government cloud draft directly pressure regulated Dutch workloads at Middenmeer, while Nebius's 600 MW Maasvlakte LOI and CoreWeave's Nordic expansion add credible European AI compute alternatives.": "AWS' fysiek gescheiden European Sovereign Cloud (met geplande NL Local Zone) en het ontwerp voor de Nederlandse rijkscloud zetten gereguleerde Nederlandse workloads in Middenmeer direct onder druk, terwijl de intentieverklaring van Nebius voor 600 MW op de Maasvlakte en de uitbreiding van CoreWeave geloofwaardige Europese AI-alternatieven toevoegen.",
+      "The Dutch central government mandates its sovereign cloud for core ministries, disqualifying US-owned hyperscale campuses like Middenmeer from new public-sector workloads.": "De Rijksoverheid stelt haar eigen soevereine cloud verplicht voor kerndepartementen, waardoor Amerikaanse hyperscalecampussen zoals Middenmeer nieuwe overheidsworkloads mislopen.",
+      "Nebius's Maasvlakte 600 MW project fails to secure a grid connection or financing, keeping Middenmeer as the primary Dutch hyperscale AI hub.": "Het 600 MW-project van Nebius op de Maasvlakte krijgt geen netaansluiting of financiering rond, waardoor Middenmeer het belangrijkste Nederlandse hyperscale AI-knooppunt blijft.",
+      "Clarifies that closing the December 2026 380 kV consultation advances Middenmeer's substation process, yet confirms structural grid relief still sits in the next decade.": "Verduidelijkt dat het sluiten van de 380 kV-consultatie in december 2026 het onderstation bij Middenmeer een stap verder brengt, maar bevestigt dat structurele netruimte pas in het volgende decennium komt.",
+      "Shifts any future Middenmeer waste-heat deal from a bilateral Microsoft-Agriport negotiation into a regulated Wcw partnership requiring majority public ownership from January 2027.": "Verschuift elke toekomstige restwarmtedeal in Middenmeer van een bilaterale afspraak met Agriport naar een gereguleerd Wcw-partnerschap met publiek meerderheidsbelang vanaf januari 2027.",
+      "Replaces private assumptions about Middenmeer's footprint with hard public numbers—1.17 TWh or ~1% of Dutch electricity—raising the political bar for Campus West's MER.": "Vervangt aannames over de omvang van Middenmeer door harde openbare cijfers—1,17 TWh oftewel ~1% van de Nederlandse elektriciteit—wat de politieke lat voor de Campus West-MER verhoogt.",
+      "Shows Microsoft is banking adjacent farmland (37.5 ha) for long-term optionality despite full grids, shifting the decisive gate to Noord-Holland zoning and MER approvals.": "Toont dat Microsoft ondanks volle netten aangrenzende landbouwgrond (37,5 ha) aankoopt voor langetermijnopties, waardoor Noord-Hollandse bestemming en MER de beslissende poort worden.",
+      "Upgrades cooling-water scarcity from an occasional summer issue to a structural permitting risk as 2026 drought, IJsselmeer salinity, and EU drinking-water curb proposals converge.": "Waardeert koelwaterschaarste op van incidenteel zomerprobleem tot structureel vergunningsrisico nu de droogte van 2026, verzilting van het IJsselmeer en EU-voorstellen tegen drinkwaterkoeling samenkomen.",
+      "Establishes a technical exit ramp from evaporative water risk via Microsoft's closed-loop design, while underscoring that Middenmeer deployment remains unconfirmed.": "Toont een technische uitweg uit verdampingswaterrisico via Microsofts gesloten koelontwerp, maar onderstreept dat toepassing in Middenmeer nog niet is bevestigd.",
+      "Revises Middenmeer's competitive baseline by showing AWS's NL Sovereign Local Zone and the Dutch government cloud draft now contest regulated workloads once assumed safe for Azure.": "Stelt het concurrentiebeeld voor Middenmeer bij: de NL Sovereign Local Zone van AWS en de Nederlandse rijkscloud betwisten nu gereguleerde workloads die eerder als zeker voor Azure golden.",
+      "Demonstrates that 100% liquid-cooled frontier racks (like NVIDIA Rubin) sharply raise per-rack power density on an already saturated North Holland grid.": "Toont aan dat volledig vloeistofgekoelde AI-racks (zoals NVIDIA Rubin) de vermogensdichtheid per rack sterk opvoeren op een toch al overvol Noord-Hollands stroomnet.",
+      "Raises execution risk on Middenmeer's planned substation by adding a formal water-board flood-safety objection on top of TenneT's court-backed connection refusal powers.": "Verhoogt het uitvoeringsrisico voor het geplande onderstation bij Middenmeer door een formeel waterveiligheidsbezwaar van het hoogheemraadschap boven op TenneT's weigeringsbevoegdheid.",
+      "Adds a 48-58 month hardware supply gate on top of grid queues, meaning late transformer orders can delay new halls even after permits clear.": "Voegt een levertijdpoort van 48-58 maanden voor hardware toe boven op de netwachtrij, waardoor late transformatorbestellingen nieuwe hallen zelfs na vergunningverlening kunnen vertragen.",
+      "Elevates on-site batteries from pure backup UPS to a strategic grid-access lever as 581 negative-price hours, 12-second TenneT data, and CBC/CSC contracts align.": "Tilt batterijen op locatie van louter noodstroom naar een strategische hefboom voor nettoegang nu 581 uren met negatieve stroomprijzen, 12-secondendata van TenneT en CBC/CSC-contracten samenkomen.",
+      "Introduces a potential 600 MW Maasvlakte AI rival in the Netherlands, challenging the assumption that Middenmeer faces no domestic gigascale AI competition.": "Introduceert een mogelijke AI-concurrent van 600 MW op de Maasvlakte en doorbreekt de aanname dat Middenmeer geen binnenlandse concurrentie op gigaschaal kent."
     }
   },
   "company_map": {
@@ -4087,7 +4121,20 @@
         "implication"
       ],
       "min_verified_signals": 2,
-      "max_signal_age_days": 365
+      "max_signal_age_days": 365,
+      "current_answer": "North Holland grid congestion, the court-backed TenneT refusal precedent, HHNK's objection to a polder 380 kV substation, and 48-58 month transformer lead times lock Middenmeer's structural power expansion into a next-decade timeline even after the December 2026 380 kV consultation closed.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-tennet-nh-380kv-consultation",
+        "sig-hhnk-substation-objection",
+        "sig-tennet-court-refusal",
+        "sig-transformer-leadtimes"
+      ],
+      "flip_conditions": [
+        "The ministry and TenneT adopt a binding preferred decision for the 380 kV Noord-Holland Noord substation that resolves HHNK's polder flood-safety objection without relocating the station.",
+        "Microsoft secures a large flexible CBC/CSC grid contract paired with on-site BESS that unlocks interim MW before the 380 kV build finishes."
+      ],
+      "updated_at": "2026-12-26"
     },
     {
       "id": "cq-002",
@@ -4100,7 +4147,20 @@
         "implication"
       ],
       "min_verified_signals": 1,
-      "max_signal_age_days": 365
+      "max_signal_age_days": 365,
+      "current_answer": "Microsoft's closed-loop zero-evaporation direct-to-chip design could sharply cut Middenmeer's cooling-water draw under summer drought and Lake IJsselmeer salinity stress, but it only reduces site dependency if deployed in new Campus West halls or retrofitted into legacy evaporative halls—neither of which is confirmed yet.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-msft-closed-loop-water",
+        "sig-lcw-summer-drought",
+        "sig-pwn-ijsselmeer-salinity",
+        "sig-nl-drinking-water-curb"
+      ],
+      "flip_conditions": [
+        "Microsoft's Campus West MER filing or environmental permit formally commits new Middenmeer halls to closed-loop zero-evaporation cooling with zero drinking-water draw.",
+        "The EU enacts the Dutch cabinet's proposed ban on drinking water for data center cooling, forcing retrofits across existing Middenmeer halls."
+      ],
+      "updated_at": "2026-12-26"
     },
     {
       "id": "cq-003",
@@ -4112,7 +4172,19 @@
         "implication"
       ],
       "min_verified_signals": 2,
-      "max_signal_age_days": 365
+      "max_signal_age_days": 365,
+      "current_answer": "Campus West still requires completion of Noord-Holland's environmental impact assessment (MER) covering energy, water, noise, and landscape—under heightened scrutiny after RVO disclosed Middenmeer's 1.17 TWh (1% of Dutch electricity) draw—while the adjacent 37.5 ha agricultural parcel lacks both rezoning and concrete building plans.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-nh-campus-west-mer",
+        "sig-msft-middenmeer-land",
+        "sig-cbs-middenmeer-1pct-power"
+      ],
+      "flip_conditions": [
+        "Provincie Noord-Holland approves the Campus West MER and grants the expansion permit without major capacity or water caps.",
+        "Hollands Kroon follows Amsterdam's restrictive cap precedent and declines to rezone the 37.5 ha agricultural parcel for data center use."
+      ],
+      "updated_at": "2026-12-26"
     },
     {
       "id": "cq-004",
@@ -4125,7 +4197,20 @@
         "implication"
       ],
       "min_verified_signals": 2,
-      "max_signal_age_days": 365
+      "max_signal_age_days": 365,
+      "current_answer": "Adding waste-heat export from Middenmeer requires three aligned pieces: warm-water liquid cooling (~45 C) for recoverable heat quality, an early tie-in agreement with Hollands Kroon and Agriport A7's existing 85 C greenhouse heat network, and a majority-public Wcw heat utility structure taking effect January 1, 2027.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-nl-wcw-heat-act",
+        "sig-nl-wcw-rvo-2027-rules",
+        "sig-agriport-energy-hub",
+        "sig-fortum-msft-heat-reuse"
+      ],
+      "flip_conditions": [
+        "Microsoft, Hollands Kroon, and Agriport A7 sign a binding heat-offtake and heat-pump investment agreement under a Wcw public heat company.",
+        "Agriport greenhouses meet their heating demand via geothermal expansion instead of data center heat, removing the local anchor offtaker."
+      ],
+      "updated_at": "2026-12-26"
     },
     {
       "id": "cq-005",
@@ -4138,43 +4223,23 @@
         "implication"
       ],
       "min_verified_signals": 2,
-      "max_signal_age_days": 365
+      "max_signal_age_days": 365,
+      "current_answer": "AWS's physically separate European Sovereign Cloud (with a planned NL Local Zone) and the Dutch Interior Ministry's sovereign government cloud draft directly pressure regulated Dutch workloads at Middenmeer, while Nebius's 600 MW Maasvlakte LOI and CoreWeave's Nordic expansion add credible European AI compute alternatives.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-aws-eu-sovereign-nl",
+        "sig-nl-sovereign-cloud",
+        "sig-nebius-maasvlakte",
+        "sig-coreweave-eu-backbone"
+      ],
+      "flip_conditions": [
+        "The Dutch central government mandates its sovereign cloud for core ministries, disqualifying US-owned hyperscale campuses like Middenmeer from new public-sector workloads.",
+        "Nebius's Maasvlakte 600 MW project fails to secure a grid connection or financing, keeping Middenmeer as the primary Dutch hyperscale AI hub."
+      ],
+      "updated_at": "2026-12-26"
     }
   ],
   "measures": [
-    {
-      "metric": "campus_electricity_twh",
-      "label": "Electricity used in a year",
-      "value": 1.17,
-      "status": "actual",
-      "unit": "TWh",
-      "node_id": "electricity-supply",
-      "as_of": "2025-12-31",
-      "source": "https://nltimes.nl/2026/07/14/microsoft-data-center-uses-1-dutch-electricity",
-      "note": "Use in 2025, from the figures data centers must report to the Dutch government (RVO)."
-    },
-    {
-      "metric": "microsoft_emea_pue",
-      "label": "Power usage effectiveness (PUE), Microsoft EMEA",
-      "value": 1.16,
-      "status": "actual",
-      "unit": "ratio",
-      "node_id": "energy-efficiency",
-      "as_of": "2025-06-30",
-      "source": "https://datacenters.microsoft.com/sustainability/efficiency/",
-      "note": "Average over Microsoft data centers in Europe, the Middle East and Africa, July 2024 to June 2025. Not a Middenmeer figure."
-    },
-    {
-      "metric": "microsoft_emea_wue",
-      "label": "Water usage effectiveness (WUE), Microsoft EMEA",
-      "value": 0.03,
-      "status": "actual",
-      "unit": "L/kWh",
-      "node_id": "cooling-water",
-      "as_of": "2025-06-30",
-      "source": "https://datacenters.microsoft.com/sustainability/efficiency/",
-      "note": "Average over Microsoft data centers in Europe, the Middle East and Africa, July 2024 to June 2025. Not a Middenmeer figure."
-    },
     {
       "metric": "campus_drinking_water_ml",
       "label": "Drinking water used in a year",
@@ -4187,6 +4252,28 @@
       "note": "Use in 2021. Noordhollands Dagblad, 2022-08-11, via Wikipedia."
     },
     {
+      "metric": "campus_electricity_twh",
+      "label": "Electricity used in a year",
+      "value": 1.17,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "electricity-supply",
+      "as_of": "2025-12-31",
+      "source": "https://nltimes.nl/2026/07/14/microsoft-data-center-uses-1-dutch-electricity",
+      "note": "Use in 2025, from the figures data centers must report to the Dutch government (RVO)."
+    },
+    {
+      "metric": "campus_new_plot_ha",
+      "label": "Farmland bought in 2026",
+      "value": 37.5,
+      "status": "actual",
+      "unit": "hectares",
+      "node_id": "campus-land",
+      "as_of": "2026-07-27",
+      "source": "https://www.techzine.com/news/infrastructure/143181/microsoft-buys-north-holland-land-applies-for-data-center-power/",
+      "note": "A further plot near Agriport."
+    },
+    {
       "metric": "campus_staff",
       "label": "People working on the campus",
       "value": 450,
@@ -4196,6 +4283,17 @@
       "as_of": "2025-05-01",
       "source": "https://nl.wikipedia.org/wiki/Microsoft_Datacenter_Campus_Middenmeer",
       "note": "About 450. De Volkskrant, 2025-05-01, via Wikipedia."
+    },
+    {
+      "metric": "campus_west_land_ha",
+      "label": "Land bought for the expansion",
+      "value": 50,
+      "status": "actual",
+      "unit": "hectares",
+      "node_id": "expansion-assessment",
+      "as_of": "2025-09-19",
+      "source": "https://www.vastgoeddata.nl/article/3c539273-949e-11f0-b04f-464e1662e283/vastgoeddata-in-gesprek-met-gemeente-hollands-kroon-en-microsoft-uitbreiding-datacenter-middenmeer-naar-50-hectare",
+      "note": "The B1 area next to the campus."
     },
     {
       "metric": "campus_west_planned_direct_jobs",
@@ -4220,39 +4318,6 @@
       "note": "Just over 70 percent, as Microsoft announced. A plan, not a result."
     },
     {
-      "metric": "campus_west_land_ha",
-      "label": "Land bought for the expansion",
-      "value": 50,
-      "status": "actual",
-      "unit": "hectares",
-      "node_id": "expansion-assessment",
-      "as_of": "2025-09-19",
-      "source": "https://www.vastgoeddata.nl/article/3c539273-949e-11f0-b04f-464e1662e283/vastgoeddata-in-gesprek-met-gemeente-hollands-kroon-en-microsoft-uitbreiding-datacenter-middenmeer-naar-50-hectare",
-      "note": "The B1 area next to the campus."
-    },
-    {
-      "metric": "campus_new_plot_ha",
-      "label": "Farmland bought in 2026",
-      "value": 37.5,
-      "status": "actual",
-      "unit": "hectares",
-      "node_id": "campus-land",
-      "as_of": "2026-07-27",
-      "source": "https://www.techzine.com/news/infrastructure/143181/microsoft-buys-north-holland-land-applies-for-data-center-power/",
-      "note": "A further plot near Agriport."
-    },
-    {
-      "metric": "waste_heat_export_pct",
-      "label": "Waste-heat recovery to Agriport greenhouses",
-      "value": null,
-      "status": "needs_baseline",
-      "unit": "%",
-      "node_id": "regional-heat-context",
-      "as_of": "2026-12-19",
-      "source": "manual",
-      "note": "Needs baseline: no confirmed waste-heat export agreement yet with Agriport A7 greenhouses or a Wcw public heat company"
-    },
-    {
       "metric": "liquid_cooled_rack_share_pct",
       "label": "Liquid-cooled AI rack share (200+ kW)",
       "value": null,
@@ -4273,6 +4338,387 @@
       "as_of": "2026-12-19",
       "source": "manual",
       "note": "Needs baseline: share of Critical Environments staff trained on 200+ kW direct-to-chip closed-loop CDU systems."
+    },
+    {
+      "metric": "microsoft_emea_pue",
+      "label": "Power usage effectiveness (PUE), Microsoft EMEA",
+      "value": 1.16,
+      "status": "actual",
+      "unit": "ratio",
+      "node_id": "energy-efficiency",
+      "as_of": "2025-06-30",
+      "source": "https://datacenters.microsoft.com/sustainability/efficiency/",
+      "note": "Average over Microsoft data centers in Europe, the Middle East and Africa, July 2024 to June 2025. Not a Middenmeer figure."
+    },
+    {
+      "metric": "microsoft_emea_wue",
+      "label": "Water usage effectiveness (WUE), Microsoft EMEA",
+      "value": 0.03,
+      "status": "actual",
+      "unit": "L/kWh",
+      "node_id": "cooling-water",
+      "as_of": "2025-06-30",
+      "source": "https://datacenters.microsoft.com/sustainability/efficiency/",
+      "note": "Average over Microsoft data centers in Europe, the Middle East and Africa, July 2024 to June 2025. Not a Middenmeer figure."
+    },
+    {
+      "metric": "waste_heat_export_pct",
+      "label": "Waste-heat recovery to Agriport greenhouses",
+      "value": null,
+      "status": "needs_baseline",
+      "unit": "%",
+      "node_id": "regional-heat-context",
+      "as_of": "2026-12-19",
+      "source": "manual",
+      "note": "Needs baseline: no confirmed waste-heat export agreement yet with Agriport A7 greenhouses or a Wcw public heat company"
+    },
+    {
+      "metric": "nl_datacenter_electricity_share_pct",
+      "label": "Data center share of Dutch electricity",
+      "group": "Data center share of Dutch electricity (%)",
+      "value": 1.5,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "electricity-supply",
+      "as_of": "2017-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_share_pct",
+      "label": "Data center share of Dutch electricity",
+      "group": "Data center share of Dutch electricity (%)",
+      "value": 2.1,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "electricity-supply",
+      "as_of": "2018-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_share_pct",
+      "label": "Data center share of Dutch electricity",
+      "group": "Data center share of Dutch electricity (%)",
+      "value": 2.4,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "electricity-supply",
+      "as_of": "2019-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_share_pct",
+      "label": "Data center share of Dutch electricity",
+      "group": "Data center share of Dutch electricity (%)",
+      "value": 2.8,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "electricity-supply",
+      "as_of": "2020-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_share_pct",
+      "label": "Data center share of Dutch electricity",
+      "group": "Data center share of Dutch electricity (%)",
+      "value": 3.3,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "electricity-supply",
+      "as_of": "2021-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_share_pct",
+      "label": "Data center share of Dutch electricity",
+      "group": "Data center share of Dutch electricity (%)",
+      "value": 4,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "electricity-supply",
+      "as_of": "2022-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_share_pct",
+      "label": "Data center share of Dutch electricity",
+      "group": "Data center share of Dutch electricity (%)",
+      "value": 4.2,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "electricity-supply",
+      "as_of": "2023-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_share_pct",
+      "label": "Data center share of Dutch electricity",
+      "group": "Data center share of Dutch electricity (%)",
+      "value": 4.6,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "electricity-supply",
+      "as_of": "2024-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_share_pct",
+      "label": "Data center share of Dutch electricity",
+      "group": "Data center share of Dutch electricity (%)",
+      "value": 5,
+      "status": "actual",
+      "unit": "%",
+      "node_id": "electricity-supply",
+      "as_of": "2025-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_twh",
+      "label": "Dutch data center electricity consumption",
+      "group": "Dutch data center electricity consumption (TWh)",
+      "value": 1.653,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "electricity-supply",
+      "as_of": "2017-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_twh",
+      "label": "Dutch data center electricity consumption",
+      "group": "Dutch data center electricity consumption (TWh)",
+      "value": 2.367,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "electricity-supply",
+      "as_of": "2018-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_twh",
+      "label": "Dutch data center electricity consumption",
+      "group": "Dutch data center electricity consumption (TWh)",
+      "value": 2.747,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "electricity-supply",
+      "as_of": "2019-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_twh",
+      "label": "Dutch data center electricity consumption",
+      "group": "Dutch data center electricity consumption (TWh)",
+      "value": 3.183,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "electricity-supply",
+      "as_of": "2020-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_twh",
+      "label": "Dutch data center electricity consumption",
+      "group": "Dutch data center electricity consumption (TWh)",
+      "value": 3.73,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "electricity-supply",
+      "as_of": "2021-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_twh",
+      "label": "Dutch data center electricity consumption",
+      "group": "Dutch data center electricity consumption (TWh)",
+      "value": 4.306,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "electricity-supply",
+      "as_of": "2022-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_twh",
+      "label": "Dutch data center electricity consumption",
+      "group": "Dutch data center electricity consumption (TWh)",
+      "value": 4.489,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "electricity-supply",
+      "as_of": "2023-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_twh",
+      "label": "Dutch data center electricity consumption",
+      "group": "Dutch data center electricity consumption (TWh)",
+      "value": 5.06,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "electricity-supply",
+      "as_of": "2024-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_electricity_twh",
+      "label": "Dutch data center electricity consumption",
+      "group": "Dutch data center electricity consumption (TWh)",
+      "value": 5.664,
+      "status": "actual",
+      "unit": "TWh",
+      "node_id": "electricity-supply",
+      "as_of": "2025-12-31",
+      "source": "https://www.cbs.nl/item?sc_itemid=04efb2a2-3362-41c4-84fc-705698f67dba&sc_lang=nl-nl",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_colocation_capacity_mw",
+      "label": "Dutch colocation data center power capacity",
+      "group": "Dutch data center installed power capacity (MW)",
+      "value": 863,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "capacity-planning",
+      "as_of": "2023-12-31",
+      "source": "https://www.cleanbridge.co/insights/energy-transition/cleanbridge-global-data-center-market-report-2025/regional-market-overviews-gdc2025/netherlands-gdc2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_colocation_capacity_mw",
+      "label": "Dutch colocation data center power capacity",
+      "group": "Dutch data center installed power capacity (MW)",
+      "value": 924,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "capacity-planning",
+      "as_of": "2024-12-31",
+      "source": "https://www.dutchdatacenters.nl/en/nieuws/ten-years-of-state-of-the-dutch-data-centers-a-decade-of-growth-and-challenges/",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_power_capacity_mw",
+      "label": "Dutch data center installed IT power capacity",
+      "group": "Dutch data center installed power capacity (MW)",
+      "value": 1550,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "capacity-planning",
+      "as_of": "2022-12-31",
+      "source": "https://www.cleanbridge.co/insights/energy-transition/cleanbridge-global-data-center-market-report-2025/regional-market-overviews-gdc2025/netherlands-gdc2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_datacenter_power_capacity_mw",
+      "label": "Dutch data center installed IT power capacity",
+      "group": "Dutch data center installed power capacity (MW)",
+      "value": 1638,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "capacity-planning",
+      "as_of": "2023-12-31",
+      "source": "https://www.cleanbridge.co/insights/energy-transition/cleanbridge-global-data-center-market-report-2025/regional-market-overviews-gdc2025/netherlands-gdc2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_dc_capacity_mw",
+      "label": "Netherlands data center IT power capacity",
+      "group": "Netherlands data center IT power capacity (MW)",
+      "value": 1256,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "capacity-planning",
+      "as_of": "2017-12-31",
+      "source": "https://tweakers.net/nieuws/153918/totaal-vermogen-nederlandse-datacenters-stijgt-naar-1391mw.html",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_dc_capacity_mw",
+      "label": "Netherlands data center IT power capacity",
+      "group": "Netherlands data center IT power capacity (MW)",
+      "value": 1342,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "capacity-planning",
+      "as_of": "2018-12-31",
+      "source": "https://tweakers.net/nieuws/153918/totaal-vermogen-nederlandse-datacenters-stijgt-naar-1391mw.html",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_dc_capacity_mw",
+      "label": "Netherlands data center IT power capacity",
+      "group": "Netherlands data center IT power capacity (MW)",
+      "value": 1391,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "capacity-planning",
+      "as_of": "2019-12-31",
+      "source": "https://tweakers.net/nieuws/153918/totaal-vermogen-nederlandse-datacenters-stijgt-naar-1391mw.html",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_dc_capacity_mw",
+      "label": "Netherlands data center IT power capacity",
+      "group": "Netherlands data center IT power capacity (MW)",
+      "value": 1489,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "capacity-planning",
+      "as_of": "2021-12-31",
+      "source": "https://www.cleanbridge.co/insights/energy-transition/cleanbridge-global-data-center-market-report-2025/regional-market-overviews-gdc2025/netherlands-gdc2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_dc_capacity_mw",
+      "label": "Netherlands data center IT power capacity",
+      "group": "Netherlands data center IT power capacity (MW)",
+      "value": 1550,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "capacity-planning",
+      "as_of": "2022-12-31",
+      "source": "https://www.cleanbridge.co/insights/energy-transition/cleanbridge-global-data-center-market-report-2025/regional-market-overviews-gdc2025/netherlands-gdc2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_dc_capacity_mw",
+      "label": "Netherlands data center IT power capacity",
+      "group": "Netherlands data center IT power capacity (MW)",
+      "value": 1638,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "capacity-planning",
+      "as_of": "2023-12-31",
+      "source": "https://www.cleanbridge.co/insights/energy-transition/cleanbridge-global-data-center-market-report-2025/regional-market-overviews-gdc2025/netherlands-gdc2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "nl_dc_capacity_mw",
+      "label": "Netherlands data center IT power capacity",
+      "group": "Netherlands data center IT power capacity (MW)",
+      "value": 1503,
+      "status": "actual",
+      "unit": "MW",
+      "node_id": "capacity-planning",
+      "as_of": "2024-12-31",
+      "source": "https://www.dutchdatacenters.nl/wp-content/uploads/2025/08/SODD_2025_small.pdf",
+      "visibility": "public"
     }
   ],
   "challenges": [
@@ -5739,7 +6185,7 @@
       "status": "expected"
     }
   ],
-  "built_at": "2026-12-25T21:09:43.179Z",
+  "built_at": "2026-12-26T19:21:21.114Z",
   "implications": [
     {
       "id": "imp-380kv-consultation-gate",
@@ -5753,6 +6199,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Closing the 380 kV Noord-Holland Noord consultation moves the Middenmeer substation toward a binding preferred decision, but multi-year permitting and build timelines mean structural grid relief remains a next-decade gate.",
+      "belief_delta": "Clarifies that closing the December 2026 380 kV consultation advances Middenmeer's substation process, yet confirms structural grid relief still sits in the next decade.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -5812,6 +6259,7 @@
       ],
       "direction": "threat",
       "impact_summary": "New AI racks are fully liquid cooled and pack more computing in one place. Halls that take them need more power for each rack, on a grid that is already full.",
+      "belief_delta": "Demonstrates that 100% liquid-cooled frontier racks (like NVIDIA Rubin) sharply raise per-rack power density on an already saturated North Holland grid.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -5841,6 +6289,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "If Microsoft's closed-loop zero-evaporation direct-to-chip cooling design were adopted in new Middenmeer halls or retrofits, operational cooling-water dependency could decline substantially. Site deployment at Middenmeer is not claimed.",
+      "belief_delta": "Establishes a technical exit ramp from evaporative water risk via Microsoft's closed-loop design, while underscoring that Middenmeer deployment remains unconfirmed.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "proposed"
@@ -5856,6 +6305,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Declared summer 2026 Dutch water shortages, Lake IJsselmeer salinity pressures at PWN and cabinet support for drinking-water cooling curbs tighten the external constraint on evaporative cooling water.",
+      "belief_delta": "Upgrades cooling-water scarcity from an occasional summer issue to a structural permitting risk as 2026 drought, IJsselmeer salinity, and EU drinking-water curb proposals converge.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "proposed"
@@ -5914,6 +6364,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Public disclosure of Middenmeer's ~1.17 TWh annual draw (~1% of national electricity) under EED reporting heightens political and community scrutiny during Campus West MER and local permitting.",
+      "belief_delta": "Replaces private assumptions about Middenmeer's footprint with hard public numbers—1.17 TWh or ~1% of Dutch electricity—raising the political bar for Campus West's MER.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -5986,6 +6437,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Acquiring 37.5 hectares of adjacent agricultural land expands long-term physical optionality at Middenmeer, while the Campus West MER review and agricultural zoning keep provincial permitting as the decisive gate.",
+      "belief_delta": "Shows Microsoft is banking adjacent farmland (37.5 ha) for long-term optionality despite full grids, shifting the decisive gate to Noord-Holland zoning and MER approvals.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "proposed"
@@ -6001,6 +6453,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "Flexible grid contracts, faster balance data and more hours with prices below zero raise the value of batteries on site that can also serve the grid.",
+      "belief_delta": "Elevates on-site batteries from pure backup UPS to a strategic grid-access lever as 581 negative-price hours, 12-second TenneT data, and CBC/CSC contracts align.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -6016,6 +6469,7 @@
       ],
       "direction": "threat",
       "impact_summary": "The water board's objection adds a risk to the planned substation near Middenmeer. Together with a court that let TenneT refuse a connection, it makes growth on the current grid harder.",
+      "belief_delta": "Raises execution risk on Middenmeer's planned substation by adding a formal water-board flood-safety objection on top of TenneT's court-backed connection refusal powers.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -6060,6 +6514,7 @@
       ],
       "direction": "threat",
       "impact_summary": "If the Maasvlakte site is built, customers get a second large AI location in the Netherlands. The EU call for AI Gigafactories could add more.",
+      "belief_delta": "Introduces a potential 600 MW Maasvlakte AI rival in the Netherlands, challenging the assumption that Middenmeer faces no domestic gigascale AI competition.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -6160,6 +6615,7 @@
       ],
       "direction": "threat",
       "impact_summary": "AWS launching a physically separate European Sovereign Cloud with a planned Netherlands Local Zone—alongside the Dutch government's own sovereign cloud design—raises direct substitution pressure on regulated Dutch workloads.",
+      "belief_delta": "Revises Middenmeer's competitive baseline by showing AWS's NL Sovereign Local Zone and the Dutch government cloud draft now contest regulated workloads once assumed safe for Azure.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "proposed"
@@ -6230,6 +6686,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Large transformers take four to five years to arrive. That can hold up a new hall even after the permit and the grid connection are there.",
+      "belief_delta": "Adds a 48-58 month hardware supply gate on top of grid queues, meaning late transformer orders can delay new halls even after permits clear.",
       "time_horizon": "1-3y",
       "confidence": "high",
       "status": "accepted"
@@ -6246,6 +6703,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "With Wcw entering into force January 1, 2027 under RVO reporting and ACM oversight, any future Middenmeer waste-heat export must align with a majority-public municipal heat utility rather than a purely bilateral private arrangement.",
+      "belief_delta": "Shifts any future Middenmeer waste-heat deal from a bilateral Microsoft-Agriport negotiation into a regulated Wcw partnership requiring majority public ownership from January 2027.",
       "time_horizon": "0-12m",
       "confidence": "high",
       "status": "accepted"
@@ -6258,26 +6716,8 @@
   "audit": [],
   "gaps": {
     "org_id": "org:middenmeer",
-    "checked_at": "2026-12-25T21:09:43.164Z",
+    "checked_at": "2026-12-26T19:21:21.021Z",
     "gaps": [
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "campus_electricity_twh",
-        "message": "Measure 'Electricity used in a year' (campus_electricity_twh) is stale (> 14 days since 2025-12-31)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "microsoft_emea_pue",
-        "message": "Measure 'Power usage effectiveness (PUE), Microsoft EMEA' (microsoft_emea_pue) is stale (> 14 days since 2025-06-30)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "microsoft_emea_wue",
-        "message": "Measure 'Water usage effectiveness (WUE), Microsoft EMEA' (microsoft_emea_wue) is stale (> 14 days since 2025-06-30)."
-      },
       {
         "kind": "stale_measure",
         "severity": "medium",
@@ -6287,8 +6727,26 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
+        "entity_id": "campus_electricity_twh",
+        "message": "Measure 'Electricity used in a year' (campus_electricity_twh) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "campus_new_plot_ha",
+        "message": "Measure 'Farmland bought in 2026' (campus_new_plot_ha) is stale (> 14 days since 2026-07-27)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
         "entity_id": "campus_staff",
         "message": "Measure 'People working on the campus' (campus_staff) is stale (> 14 days since 2025-05-01)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "campus_west_land_ha",
+        "message": "Measure 'Land bought for the expansion' (campus_west_land_ha) is stale (> 14 days since 2025-09-19)."
       },
       {
         "kind": "stale_measure",
@@ -6303,24 +6761,6 @@
         "message": "Measure 'Planned share of new jobs from the region' (campus_west_regional_share_pct) is stale (> 14 days since 2025-09-09)."
       },
       {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "campus_west_land_ha",
-        "message": "Measure 'Land bought for the expansion' (campus_west_land_ha) is stale (> 14 days since 2025-09-19)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "campus_new_plot_ha",
-        "message": "Measure 'Farmland bought in 2026' (campus_new_plot_ha) is stale (> 14 days since 2026-07-27)."
-      },
-      {
-        "kind": "needs_baseline_measure",
-        "severity": "medium",
-        "entity_id": "waste_heat_export_pct",
-        "message": "Measure 'Waste-heat recovery to Agriport greenhouses' (waste_heat_export_pct) needs a baseline value."
-      },
-      {
         "kind": "needs_baseline_measure",
         "severity": "medium",
         "entity_id": "liquid_cooled_rack_share_pct",
@@ -6331,6 +6771,54 @@
         "severity": "medium",
         "entity_id": "liquid_cooling_certified_tech_share_pct",
         "message": "Measure 'CET technicians certified for liquid cooling' (liquid_cooling_certified_tech_share_pct) needs a baseline value."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "microsoft_emea_pue",
+        "message": "Measure 'Power usage effectiveness (PUE), Microsoft EMEA' (microsoft_emea_pue) is stale (> 14 days since 2025-06-30)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "microsoft_emea_wue",
+        "message": "Measure 'Water usage effectiveness (WUE), Microsoft EMEA' (microsoft_emea_wue) is stale (> 14 days since 2025-06-30)."
+      },
+      {
+        "kind": "needs_baseline_measure",
+        "severity": "medium",
+        "entity_id": "waste_heat_export_pct",
+        "message": "Measure 'Waste-heat recovery to Agriport greenhouses' (waste_heat_export_pct) needs a baseline value."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "nl_datacenter_electricity_share_pct",
+        "message": "Measure 'Data center share of Dutch electricity' (nl_datacenter_electricity_share_pct) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "nl_datacenter_electricity_twh",
+        "message": "Measure 'Dutch data center electricity consumption' (nl_datacenter_electricity_twh) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "nl_colocation_capacity_mw",
+        "message": "Measure 'Dutch colocation data center power capacity' (nl_colocation_capacity_mw) is stale (> 14 days since 2024-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "nl_datacenter_power_capacity_mw",
+        "message": "Measure 'Dutch data center installed IT power capacity' (nl_datacenter_power_capacity_mw) is stale (> 14 days since 2023-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "nl_dc_capacity_mw",
+        "message": "Measure 'Netherlands data center IT power capacity' (nl_dc_capacity_mw) is stale (> 14 days since 2024-12-31)."
       }
     ]
   },
@@ -6339,6 +6827,37 @@
     "issues": []
   },
   "edition": "public",
+  "compare_family": "Grids and compute",
+  "compare_peers": [
+    {
+      "slug": "netherlands-tennet",
+      "name": "TenneT",
+      "country": "Netherlands",
+      "href": "/compare/netherlands-datacenter/netherlands-tennet",
+      "brief_href": "/compare/netherlands-datacenter/netherlands-tennet/brief"
+    },
+    {
+      "slug": "germany-frankfurt-dc",
+      "name": "Frankfurt FLAP-D Data Center & Grid",
+      "country": "Germany",
+      "href": "/compare/netherlands-datacenter/germany-frankfurt-dc",
+      "brief_href": "/compare/netherlands-datacenter/germany-frankfurt-dc/brief"
+    },
+    {
+      "slug": "us-pjm-datacenter",
+      "name": "Northern Virginia / PJM Data Center Alley & Grid",
+      "country": "United States",
+      "href": "/compare/netherlands-datacenter/us-pjm-datacenter",
+      "brief_href": "/compare/netherlands-datacenter/us-pjm-datacenter/brief"
+    },
+    {
+      "slug": "uae-ai-compute",
+      "name": "UAE AI Compute & Power Buildout",
+      "country": "United Arab Emirates",
+      "href": "/compare/netherlands-datacenter/uae-ai-compute",
+      "brief_href": "/compare/netherlands-datacenter/uae-ai-compute/brief"
+    }
+  ],
   "research": {
     "tech:self-healing-grid-algorithms-fa1595c7-97c8-4623-952a-0c0a7d4e14c2": {
       "level": 7,
@@ -6383,82 +6902,17 @@
             "title": "The Future Is Now"
           }
         }
-      ]
-    },
-    "tech:grid-digital-twins-0cf34342-77f4-462f-808b-a3ce9cf11d2c": {
-      "level": 8,
-      "explainer": "grid-digital-twins",
-      "explainer_text": {
-        "headline": "A live copy of the grid takes the fault first, so operators can test a response safely.",
-        "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
-      },
-      "description": [
-        "Grid digital twins are dynamic virtual replicas of electrical power systems, integrating real-time operational data with advanced simulation and physical modeling. They continuously ingest data from SCADA, AMI, and asset management systems to mirror grid conditions. This fusion of physics-based models and machine learning enables operators to test interventions and predict system responses with high accuracy.",
-        "The increasing complexity of modern grids, driven by variable renewables, distributed generation, and EV charging, challenges traditional planning tools. Digital twins offer a safe virtual environment to test contingency scenarios, evaluate infrastructure investments, validate new control algorithms, and optimize maintenance by predicting equipment degradation. This capability is crucial for maintaining reliability and accommodating cleaner, more flexible power systems.",
-        "Major utilities are deploying these platforms to support planning and operations, with early successes in renewable integration and outage response. As grids become more decentralized, digital twins are vital for stress-testing resilience against extreme weather and coordinating complex interactions across transmission, distribution, and smart devices."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "2019-09-11",
-          "event": "ORNL ran a grid digital twin fed by real-time sensor data beside a lab-scale grid. It flagged spoofed values as inconsistent with the model.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ornl.gov/news/seeing-double-digital-twin-secure-resilient-grid/",
-            "title": "Seeing double: Digital twin for a secure, resilient grid"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2020-06-17",
-          "event": "GE Digital released ADMS updates that create a Network Digital Twin of the entire network. Named customers are PPL, UK Power Networks and i-DE.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ge.com/news/press-releases/ge-digitals-adms-updates-drive-operations-visibility-power-restoration-automation",
-            "title": "GE Digital's ADMS updates drive operations visibility, power restoration, automation"
-          }
-        }
       ],
       "forecasts": [
         {
-          "year": 2023,
-          "statement": "The Digital Twin for Hydropower Systems Project, led by the Oak Ridge National Laboratory and Pacific Northwest Laboratory, aims to optimize operations and use real-time data for plant maintenance and cybersecurity.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Digitalization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-087"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "year": 2018,
+          "statement": "Self-Healing System Technology: phase not stated, plateau in 5-10 years",
           "verdict": null,
           "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "title": "Self-Healing System Technology",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        },
-        {
-          "year": 2024,
-          "statement": "Hydro plants have invested significantly in digital management for their equipment and systems, all with the aim of optimizing energy output and safety.",
-          "verdict": null,
-          "about": {
-            "title": "Digitalization",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-278"
-        },
-        {
-          "year": 2025,
-          "statement": "Industrial digital twins are transforming operations across sectors by providing real-time, AI-driven simulations of complex systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-167"
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-020"
         }
       ]
     },
@@ -6559,6 +7013,237 @@
         }
       ]
     },
+    "tech:hyperscale-ai-data-center-build-out-ff7fabae-6dfd-490e-bedb-f2884723ece6": {
+      "level": 7,
+      "explainer": "hyperscale-ai-data-center-build-out",
+      "explainer_text": {
+        "headline": "Gulf states are building AI compute at home, closer to the users it serves.",
+        "caption": "Local halls, fed by low-cost fossil and renewable energy, are meant to cut latency and keep model training and deployment under domestic control. Full operation is still in progress."
+      },
+      "description": [
+        "The Gulf region is witnessing an unprecedented surge in data center construction, primarily focused on AI infrastructure. Saudi Arabia's $2.7 billion Hexagon Data Centre initiative and the UAE's ambitious Stargate project, targeting 1GW of AI compute, exemplify this trend. Major tech players like Google Cloud and Microsoft are committing billions to establish AI hubs, underscoring the region's strategic importance.",
+        "This rapid expansion is fueled by a desire for AI sovereignty, enabling domestic control over AI model training and deployment. Owning this physical infrastructure reduces latency for regional users and provides leverage in global tech partnerships. The convergence of abundant, low-cost energy (both fossil and renewable), a strategic geographical location bridging Europe and Asia, and substantial sovereign capital positions the Gulf as a prime location for hosting these critical compute facilities. The potential repurposing of projects like NEOM towards data center infrastructure highlights the pragmatic adaptation to market demands.",
+        "While significant progress has been made in establishing the physical infrastructure, the full operationalization and widespread commercial deployment of these AI-dedicated data centers are still in progress. The current phase represents a system prototype within operational environments, with ongoing construction and integration of advanced AI compute capabilities."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2024-09-12",
+          "event": "Groq and Aramco Digital announced a partnership to build the largest AI inference data center in Saudi Arabia, using Groq LPUs and offered through Aramco Digital's nawat marketplace.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://groq.com/blog/groq-aramco-data-center-partnership",
+            "title": "Groq and Aramco Digital Partner to Establish World-leading Data Center"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-02-10",
+          "event": "Groq said it was delivering AI inference to customers worldwide through GroqCloud from its Dammam data center, built with Aramco Digital. A trade report dated 2025-02-09 says GroqCloud was live on 19,000 LPUs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://groq.com/news/saudi-arabia-announces-1-5-billion-expansion-to-fuel-ai-powered-economy-with-ai-tech-leader-groq",
+            "title": "Saudi Arabia Announces $1.5 Billion Expansion to Fuel AI-powered Economy with AI Tech Leader Groq"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
+          "verdict": null,
+          "about": {
+            "title": "National AI compute infrastructure (AI hypercenters)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
+        },
+        {
+          "year": 2026,
+          "statement": "The race for AI supremacy has supercharged data centers. Hyperscale AI data centers pack powerful computer chips into synchronized clusters.",
+          "verdict": null,
+          "about": {
+            "title": "Hyperscale AI data centers",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2026-010"
+        }
+      ]
+    },
+    "tech:grid-digital-twins-0cf34342-77f4-462f-808b-a3ce9cf11d2c": {
+      "level": 8,
+      "explainer": "grid-digital-twins",
+      "explainer_text": {
+        "headline": "A live copy of the grid takes the fault first, so operators can test a response safely.",
+        "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
+      },
+      "description": [
+        "Grid digital twins are dynamic virtual replicas of electrical power systems, integrating real-time operational data with advanced simulation and physical modeling. They continuously ingest data from SCADA, AMI, and asset management systems to mirror grid conditions. This fusion of physics-based models and machine learning enables operators to test interventions and predict system responses with high accuracy.",
+        "The increasing complexity of modern grids, driven by variable renewables, distributed generation, and EV charging, challenges traditional planning tools. Digital twins offer a safe virtual environment to test contingency scenarios, evaluate infrastructure investments, validate new control algorithms, and optimize maintenance by predicting equipment degradation. This capability is crucial for maintaining reliability and accommodating cleaner, more flexible power systems.",
+        "Major utilities are deploying these platforms to support planning and operations, with early successes in renewable integration and outage response. As grids become more decentralized, digital twins are vital for stress-testing resilience against extreme weather and coordinating complex interactions across transmission, distribution, and smart devices."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "2019-09-11",
+          "event": "ORNL ran a grid digital twin fed by real-time sensor data beside a lab-scale grid. It flagged spoofed values as inconsistent with the model.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ornl.gov/news/seeing-double-digital-twin-secure-resilient-grid/",
+            "title": "Seeing double: Digital twin for a secure, resilient grid"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2020-06-17",
+          "event": "GE Digital released ADMS updates that create a Network Digital Twin of the entire network. Named customers are PPL, UK Power Networks and i-DE.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ge.com/news/press-releases/ge-digitals-adms-updates-drive-operations-visibility-power-restoration-automation",
+            "title": "GE Digital's ADMS updates drive operations visibility, power restoration, automation"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "The Digital Twin for Hydropower Systems Project, led by the Oak Ridge National Laboratory and Pacific Northwest Laboratory, aims to optimize operations and use real-time data for plant maintenance and cybersecurity.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Digitalization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-087"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        },
+        {
+          "year": 2024,
+          "statement": "Hydro plants have invested significantly in digital management for their equipment and systems, all with the aim of optimizing energy output and safety.",
+          "verdict": null,
+          "about": {
+            "title": "Digitalization",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-278"
+        },
+        {
+          "year": 2025,
+          "statement": "Industrial digital twins are transforming operations across sectors by providing real-time, AI-driven simulations of complex systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-167"
+        }
+      ]
+    },
+    "tech:grid-forming-inverters-046bb48b-2274-4444-a159-6f5ed0a9f1f4": {
+      "level": 8,
+      "explainer": "grid-forming-inverters",
+      "explainer_text": {
+        "headline": "A grid-forming inverter sets voltage and frequency itself instead of following the grid.",
+        "caption": "Its software behaves like a spinning generator, so it can keep an islanded grid running."
+      },
+      "description": [
+        "Grid-forming inverters actively set and maintain grid voltage and frequency, unlike grid-following inverters, which synchronize to an existing grid. Their controls emulate synchronous generator behavior, including inertia, using droop control, virtual synchronous machine algorithms and fast current limiting. They can also provide black-start capability and fault current contribution. HVDC converters and offshore wind substations adopt similar grid-forming controls.",
+        "Grid-forming battery systems are deployed for synthetic inertia and stability services, and some can keep island grids stable. Regulatory frameworks are beginning to compensate grid-forming services, and policy rewards inertia.",
+        "By May 2026, grid-forming batteries operate commercially at transmission scale, for example Blackhillock (200 MW/400 MWh, 2025) and Western Downs (540 MW). Australia's grid operators have pioneered grid-forming requirements and deployments in renewable projects. The UK's Stability Pathfinder is a large grid-forming demonstration project."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1973",
+          "event": "Alberto patent (US 3864620) describes synchronizing parallel static inverters by power droops, the root of droop-based grid-forming control.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
+            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2007-10",
+          "event": "Beck and Hesse apply the virtual synchronous machine (VISMA), an inverter emulating a synchronous generator, at the 9th Int. Conf. on Electrical Power Quality and Utilisation.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
+            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2010-05",
+          "event": "Zhong and Weiss publish the synchronverter, an inverter that mimics a synchronous generator. Its abstract reports simulation and experimental results, with a low-voltage, low-power unit tested on a grid. I did not open the paper's full text.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ablesci.com/scholar/paper?id=3DmpjpV6E",
+            "title": "Synchronverters: Inverters That Mimic Synchronous Generators"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2016-12-27",
+          "event": "The last PV unit with virtual synchronous machine control is connected and commissioned at the State Grid wind-solar-storage station in Zhangbei. The world's first VSM demonstration project starts trial operation.",
+          "confidence": "high",
+          "source": {
+            "url": "http://paper.people.com.cn/zgnyb/html/2017-01/02/content_1740630.htm",
+            "title": "虚拟同步机示范工程投运"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-12-27",
+          "event": "State Grid commissions the world's first renewable station with virtual synchronous machine function in Zhangbei: 59 retrofitted wind turbines (118 MW), 24 PV inverters (12 MW) and two new 5 MW station-type VSMs.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.escn.com.cn/news/show-486704.html",
+            "title": "世界首个具备虚拟同步机功能新能源电站建成投运"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2018-09",
+          "event": "ElectraNet's Dalrymple North 30 MW/8 MWh battery on the Yorke Peninsula ran in islanding mode and supplied local consumers cut off from the main grid, while AGL's Wattle Point wind farm output was set to zero. Commissioning was still under way.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://reneweconomy.com.au/south-australias-second-big-battery-takes-peninsula-off-grid-as-tests-continue-83320",
+            "title": "South Australia's second big battery takes peninsula off grid as tests continue"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2022-07-27",
+          "event": "AEMO approves Neoen's Hornsdale Power Reserve to provide inertia services with Tesla grid-forming Virtual Machine Mode (about 2,000 MWs equivalent inertia).",
+          "confidence": "medium",
+          "source": {
+            "url": "http://www.pv-magazine.com/2022/07/27/tesla-big-battery-begins-providing-inertia-grid-services-at-scale-in-world-first-in-australia/",
+            "title": "Tesla big battery begins providing inertia grid services at scale in world first in Australia"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "As grids transition to renewable energy sources, challenges such as reduced inertia, extreme weather events, and increasing demand spikes make stability solutions more critical than ever.",
+          "verdict": null,
+          "about": {
+            "title": "Grid Instability",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-346"
+        }
+      ]
+    },
     "tech:hyperscale-data-center-corridor-0a3aa986-9bbb-4df7-8d83-b14bcd9b4780": {
       "level": 9,
       "explainer": "hyperscale-data-center-corridor",
@@ -6601,6 +7286,132 @@
             "url": "https://www.malaymail.com/news/malaysia/2025/09/25/malaysias-policy-push-turns-johor-into-top-asia-pacific-data-centre-destination/192322",
             "title": "Malaysia's policy push turns Johor into top Asia-Pacific data centre destination"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
+          "verdict": null,
+          "about": {
+            "title": "National AI compute infrastructure (AI hypercenters)",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
+        }
+      ]
+    },
+    "tech:high-temperature-industrial-heat-pumps-2f6fc03d-6212-4b28-9714-aa7bfcc4dfdf": {
+      "level": 6,
+      "explainer": "industrial-heat-pumps",
+      "explainer_text": {
+        "headline": "An electric compressor lifts waste heat to the temperature of industrial steam.",
+        "caption": "Plants can retire fossil fuel boilers and run on heat they used to throw away."
+      },
+      "description": [
+        "Industrial heat pumps now utilize advanced refrigerants (hydrofluoroolefins, CO₂ transcritical cycles), magnetic compression, or vapor recompression to deliver 150–200°C steam with coefficients of performance above 3. They capture low-grade waste heat from sources like chillers, kilns, or wastewater and upgrade it to replace fossil fuel boilers in sectors such as food processing, pulp & paper, textiles, and chemical plants. Modular skid designs facilitate integration with existing steam networks, while predictive controls optimize operation based on electricity prices and demand-response signals.",
+        "Deployments in several markets demonstrate 30–60% energy savings and rapid paybacks, particularly when paired with renewable power purchase agreements. Corporations pursuing Science Based Targets are installing these heat pumps alongside electrified dryers or hydrogen-ready furnaces, creating hybrid heat systems that offer resilience against fuel price volatility. District heating operators are also leveraging large-scale heat pumps to utilize river or data center waste heat, contributing to urban network decarbonization.",
+        "The technology is currently at TRL 6–7. Key barriers include high initial capital costs, permitting challenges associated with flammable refrigerants, and a limited familiarity among engineering, procurement, and construction (EPC) contractors. Public incentives, such as the EU Innovation Fund, and green loans are stimulating early adoption. Concurrently, standards bodies are updating pressure vessel codes and developing training programs. As supply chains mature, high-temperature heat pumps are expected to become a standard component of industrial electrification strategies."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1852",
+          "event": "William Thomson (Lord Kelvin) proposed a machine that uses work to pull heat from the cold and concentrate it elsewhere, a 'heat multiplier': the heat pump principle.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aveva.com/en/our-industrial-life/type/article/the-history-and-future-of-the-heat-pump/",
+            "title": "The history and future of the heat pump"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2021-08-31",
+          "event": "TNO and IBK built and tested a two-stage steam-producing heat pump (150 kW thermal) on a purpose-built test rig and reached the 150 °C, 4.8 bar steam design point. Test date is not given; this is the paper date.",
+          "confidence": "low",
+          "source": {
+            "url": "https://iifiir.org/en/fridoc/design-and-experimental-results-of-a-two-stage-steam-producing-145752",
+            "title": "Design and Experimental Results of a Two-Stage Steam Producing Industrial Heat Pump"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2021-04-28",
+          "event": "SINTEF, NTNU and Tocircle ran a water-based high-temperature heat pump delivering up to 180 °C at Tocircle's facility in Glomfjord (Free2Heat project).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sintef.no/en/latest-news/2021/developing-the-worlds-hottest-heat-pump-ever/",
+            "title": "Developing the world's hottest heat pump ever"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Heat pumps are electric appliances that can both cool and heat buildings, and wider adoption could substantially reduce emissions",
+          "verdict": "hit",
+          "about": {
+            "title": "Heat pumps",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2024-009"
+        }
+      ]
+    },
+    "tech:tropical-climate-data-center-cooling-1432cd13-d38e-4b2d-96d2-346bc341628c": {
+      "level": 7,
+      "explainer": "tropical-climate-data-center-cooling",
+      "explainer_text": {
+        "headline": "Servers sit in a liquid that does not conduct electricity, and it takes heat straight off the chips.",
+        "caption": "Pilots in Thailand show 40 to 50% less cooling energy than conventional air cooling, in a region where the air stays above 30°C."
+      },
+      "description": [
+        "Southeast Asian data centers are addressing the challenge of cooling servers in equatorial climates where ambient temperatures consistently exceed 30°C. Traditional air cooling methods are becoming energy-prohibitive, leading to the adoption of more efficient technologies such as liquid immersion cooling, direct-to-chip cooling, and waste heat recovery systems.",
+        "In Thailand, data centers within the EEC are piloting liquid immersion tanks, submerging servers in dielectric fluids. This approach has demonstrated a significant reduction in cooling energy consumption, ranging from 40-50% compared to conventional air cooling. Concurrently, facilities in Malaysia's Johor region are experimenting with capturing waste heat from servers for agricultural applications, including powering vertical farms and food dehydration processes.",
+        "These innovations, driven by substantial data center investments in the region, have the potential to become essential for any tropical country developing AI infrastructure. Solving equatorial data center efficiency at scale could provide a blueprint for Africa, South America, South Asia, and the Pacific Islands."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2022-04-27",
+          "event": "STT GDC, Schneider Electric and Iceotope announced an immersion liquid cooling proof of concept at STT GDC's R&D Centre of Excellence in Singapore.",
+          "confidence": "low",
+          "source": {
+            "url": "https://datacentrereview.com/2022/04/st-telemedia-partners-with-iceotope-schneider-electric-in-liquid-cooling-poc/",
+            "title": "ST Telemedia partners with Iceotope & Schneider Electric in liquid cooling POC"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2023-11-29",
+          "event": "NUS and NTU launched the Sustainable Tropical Data Centre Testbed, a 770 m2 facility that is up and running and tests tropical cooling, including an immersion tank.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ntu.edu.sg/research/research-at-ntu/detail/boosting-singapore-s-competitiveness-in-sustainable-data-centres-with-the-world-s-first-tropical-climate-data-centre-testbed",
+            "title": "Boosting Singapore's competitiveness in sustainable data centres with the world's first tropical climate data centre testbed"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-04-24",
+          "event": "STT GDC launched a direct-to-chip liquid cooling showcase at STT Bangkok 1. The release says the system is already operational there and supports live AI customers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sttgdc.com/newsroom/stt-gdc-unveils-direct-to-chip-liquid-cooling-showcase-in-thailand",
+            "title": "STT GDC unveils direct-to-chip liquid cooling showcase in Thailand"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "As hyperscale data centers continue to consume large amounts of water and AI workloads grow more intensive, traditional air-based cooling methods will likely become insufficient.",
+          "verdict": null,
+          "about": {
+            "title": "Advanced Cooling Technologies",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-454"
         }
       ]
     },
@@ -6656,6 +7467,38 @@
             "url": "https://ercim-news.ercim.eu/en73/special/trading-sugar-beet-quotas-secure-multiparty-computation-in-practice",
             "title": "Trading Sugar Beet Quotas: Secure Multiparty Computation in Practice"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "It would be fantastic to see more constructions for zk-proofs that fill the gaps in the multidimensional space of these tradeoffs.",
+          "verdict": "renamed",
+          "about": {
+            "title": "Zero-knowledge proofs, multi-party computation and post-quantum cryptography",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2023-041"
+        },
+        {
+          "year": 2022,
+          "statement": "During the next 18 to 24 months, we expect to see more organizations explore opportunities to create seamless, secure data-sharing capabilities that can help them monetize their own information assets",
+          "verdict": "faded",
+          "about": {
+            "title": "Data sharing and privacy-preserving computation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2022-001"
+        },
+        {
+          "year": 2025,
+          "statement": "Advanced cryptographic technology, particularly “zero-knowledge proofs” (ZKPs), is revolutionizing blockchain capabilities.",
+          "verdict": null,
+          "about": {
+            "title": "Advanced Cyptography for Privacy and Efficiency",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-132"
         }
       ]
     },
@@ -7087,274 +7930,6 @@
         }
       ]
     },
-    "tech:hyperscale-ai-data-center-build-out-ff7fabae-6dfd-490e-bedb-f2884723ece6": {
-      "level": 7,
-      "explainer": "hyperscale-ai-data-center-build-out",
-      "explainer_text": {
-        "headline": "Gulf states are building AI compute at home, closer to the users it serves.",
-        "caption": "Local halls, fed by low-cost fossil and renewable energy, are meant to cut latency and keep model training and deployment under domestic control. Full operation is still in progress."
-      },
-      "description": [
-        "The Gulf region is witnessing an unprecedented surge in data center construction, primarily focused on AI infrastructure. Saudi Arabia's $2.7 billion Hexagon Data Centre initiative and the UAE's ambitious Stargate project, targeting 1GW of AI compute, exemplify this trend. Major tech players like Google Cloud and Microsoft are committing billions to establish AI hubs, underscoring the region's strategic importance.",
-        "This rapid expansion is fueled by a desire for AI sovereignty, enabling domestic control over AI model training and deployment. Owning this physical infrastructure reduces latency for regional users and provides leverage in global tech partnerships. The convergence of abundant, low-cost energy (both fossil and renewable), a strategic geographical location bridging Europe and Asia, and substantial sovereign capital positions the Gulf as a prime location for hosting these critical compute facilities. The potential repurposing of projects like NEOM towards data center infrastructure highlights the pragmatic adaptation to market demands.",
-        "While significant progress has been made in establishing the physical infrastructure, the full operationalization and widespread commercial deployment of these AI-dedicated data centers are still in progress. The current phase represents a system prototype within operational environments, with ongoing construction and integration of advanced AI compute capabilities."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2024-09-12",
-          "event": "Groq and Aramco Digital announced a partnership to build the largest AI inference data center in Saudi Arabia, using Groq LPUs and offered through Aramco Digital's nawat marketplace.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://groq.com/blog/groq-aramco-data-center-partnership",
-            "title": "Groq and Aramco Digital Partner to Establish World-leading Data Center"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-02-10",
-          "event": "Groq said it was delivering AI inference to customers worldwide through GroqCloud from its Dammam data center, built with Aramco Digital. A trade report dated 2025-02-09 says GroqCloud was live on 19,000 LPUs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://groq.com/news/saudi-arabia-announces-1-5-billion-expansion-to-fuel-ai-powered-economy-with-ai-tech-leader-groq",
-            "title": "Saudi Arabia Announces $1.5 Billion Expansion to Fuel AI-powered Economy with AI Tech Leader Groq"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "Over the next five to 10 years, I believe that a world-class Hypercenter will need to develop about three to six gigawatts of installed capacity to keep a seat at the table of frontier AI.",
-          "verdict": null,
-          "about": {
-            "title": "National AI compute infrastructure (AI hypercenters)",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2025-046"
-        },
-        {
-          "year": 2026,
-          "statement": "The race for AI supremacy has supercharged data centers. Hyperscale AI data centers pack powerful computer chips into synchronized clusters.",
-          "verdict": null,
-          "about": {
-            "title": "Hyperscale AI data centers",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2026-010"
-        }
-      ]
-    },
-    "tech:tropical-climate-data-center-cooling-1432cd13-d38e-4b2d-96d2-346bc341628c": {
-      "level": 7,
-      "explainer": "tropical-climate-data-center-cooling",
-      "explainer_text": {
-        "headline": "Servers sit in a liquid that does not conduct electricity, and it takes heat straight off the chips.",
-        "caption": "Pilots in Thailand show 40 to 50% less cooling energy than conventional air cooling, in a region where the air stays above 30°C."
-      },
-      "description": [
-        "Southeast Asian data centers are addressing the challenge of cooling servers in equatorial climates where ambient temperatures consistently exceed 30°C. Traditional air cooling methods are becoming energy-prohibitive, leading to the adoption of more efficient technologies such as liquid immersion cooling, direct-to-chip cooling, and waste heat recovery systems.",
-        "In Thailand, data centers within the EEC are piloting liquid immersion tanks, submerging servers in dielectric fluids. This approach has demonstrated a significant reduction in cooling energy consumption, ranging from 40-50% compared to conventional air cooling. Concurrently, facilities in Malaysia's Johor region are experimenting with capturing waste heat from servers for agricultural applications, including powering vertical farms and food dehydration processes.",
-        "These innovations, driven by substantial data center investments in the region, have the potential to become essential for any tropical country developing AI infrastructure. Solving equatorial data center efficiency at scale could provide a blueprint for Africa, South America, South Asia, and the Pacific Islands."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "2022-04-27",
-          "event": "STT GDC, Schneider Electric and Iceotope announced an immersion liquid cooling proof of concept at STT GDC's R&D Centre of Excellence in Singapore.",
-          "confidence": "low",
-          "source": {
-            "url": "https://datacentrereview.com/2022/04/st-telemedia-partners-with-iceotope-schneider-electric-in-liquid-cooling-poc/",
-            "title": "ST Telemedia partners with Iceotope & Schneider Electric in liquid cooling POC"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2023-11-29",
-          "event": "NUS and NTU launched the Sustainable Tropical Data Centre Testbed, a 770 m2 facility that is up and running and tests tropical cooling, including an immersion tank.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ntu.edu.sg/research/research-at-ntu/detail/boosting-singapore-s-competitiveness-in-sustainable-data-centres-with-the-world-s-first-tropical-climate-data-centre-testbed",
-            "title": "Boosting Singapore's competitiveness in sustainable data centres with the world's first tropical climate data centre testbed"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-04-24",
-          "event": "STT GDC launched a direct-to-chip liquid cooling showcase at STT Bangkok 1. The release says the system is already operational there and supports live AI customers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.sttgdc.com/newsroom/stt-gdc-unveils-direct-to-chip-liquid-cooling-showcase-in-thailand",
-            "title": "STT GDC unveils direct-to-chip liquid cooling showcase in Thailand"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "As hyperscale data centers continue to consume large amounts of water and AI workloads grow more intensive, traditional air-based cooling methods will likely become insufficient.",
-          "verdict": null,
-          "about": {
-            "title": "Advanced Cooling Technologies",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-454"
-        }
-      ]
-    },
-    "tech:high-temperature-industrial-heat-pumps-2f6fc03d-6212-4b28-9714-aa7bfcc4dfdf": {
-      "level": 6,
-      "explainer": "industrial-heat-pumps",
-      "explainer_text": {
-        "headline": "An electric compressor lifts waste heat to the temperature of industrial steam.",
-        "caption": "Plants can retire fossil fuel boilers and run on heat they used to throw away."
-      },
-      "description": [
-        "Industrial heat pumps now utilize advanced refrigerants (hydrofluoroolefins, CO₂ transcritical cycles), magnetic compression, or vapor recompression to deliver 150–200°C steam with coefficients of performance above 3. They capture low-grade waste heat from sources like chillers, kilns, or wastewater and upgrade it to replace fossil fuel boilers in sectors such as food processing, pulp & paper, textiles, and chemical plants. Modular skid designs facilitate integration with existing steam networks, while predictive controls optimize operation based on electricity prices and demand-response signals.",
-        "Deployments in several markets demonstrate 30–60% energy savings and rapid paybacks, particularly when paired with renewable power purchase agreements. Corporations pursuing Science Based Targets are installing these heat pumps alongside electrified dryers or hydrogen-ready furnaces, creating hybrid heat systems that offer resilience against fuel price volatility. District heating operators are also leveraging large-scale heat pumps to utilize river or data center waste heat, contributing to urban network decarbonization.",
-        "The technology is currently at TRL 6–7. Key barriers include high initial capital costs, permitting challenges associated with flammable refrigerants, and a limited familiarity among engineering, procurement, and construction (EPC) contractors. Public incentives, such as the EU Innovation Fund, and green loans are stimulating early adoption. Concurrently, standards bodies are updating pressure vessel codes and developing training programs. As supply chains mature, high-temperature heat pumps are expected to become a standard component of industrial electrification strategies."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1852",
-          "event": "William Thomson (Lord Kelvin) proposed a machine that uses work to pull heat from the cold and concentrate it elsewhere, a 'heat multiplier': the heat pump principle.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.aveva.com/en/our-industrial-life/type/article/the-history-and-future-of-the-heat-pump/",
-            "title": "The history and future of the heat pump"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2021-08-31",
-          "event": "TNO and IBK built and tested a two-stage steam-producing heat pump (150 kW thermal) on a purpose-built test rig and reached the 150 °C, 4.8 bar steam design point. Test date is not given; this is the paper date.",
-          "confidence": "low",
-          "source": {
-            "url": "https://iifiir.org/en/fridoc/design-and-experimental-results-of-a-two-stage-steam-producing-145752",
-            "title": "Design and Experimental Results of a Two-Stage Steam Producing Industrial Heat Pump"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2021-04-28",
-          "event": "SINTEF, NTNU and Tocircle ran a water-based high-temperature heat pump delivering up to 180 °C at Tocircle's facility in Glomfjord (Free2Heat project).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.sintef.no/en/latest-news/2021/developing-the-worlds-hottest-heat-pump-ever/",
-            "title": "Developing the world's hottest heat pump ever"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "Heat pumps are electric appliances that can both cool and heat buildings, and wider adoption could substantially reduce emissions",
-          "verdict": "hit",
-          "about": {
-            "title": "Heat pumps",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2024-009"
-        }
-      ]
-    },
-    "tech:grid-forming-inverters-046bb48b-2274-4444-a159-6f5ed0a9f1f4": {
-      "level": 8,
-      "explainer": "grid-forming-inverters",
-      "explainer_text": {
-        "headline": "A grid-forming inverter sets voltage and frequency itself instead of following the grid.",
-        "caption": "Its software behaves like a spinning generator, so it can keep an islanded grid running."
-      },
-      "description": [
-        "Grid-forming inverters actively set and maintain grid voltage and frequency, unlike grid-following inverters, which synchronize to an existing grid. Their controls emulate synchronous generator behavior, including inertia, using droop control, virtual synchronous machine algorithms and fast current limiting. They can also provide black-start capability and fault current contribution. HVDC converters and offshore wind substations adopt similar grid-forming controls.",
-        "Grid-forming battery systems are deployed for synthetic inertia and stability services, and some can keep island grids stable. Regulatory frameworks are beginning to compensate grid-forming services, and policy rewards inertia.",
-        "By May 2026, grid-forming batteries operate commercially at transmission scale, for example Blackhillock (200 MW/400 MWh, 2025) and Western Downs (540 MW). Australia's grid operators have pioneered grid-forming requirements and deployments in renewable projects. The UK's Stability Pathfinder is a large grid-forming demonstration project."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1973",
-          "event": "Alberto patent (US 3864620) describes synchronizing parallel static inverters by power droops, the root of droop-based grid-forming control.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
-            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "2007-10",
-          "event": "Beck and Hesse apply the virtual synchronous machine (VISMA), an inverter emulating a synchronous generator, at the 9th Int. Conf. on Electrical Power Quality and Utilisation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
-            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2010-05",
-          "event": "Zhong and Weiss publish the synchronverter, an inverter that mimics a synchronous generator. Its abstract reports simulation and experimental results, with a low-voltage, low-power unit tested on a grid. I did not open the paper's full text.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ablesci.com/scholar/paper?id=3DmpjpV6E",
-            "title": "Synchronverters: Inverters That Mimic Synchronous Generators"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2016-12-27",
-          "event": "The last PV unit with virtual synchronous machine control is connected and commissioned at the State Grid wind-solar-storage station in Zhangbei. The world's first VSM demonstration project starts trial operation.",
-          "confidence": "high",
-          "source": {
-            "url": "http://paper.people.com.cn/zgnyb/html/2017-01/02/content_1740630.htm",
-            "title": "虚拟同步机示范工程投运"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-12-27",
-          "event": "State Grid commissions the world's first renewable station with virtual synchronous machine function in Zhangbei: 59 retrofitted wind turbines (118 MW), 24 PV inverters (12 MW) and two new 5 MW station-type VSMs.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.escn.com.cn/news/show-486704.html",
-            "title": "世界首个具备虚拟同步机功能新能源电站建成投运"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09",
-          "event": "ElectraNet's Dalrymple North 30 MW/8 MWh battery on the Yorke Peninsula ran in islanding mode and supplied local consumers cut off from the main grid, while AGL's Wattle Point wind farm output was set to zero. Commissioning was still under way.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://reneweconomy.com.au/south-australias-second-big-battery-takes-peninsula-off-grid-as-tests-continue-83320",
-            "title": "South Australia's second big battery takes peninsula off grid as tests continue"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-07-27",
-          "event": "AEMO approves Neoen's Hornsdale Power Reserve to provide inertia services with Tesla grid-forming Virtual Machine Mode (about 2,000 MWs equivalent inertia).",
-          "confidence": "medium",
-          "source": {
-            "url": "http://www.pv-magazine.com/2022/07/27/tesla-big-battery-begins-providing-inertia-grid-services-at-scale-in-world-first-in-australia/",
-            "title": "Tesla big battery begins providing inertia grid services at scale in world first in Australia"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "As grids transition to renewable energy sources, challenges such as reduced inertia, extreme weather events, and increasing demand spikes make stability solutions more critical than ever.",
-          "verdict": null,
-          "about": {
-            "title": "Grid Instability",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-346"
-        }
-      ]
-    },
     "tech:trusted-data-trust-infrastructures-30e82087-cd81-4344-a895-0427432856d4": {
       "level": 7,
       "explainer": "trusted-data-trust-infrastructures",
@@ -7407,6 +7982,18 @@
             "url": "https://mpc.cs.berkeley.edu/posts/Crypto-SecureNed",
             "title": "Deployments NCSC-NL SecureNed"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2022,
+          "statement": "During the next 18 to 24 months, we expect to see more organizations explore opportunities to create seamless, secure data-sharing capabilities that can help them monetize their own information assets",
+          "verdict": "faded",
+          "about": {
+            "title": "Data sharing and privacy-preserving computation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2022-001"
         }
       ]
     },
