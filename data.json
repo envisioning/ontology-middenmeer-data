@@ -7512,6 +7512,63 @@
         }
       ]
     },
+    "tech:tropical-climate-data-center-cooling-1432cd13-d38e-4b2d-96d2-346bc341628c": {
+      "level": 7,
+      "explainer": "tropical-climate-data-center-cooling",
+      "explainer_text": {
+        "headline": "Servers sit in a liquid that does not conduct electricity, and it takes heat straight off the chips.",
+        "caption": "Pilots in Thailand show 40 to 50% less cooling energy than conventional air cooling, in a region where the air stays above 30°C."
+      },
+      "description": [
+        "Southeast Asian data centers are addressing the challenge of cooling servers in equatorial climates where ambient temperatures consistently exceed 30°C. Traditional air cooling methods are becoming energy-prohibitive, leading to the adoption of more efficient technologies such as liquid immersion cooling, direct-to-chip cooling, and waste heat recovery systems.",
+        "In Thailand, data centers within the EEC are piloting liquid immersion tanks, submerging servers in dielectric fluids. This approach has demonstrated a significant reduction in cooling energy consumption, ranging from 40-50% compared to conventional air cooling. Concurrently, facilities in Malaysia's Johor region are experimenting with capturing waste heat from servers for agricultural applications, including powering vertical farms and food dehydration processes.",
+        "These innovations, driven by substantial data center investments in the region, have the potential to become essential for any tropical country developing AI infrastructure. Solving equatorial data center efficiency at scale could provide a blueprint for Africa, South America, South Asia, and the Pacific Islands."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2022-04-27",
+          "event": "STT GDC, Schneider Electric and Iceotope announced an immersion liquid cooling proof of concept at STT GDC's R&D Centre of Excellence in Singapore.",
+          "confidence": "low",
+          "source": {
+            "url": "https://datacentrereview.com/2022/04/st-telemedia-partners-with-iceotope-schneider-electric-in-liquid-cooling-poc/",
+            "title": "ST Telemedia partners with Iceotope & Schneider Electric in liquid cooling POC"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2023-11-29",
+          "event": "NUS and NTU launched the Sustainable Tropical Data Centre Testbed, a 770 m2 facility that is up and running and tests tropical cooling, including an immersion tank.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ntu.edu.sg/research/research-at-ntu/detail/boosting-singapore-s-competitiveness-in-sustainable-data-centres-with-the-world-s-first-tropical-climate-data-centre-testbed",
+            "title": "Boosting Singapore's competitiveness in sustainable data centres with the world's first tropical climate data centre testbed"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-04-24",
+          "event": "STT GDC launched a direct-to-chip liquid cooling showcase at STT Bangkok 1. The release says the system is already operational there and supports live AI customers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sttgdc.com/newsroom/stt-gdc-unveils-direct-to-chip-liquid-cooling-showcase-in-thailand",
+            "title": "STT GDC unveils direct-to-chip liquid cooling showcase in Thailand"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "As hyperscale data centers continue to consume large amounts of water and AI workloads grow more intensive, traditional air-based cooling methods will likely become insufficient.",
+          "verdict": null,
+          "about": {
+            "title": "Advanced Cooling Technologies",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-454"
+        }
+      ]
+    },
     "tech:solid-state-batteries-0f476923-17bc-44ef-b5b1-880ab3dd6404": {
       "level": 6,
       "explainer": "solid-state-batteries",
@@ -7830,63 +7887,6 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-337"
-        }
-      ]
-    },
-    "tech:tropical-climate-data-center-cooling-1432cd13-d38e-4b2d-96d2-346bc341628c": {
-      "level": 7,
-      "explainer": "tropical-climate-data-center-cooling",
-      "explainer_text": {
-        "headline": "Servers sit in a liquid that does not conduct electricity, and it takes heat straight off the chips.",
-        "caption": "Pilots in Thailand show 40 to 50% less cooling energy than conventional air cooling, in a region where the air stays above 30°C."
-      },
-      "description": [
-        "Southeast Asian data centers are addressing the challenge of cooling servers in equatorial climates where ambient temperatures consistently exceed 30°C. Traditional air cooling methods are becoming energy-prohibitive, leading to the adoption of more efficient technologies such as liquid immersion cooling, direct-to-chip cooling, and waste heat recovery systems.",
-        "In Thailand, data centers within the EEC are piloting liquid immersion tanks, submerging servers in dielectric fluids. This approach has demonstrated a significant reduction in cooling energy consumption, ranging from 40-50% compared to conventional air cooling. Concurrently, facilities in Malaysia's Johor region are experimenting with capturing waste heat from servers for agricultural applications, including powering vertical farms and food dehydration processes.",
-        "These innovations, driven by substantial data center investments in the region, have the potential to become essential for any tropical country developing AI infrastructure. Solving equatorial data center efficiency at scale could provide a blueprint for Africa, South America, South Asia, and the Pacific Islands."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "2022-04-27",
-          "event": "STT GDC, Schneider Electric and Iceotope announced an immersion liquid cooling proof of concept at STT GDC's R&D Centre of Excellence in Singapore.",
-          "confidence": "low",
-          "source": {
-            "url": "https://datacentrereview.com/2022/04/st-telemedia-partners-with-iceotope-schneider-electric-in-liquid-cooling-poc/",
-            "title": "ST Telemedia partners with Iceotope & Schneider Electric in liquid cooling POC"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2023-11-29",
-          "event": "NUS and NTU launched the Sustainable Tropical Data Centre Testbed, a 770 m2 facility that is up and running and tests tropical cooling, including an immersion tank.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ntu.edu.sg/research/research-at-ntu/detail/boosting-singapore-s-competitiveness-in-sustainable-data-centres-with-the-world-s-first-tropical-climate-data-centre-testbed",
-            "title": "Boosting Singapore's competitiveness in sustainable data centres with the world's first tropical climate data centre testbed"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-04-24",
-          "event": "STT GDC launched a direct-to-chip liquid cooling showcase at STT Bangkok 1. The release says the system is already operational there and supports live AI customers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.sttgdc.com/newsroom/stt-gdc-unveils-direct-to-chip-liquid-cooling-showcase-in-thailand",
-            "title": "STT GDC unveils direct-to-chip liquid cooling showcase in Thailand"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "As hyperscale data centers continue to consume large amounts of water and AI workloads grow more intensive, traditional air-based cooling methods will likely become insufficient.",
-          "verdict": null,
-          "about": {
-            "title": "Advanced Cooling Technologies",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-454"
         }
       ]
     },
