@@ -6859,220 +6859,6 @@
     }
   ],
   "research": {
-    "tech:solid-state-batteries-0f476923-17bc-44ef-b5b1-880ab3dd6404": {
-      "level": 6,
-      "explainer": "solid-state-batteries",
-      "explainer_text": {
-        "headline": "A solid layer replaces the liquid, so the anode can be lithium metal instead of graphite.",
-        "caption": "The cell can be more compact and hold more energy, with no flammable liquid electrolyte inside."
-      },
-      "description": [
-        "A solid-state battery replaces the liquid or gel electrolyte of a lithium-ion cell with a solid material: a ceramic, glass, polymer or composite. Removing the flammable liquid improves thermal stability and safety. Solid electrolytes also physically block the lithium dendrites that cause short circuits. They enable lithium-metal or anode-less anodes, which have higher energy density than graphite. Solid-state designs also allow thinner separators and more compact cells.",
-        "As of December 2025, pouch-type solid-state cells exceed 430 Wh/kg. Solid-state batteries would give EVs 500+ miles of range, and the cells can charge in minutes. Roll-to-roll or dry-process manufacturing offers a path to scale solid-state cells.",
-        "Several automakers announced pilot production or deployment plans for the mid-to-late 2020s. Toyota said it will commercialize solid-state batteries in 2027-2028. As of August 2026, the US faces intense competition from China (CATL, BYD) in solid-state development. Remaining hurdles include stable electrode-electrolyte interfaces over many cycles. Room-temperature ionic conductivity and operating pressure also remain hurdles."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1834",
-          "event": "Michael Faraday identified the solid electrolytes silver sulfide and lead(II) fluoride, the base of solid-state ionics.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
-            "title": "Solid-state battery"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1986",
-          "event": "Keiichi Kanehori is credited with the earliest thin-film solid-state battery with a lithium electrolyte (related Solid State Ionics paper dated 1983).",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
-            "title": "Solid-state battery"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1992-02",
-          "event": "ORNL builds rechargeable thin-film cells with a lithium anode, a sputtered amorphous lithium phosphate nitride (LiPON) solid electrolyte and an amorphous vanadium oxide cathode: 3.6-3.7 V, 130 µAh/cm2.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/10133440",
-            "title": "New amorphous thin-film lithium electrolyte and rechargeable microbattery"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2012-09",
-          "event": "Toyota demonstrates a prototype all-solid-state lithium battery with the sulfide superionic electrolyte Li10GeP2S12 as the power source for an electric scooter at a green technology seminar.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://phys.org/news/2012-09-toyota-solid-state-lithium-superionic.html",
-            "title": "Toyota shows off all solid state lithium superionic conductor based prototype battery"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-08",
-          "event": "Toyota gets license plate registration for a vehicle with an all-solid-state battery and conducts test drives on public roads (reported 2021-09).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.thedrive.com/news/42287/toyota-is-road-testing-a-prototype-solid-state-battery-ev",
-            "title": "Toyota Is Road Testing a Prototype Solid-State Battery EV"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2011,
-          "statement": "High-energy cells for cheaper electric cars",
-          "verdict": null,
-          "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-003"
-        },
-        {
-          "year": 2023,
-          "statement": "The lithium-ion battery is almost ubiquitous in phones, computers, and electric vehicles.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-117"
-        },
-        {
-          "year": 2024,
-          "statement": "Introducing a groundbreaking leap in making battery-powered flight a reality, NASA’s Solid-state Architecture Batteries for Enhanced Rechargeability and Safety (SABERS) team has unveiled a sulfur selenium prototype battery with a high energy density of 500 watt-hours per kilogram.",
-          "verdict": null,
-          "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-307"
-        },
-        {
-          "year": 2025,
-          "statement": "Solid-state batteries replace conventional liquid electrolytes with solid materials, improving safety, lifespan, and energy density for electric vehicles (EVs) and grid storage.",
-          "verdict": null,
-          "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-337"
-        }
-      ]
-    },
-    "tech:solid-state-batteries-2df8d421-4e67-42df-92fa-5173d3f951bb": {
-      "level": 6,
-      "explainer": "solid-state-batteries",
-      "explainer_text": {
-        "headline": "A solid layer replaces the liquid, so the anode can be lithium metal instead of graphite.",
-        "caption": "The cell can be more compact and hold more energy, with no flammable liquid electrolyte inside."
-      },
-      "description": [
-        "A solid-state battery replaces the liquid or gel electrolyte of a lithium-ion cell with a solid material: a ceramic, glass, polymer or composite. Removing the flammable liquid improves thermal stability and safety. Solid electrolytes also physically block the lithium dendrites that cause short circuits. They enable lithium-metal or anode-less anodes, which have higher energy density than graphite. Solid-state designs also allow thinner separators and more compact cells.",
-        "As of December 2025, pouch-type solid-state cells exceed 430 Wh/kg. Solid-state batteries would give EVs 500+ miles of range, and the cells can charge in minutes. Roll-to-roll or dry-process manufacturing offers a path to scale solid-state cells.",
-        "Several automakers announced pilot production or deployment plans for the mid-to-late 2020s. Toyota said it will commercialize solid-state batteries in 2027-2028. As of August 2026, the US faces intense competition from China (CATL, BYD) in solid-state development. Remaining hurdles include stable electrode-electrolyte interfaces over many cycles. Room-temperature ionic conductivity and operating pressure also remain hurdles."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1834",
-          "event": "Michael Faraday identified the solid electrolytes silver sulfide and lead(II) fluoride, the base of solid-state ionics.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
-            "title": "Solid-state battery"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1986",
-          "event": "Keiichi Kanehori is credited with the earliest thin-film solid-state battery with a lithium electrolyte (related Solid State Ionics paper dated 1983).",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
-            "title": "Solid-state battery"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1992-02",
-          "event": "ORNL builds rechargeable thin-film cells with a lithium anode, a sputtered amorphous lithium phosphate nitride (LiPON) solid electrolyte and an amorphous vanadium oxide cathode: 3.6-3.7 V, 130 µAh/cm2.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/10133440",
-            "title": "New amorphous thin-film lithium electrolyte and rechargeable microbattery"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2012-09",
-          "event": "Toyota demonstrates a prototype all-solid-state lithium battery with the sulfide superionic electrolyte Li10GeP2S12 as the power source for an electric scooter at a green technology seminar.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://phys.org/news/2012-09-toyota-solid-state-lithium-superionic.html",
-            "title": "Toyota shows off all solid state lithium superionic conductor based prototype battery"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-08",
-          "event": "Toyota gets license plate registration for a vehicle with an all-solid-state battery and conducts test drives on public roads (reported 2021-09).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.thedrive.com/news/42287/toyota-is-road-testing-a-prototype-solid-state-battery-ev",
-            "title": "Toyota Is Road Testing a Prototype Solid-State Battery EV"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2011,
-          "statement": "High-energy cells for cheaper electric cars",
-          "verdict": null,
-          "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-003"
-        },
-        {
-          "year": 2023,
-          "statement": "The lithium-ion battery is almost ubiquitous in phones, computers, and electric vehicles.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-117"
-        },
-        {
-          "year": 2024,
-          "statement": "Introducing a groundbreaking leap in making battery-powered flight a reality, NASA’s Solid-state Architecture Batteries for Enhanced Rechargeability and Safety (SABERS) team has unveiled a sulfur selenium prototype battery with a high energy density of 500 watt-hours per kilogram.",
-          "verdict": null,
-          "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-307"
-        },
-        {
-          "year": 2025,
-          "statement": "Solid-state batteries replace conventional liquid electrolytes with solid materials, improving safety, lifespan, and energy density for electric vehicles (EVs) and grid storage.",
-          "verdict": null,
-          "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-337"
-        }
-      ]
-    },
     "tech:self-healing-grid-algorithms-fa1595c7-97c8-4623-952a-0c0a7d4e14c2": {
       "level": 7,
       "explainer": "self-healing-grid-algorithms",
@@ -7284,110 +7070,90 @@
         }
       ]
     },
-    "tech:solid-state-batteries-064d3848-076a-44fa-822f-0c4e12905924": {
-      "level": 6,
-      "explainer": "solid-state-batteries",
+    "tech:secure-multi-party-computation-platforms-08db450e-7e2a-4cd1-9812-06bf4bff9b1b": {
+      "level": 7,
+      "explainer": "secure-multi-party-computation-platforms",
       "explainer_text": {
-        "headline": "A solid layer replaces the liquid, so the anode can be lithium metal instead of graphite.",
-        "caption": "The cell can be more compact and hold more energy, with no flammable liquid electrolyte inside."
+        "headline": "Organizations analyze data together by computing on split shares instead of pooling raw records.",
+        "caption": "No single participant can access another's raw information, yet all of them can draw a collective insight."
       },
       "description": [
-        "A solid-state battery replaces the liquid or gel electrolyte of a lithium-ion cell with a solid material: a ceramic, glass, polymer or composite. Removing the flammable liquid improves thermal stability and safety. Solid electrolytes also physically block the lithium dendrites that cause short circuits. They enable lithium-metal or anode-less anodes, which have higher energy density than graphite. Solid-state designs also allow thinner separators and more compact cells.",
-        "As of December 2025, pouch-type solid-state cells exceed 430 Wh/kg. Solid-state batteries would give EVs 500+ miles of range, and the cells can charge in minutes. Roll-to-roll or dry-process manufacturing offers a path to scale solid-state cells.",
-        "Several automakers announced pilot production or deployment plans for the mid-to-late 2020s. Toyota said it will commercialize solid-state batteries in 2027-2028. As of August 2026, the US faces intense competition from China (CATL, BYD) in solid-state development. Remaining hurdles include stable electrode-electrolyte interfaces over many cycles. Room-temperature ionic conductivity and operating pressure also remain hurdles."
+        "Secure Multi-Party Computation (MPC) uses cryptographic protocols to allow multiple parties to jointly compute a function over their private inputs without revealing those inputs. This is achieved through techniques like secret sharing, homomorphic encryption, and garbled circuits, ensuring that participants only learn the final result. Even with potential collusion, privacy guarantees are maintained up to a defined threshold.",
+        "MPC is vital for trust and verification systems where collaboration is needed but data sharing is restricted by regulations, competition, or privacy concerns. It enables financial institutions to detect fraud collectively, identity services to verify users across watchlists, and supply chains to confirm provenance without exposing sensitive business data. This technology facilitates partnerships previously impossible due to regulations like GDPR or competitive sensitivities, reducing reliance on trusted central authorities.",
+        "Early deployments are appearing in finance, healthcare, and government for anti-money laundering, collaborative research, and secure voting. As efficiency and standardization improve, MPC is becoming a key component of zero-trust architectures and privacy-by-design systems. Its convergence with blockchain and trusted execution environments points to future distributed, privacy-preserving computations."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1834",
-          "event": "Michael Faraday identified the solid electrolytes silver sulfide and lead(II) fluoride, the base of solid-state ionics.",
-          "confidence": "low",
+          "reached_on": "1982-11",
+          "event": "Yao introduced secure two-party computation with the millionaires' problem: compute a function of two private inputs without revealing more.",
+          "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
-            "title": "Solid-state battery"
+            "url": "https://en.wikipedia.org/wiki/Yao%27s_Millionaires%27_problem",
+            "title": "Yao's Millionaires' problem"
           }
         },
         {
-          "level": 3,
-          "reached_on": "1986",
-          "event": "Keiichi Kanehori is credited with the earliest thin-film solid-state battery with a lithium electrolyte (related Solid State Ionics paper dated 1983).",
-          "confidence": "low",
+          "level": 2,
+          "reached_on": "1987",
+          "event": "Goldreich, Micali and Wigderson generalised secure computation to many parties and any function.",
+          "confidence": "medium",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
-            "title": "Solid-state battery"
+            "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
+            "title": "Secure multi-party computation"
           }
         },
         {
           "level": 4,
-          "reached_on": "1992-02",
-          "event": "ORNL builds rechargeable thin-film cells with a lithium anode, a sputtered amorphous lithium phosphate nitride (LiPON) solid electrolyte and an amorphous vanadium oxide cathode: 3.6-3.7 V, 130 µAh/cm2.",
-          "confidence": "medium",
+          "reached_on": "2004-08",
+          "event": "Fairplay, the first full implementation of generic secure two-party computation, with a compiler and timed experiments in LAN and WAN settings.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.osti.gov/biblio/10133440",
-            "title": "New amorphous thin-film lithium electrolyte and rechargeable microbattery"
+            "url": "https://www.usenix.org/legacy/event/sec04/tech/malkhi/malkhi_html/index.html",
+            "title": "Fairplay: A Secure Two-Party Computation System"
           }
         },
         {
-          "level": 5,
-          "reached_on": "2012-09",
-          "event": "Toyota demonstrates a prototype all-solid-state lithium battery with the sulfide superionic electrolyte Li10GeP2S12 as the power source for an electric scooter at a green technology seminar.",
-          "confidence": "medium",
+          "level": 7,
+          "reached_on": "2008-01-14",
+          "event": "Danish sugar beet contract auction ran on MPC with about 1,200 farmer bidders. Danisco, DKS and SIMAP acted as distributed auctioneers.",
+          "confidence": "high",
           "source": {
-            "url": "https://phys.org/news/2012-09-toyota-solid-state-lithium-superionic.html",
-            "title": "Toyota shows off all solid state lithium superionic conductor based prototype battery"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2020-08",
-          "event": "Toyota gets license plate registration for a vehicle with an all-solid-state battery and conducts test drives on public roads (reported 2021-09).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.thedrive.com/news/42287/toyota-is-road-testing-a-prototype-solid-state-battery-ev",
-            "title": "Toyota Is Road Testing a Prototype Solid-State Battery EV"
+            "url": "https://ercim-news.ercim.eu/en73/special/trading-sugar-beet-quotas-secure-multiparty-computation-in-practice",
+            "title": "Trading Sugar Beet Quotas: Secure Multiparty Computation in Practice"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2011,
-          "statement": "High-energy cells for cheaper electric cars",
-          "verdict": null,
+          "year": 2022,
+          "statement": "It would be fantastic to see more constructions for zk-proofs that fill the gaps in the multidimensional space of these tradeoffs.",
+          "verdict": "renamed",
           "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
+            "title": "Zero-knowledge proofs, multi-party computation and post-quantum cryptography",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-003"
+          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2023-041"
         },
         {
-          "year": 2023,
-          "statement": "The lithium-ion battery is almost ubiquitous in phones, computers, and electric vehicles.",
-          "verdict": "persisted",
+          "year": 2022,
+          "statement": "During the next 18 to 24 months, we expect to see more organizations explore opportunities to create seamless, secure data-sharing capabilities that can help them monetize their own information assets",
+          "verdict": "faded",
           "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
+            "title": "Data sharing and privacy-preserving computation",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-117"
-        },
-        {
-          "year": 2024,
-          "statement": "Introducing a groundbreaking leap in making battery-powered flight a reality, NASA’s Solid-state Architecture Batteries for Enhanced Rechargeability and Safety (SABERS) team has unveiled a sulfur selenium prototype battery with a high energy density of 500 watt-hours per kilogram.",
-          "verdict": null,
-          "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-307"
+          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2022-001"
         },
         {
           "year": 2025,
-          "statement": "Solid-state batteries replace conventional liquid electrolytes with solid materials, improving safety, lifespan, and energy density for electric vehicles (EVs) and grid storage.",
+          "statement": "Advanced cryptographic technology, particularly “zero-knowledge proofs” (ZKPs), is revolutionizing blockchain capabilities.",
           "verdict": null,
           "about": {
-            "title": "Solid-State Batteries",
-            "relation": "same"
+            "title": "Advanced Cyptography for Privacy and Efficiency",
+            "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-337"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-132"
         }
       ]
     },
@@ -7679,33 +7445,33 @@
         }
       ]
     },
-    "tech:secure-multi-party-computation-platforms-08db450e-7e2a-4cd1-9812-06bf4bff9b1b": {
+    "tech:trusted-data-trust-infrastructures-30e82087-cd81-4344-a895-0427432856d4": {
       "level": 7,
-      "explainer": "secure-multi-party-computation-platforms",
+      "explainer": "trusted-data-trust-infrastructures",
       "explainer_text": {
-        "headline": "Organizations analyze data together by computing on split shares instead of pooling raw records.",
-        "caption": "No single participant can access another's raw information, yet all of them can draw a collective insight."
+        "headline": "Partners analyze sensitive data together without exposing the raw records.",
+        "caption": "Each owner keeps control: access rules are enforced by the system itself, and an audit trail is built in."
       },
       "description": [
-        "Secure Multi-Party Computation (MPC) uses cryptographic protocols to allow multiple parties to jointly compute a function over their private inputs without revealing those inputs. This is achieved through techniques like secret sharing, homomorphic encryption, and garbled circuits, ensuring that participants only learn the final result. Even with potential collusion, privacy guarantees are maintained up to a defined threshold.",
-        "MPC is vital for trust and verification systems where collaboration is needed but data sharing is restricted by regulations, competition, or privacy concerns. It enables financial institutions to detect fraud collectively, identity services to verify users across watchlists, and supply chains to confirm provenance without exposing sensitive business data. This technology facilitates partnerships previously impossible due to regulations like GDPR or competitive sensitivities, reducing reliance on trusted central authorities.",
-        "Early deployments are appearing in finance, healthcare, and government for anti-money laundering, collaborative research, and secure voting. As efficiency and standardization improve, MPC is becoming a key component of zero-trust architectures and privacy-by-design systems. Its convergence with blockchain and trusted execution environments points to future distributed, privacy-preserving computations."
+        "Trusted Data-Trust Infrastructures combine confidential computing, homomorphic encryption, and secure multi-party computation with federated identity and programmable governance. This allows sensitive data to be analyzed collectively without exposing raw information, ensuring sovereignty, security, and regulatory compliance. Granular access controls and audit trails are embedded, enabling scenarios for intelligence agencies, critical infrastructure operators, and financial regulators to share threat indicators or vulnerabilities while maintaining strict compartmentalization.",
+        "The strategic value lies in overcoming trust deficits that hinder data collaboration on systemic risks. By making governance technically enforceable, these infrastructures address fears of losing control or violating regulations. This facilitates coordinated defence for allied nations on cyber threats and enables collective mechanisms for financial crime detection across jurisdictions, preventing data hoarding and ensuring reciprocity.",
+        "Early pilots are underway within NATO and Five Eyes for cyber threat intelligence sharing, and financial regulators are exploring frameworks for detecting cross-border illicit finance. These infrastructures align with data sovereignty and zero-trust trends, offering a path for continued collaboration amidst geopolitical fragmentation. Future development focuses on standardizing governance, expanding participation, and integrating real-time analytics."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1982-11",
-          "event": "Yao introduced secure two-party computation with the millionaires' problem: compute a function of two private inputs without revealing more.",
-          "confidence": "medium",
+          "reached_on": "1978",
+          "event": "Rivest, Adleman and Dertouzos propose privacy homomorphisms: computing on encrypted data.",
+          "confidence": "high",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Yao%27s_Millionaires%27_problem",
-            "title": "Yao's Millionaires' problem"
+            "url": "https://en.wikipedia.org/wiki/Homomorphic_encryption",
+            "title": "Homomorphic encryption"
           }
         },
         {
           "level": 2,
-          "reached_on": "1987",
-          "event": "Goldreich, Micali and Wigderson generalised secure computation to many parties and any function.",
+          "reached_on": "1982",
+          "event": "Yao formulates secure two-party computation (the Millionaires' Problem): parties compute a joint function without revealing inputs. He generalised it in 1986.",
           "confidence": "medium",
           "source": {
             "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
@@ -7713,37 +7479,27 @@
           }
         },
         {
-          "level": 4,
+          "level": 3,
           "reached_on": "2004-08",
-          "event": "Fairplay, the first full implementation of generic secure two-party computation, with a compiler and timed experiments in LAN and WAN settings.",
-          "confidence": "high",
+          "event": "Fairplay, a full system for generic two-party secure function evaluation (compiler plus Yao-based evaluation), implemented and measured with several oblivious transfer variants.",
+          "confidence": "medium",
           "source": {
-            "url": "https://www.usenix.org/legacy/event/sec04/tech/malkhi/malkhi_html/index.html",
-            "title": "Fairplay: A Secure Two-Party Computation System"
+            "url": "https://www.usenix.org/legacy/event/sec04/tech/malkhi.html",
+            "title": "Fairplay - A Secure Two-Party Computation System"
           }
         },
         {
           "level": 7,
-          "reached_on": "2008-01-14",
-          "event": "Danish sugar beet contract auction ran on MPC with about 1,200 farmer bidders. Danisco, DKS and SIMAP acted as distributed auctioneers.",
-          "confidence": "high",
+          "reached_on": "2023-07",
+          "event": "NCSC-NL runs SecureNed, an MPC platform (Roseman Labs) where participants submit attack reports and private analytics run on the pooled data. About 100 participants. It was used for a national ransomware review and for Ukraine-conflict risk analysis.",
+          "confidence": "low",
           "source": {
-            "url": "https://ercim-news.ercim.eu/en73/special/trading-sugar-beet-quotas-secure-multiparty-computation-in-practice",
-            "title": "Trading Sugar Beet Quotas: Secure Multiparty Computation in Practice"
+            "url": "https://mpc.cs.berkeley.edu/posts/Crypto-SecureNed",
+            "title": "Deployments NCSC-NL SecureNed"
           }
         }
       ],
       "forecasts": [
-        {
-          "year": 2022,
-          "statement": "It would be fantastic to see more constructions for zk-proofs that fill the gaps in the multidimensional space of these tradeoffs.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Zero-knowledge proofs, multi-party computation and post-quantum cryptography",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/a16z-big-ideas-2023-041"
-        },
         {
           "year": 2022,
           "statement": "During the next 18 to 24 months, we expect to see more organizations explore opportunities to create seamless, secure data-sharing capabilities that can help them monetize their own information assets",
@@ -7753,87 +7509,20 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2022-001"
-        },
-        {
-          "year": 2025,
-          "statement": "Advanced cryptographic technology, particularly “zero-knowledge proofs” (ZKPs), is revolutionizing blockchain capabilities.",
-          "verdict": null,
-          "about": {
-            "title": "Advanced Cyptography for Privacy and Efficiency",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-132"
         }
       ]
     },
-    "tech:tropical-climate-data-center-cooling-1432cd13-d38e-4b2d-96d2-346bc341628c": {
-      "level": 7,
-      "explainer": "tropical-climate-data-center-cooling",
-      "explainer_text": {
-        "headline": "Servers sit in a liquid that does not conduct electricity, and it takes heat straight off the chips.",
-        "caption": "Pilots in Thailand show 40 to 50% less cooling energy than conventional air cooling, in a region where the air stays above 30°C."
-      },
-      "description": [
-        "Southeast Asian data centers are addressing the challenge of cooling servers in equatorial climates where ambient temperatures consistently exceed 30°C. Traditional air cooling methods are becoming energy-prohibitive, leading to the adoption of more efficient technologies such as liquid immersion cooling, direct-to-chip cooling, and waste heat recovery systems.",
-        "In Thailand, data centers within the EEC are piloting liquid immersion tanks, submerging servers in dielectric fluids. This approach has demonstrated a significant reduction in cooling energy consumption, ranging from 40-50% compared to conventional air cooling. Concurrently, facilities in Malaysia's Johor region are experimenting with capturing waste heat from servers for agricultural applications, including powering vertical farms and food dehydration processes.",
-        "These innovations, driven by substantial data center investments in the region, have the potential to become essential for any tropical country developing AI infrastructure. Solving equatorial data center efficiency at scale could provide a blueprint for Africa, South America, South Asia, and the Pacific Islands."
-      ],
-      "history": [
-        {
-          "level": 5,
-          "reached_on": "2022-04-27",
-          "event": "STT GDC, Schneider Electric and Iceotope announced an immersion liquid cooling proof of concept at STT GDC's R&D Centre of Excellence in Singapore.",
-          "confidence": "low",
-          "source": {
-            "url": "https://datacentrereview.com/2022/04/st-telemedia-partners-with-iceotope-schneider-electric-in-liquid-cooling-poc/",
-            "title": "ST Telemedia partners with Iceotope & Schneider Electric in liquid cooling POC"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2023-11-29",
-          "event": "NUS and NTU launched the Sustainable Tropical Data Centre Testbed, a 770 m2 facility that is up and running and tests tropical cooling, including an immersion tank.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.ntu.edu.sg/research/research-at-ntu/detail/boosting-singapore-s-competitiveness-in-sustainable-data-centres-with-the-world-s-first-tropical-climate-data-centre-testbed",
-            "title": "Boosting Singapore's competitiveness in sustainable data centres with the world's first tropical climate data centre testbed"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-04-24",
-          "event": "STT GDC launched a direct-to-chip liquid cooling showcase at STT Bangkok 1. The release says the system is already operational there and supports live AI customers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.sttgdc.com/newsroom/stt-gdc-unveils-direct-to-chip-liquid-cooling-showcase-in-thailand",
-            "title": "STT GDC unveils direct-to-chip liquid cooling showcase in Thailand"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2025,
-          "statement": "As hyperscale data centers continue to consume large amounts of water and AI workloads grow more intensive, traditional air-based cooling methods will likely become insufficient.",
-          "verdict": null,
-          "about": {
-            "title": "Advanced Cooling Technologies",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-454"
-        }
-      ]
-    },
-    "tech:all-solid-state-batteries-fa82a983-c89b-4460-a7ee-6e85778545fc": {
+    "tech:solid-state-batteries-0f476923-17bc-44ef-b5b1-880ab3dd6404": {
       "level": 6,
-      "explainer": "all-solid-state-batteries",
+      "explainer": "solid-state-batteries",
       "explainer_text": {
-        "headline": "A solid electrolyte replaces the liquid one, opening the way to lithium metal anodes.",
-        "caption": "This enables higher energy density and mitigates fire risk, though cost-effective mass production remains a challenge."
+        "headline": "A solid layer replaces the liquid, so the anode can be lithium metal instead of graphite.",
+        "caption": "The cell can be more compact and hold more energy, with no flammable liquid electrolyte inside."
       },
       "description": [
-        "A solid-state battery replaces the liquid or gel electrolyte of a lithium-ion cell with a solid material: a ceramic, glass, polymer or composite. Removing the flammable liquid improves thermal stability and safety. Solid electrolytes also physically block the lithium dendrites that cause short circuits. They enable lithium-metal or anode-less anodes, which have higher energy density than graphite. Solid-state designs also allow thinner separators and more compact cells.",
-        "As of December 2025, pouch-type solid-state cells exceed 430 Wh/kg. Solid-state batteries would give EVs 500+ miles of range, and the cells can charge in minutes. Roll-to-roll or dry-process manufacturing offers a path to scale solid-state cells.",
-        "Several automakers announced pilot production or deployment plans for the mid-to-late 2020s. Toyota said it will commercialize solid-state batteries in 2027-2028. As of August 2026, the US faces intense competition from China (CATL, BYD) in solid-state development. Remaining hurdles include stable electrode-electrolyte interfaces over many cycles. Room-temperature ionic conductivity and operating pressure also remain hurdles."
+        "A solid-state battery is a lithium-ion cell in which a solid material, such as a ceramic, glass, polymer or composite, replaces the liquid or gel electrolyte. The solid electrolyte physically blocks the growth of lithium dendrites, which cause short circuits. It also allows lithium-metal or anode-less designs, which give a higher energy density than graphite anodes.",
+        "Without a flammable liquid electrolyte, the cell has better thermal stability and is safer. Solid-state batteries could give electric vehicles ranges above 500 miles and charging in minutes. In March 2026, Samsung SDI showed an all-solid-state prototype with a volumetric energy density of 900 Wh/L that charges to 80% in 9 minutes.",
+        "By 2026, all-solid-state batteries had moved beyond laboratory demonstrations into pilot production, and several automakers had announced pilot production or deployment plans for the mid-to-late 2020s. Toyota targets commercialization in 2027-2028, and its partner Idemitsu Kosan broke ground on a solid electrolyte pilot plant in January 2026. Sumitomo Metal Mining has agreements to supply cathode material for Toyota's batteries and to mass-produce cathode materials. Samsung SDI targets mass production in the second half of 2027, and Korean manufacturers, which hold a substantial share of the global EV battery market, invest heavily in the technology. In China, CATL and BYD make significant progress and compete intensely; as of October 2026, CATL's development stood at TRL 4 with 20 Ah samples in testing, and it aims for small-scale production in 2027 and large-scale manufacturing around 2030. Key hurdles remain: stable interfaces between electrode and electrolyte over many cycles, high ionic conductivity at room temperature, and the operating pressure the cells need. Cost-effective mass production and long-term cycle life are also unsolved."
       ],
       "history": [
         {
@@ -7930,70 +7619,381 @@
         }
       ]
     },
-    "tech:trusted-data-trust-infrastructures-30e82087-cd81-4344-a895-0427432856d4": {
-      "level": 7,
-      "explainer": "trusted-data-trust-infrastructures",
+    "tech:solid-state-batteries-2df8d421-4e67-42df-92fa-5173d3f951bb": {
+      "level": 6,
+      "explainer": "solid-state-batteries",
       "explainer_text": {
-        "headline": "Partners analyze sensitive data together without exposing the raw records.",
-        "caption": "Each owner keeps control: access rules are enforced by the system itself, and an audit trail is built in."
+        "headline": "A solid layer replaces the liquid, so the anode can be lithium metal instead of graphite.",
+        "caption": "The cell can be more compact and hold more energy, with no flammable liquid electrolyte inside."
       },
       "description": [
-        "Trusted Data-Trust Infrastructures combine confidential computing, homomorphic encryption, and secure multi-party computation with federated identity and programmable governance. This allows sensitive data to be analyzed collectively without exposing raw information, ensuring sovereignty, security, and regulatory compliance. Granular access controls and audit trails are embedded, enabling scenarios for intelligence agencies, critical infrastructure operators, and financial regulators to share threat indicators or vulnerabilities while maintaining strict compartmentalization.",
-        "The strategic value lies in overcoming trust deficits that hinder data collaboration on systemic risks. By making governance technically enforceable, these infrastructures address fears of losing control or violating regulations. This facilitates coordinated defence for allied nations on cyber threats and enables collective mechanisms for financial crime detection across jurisdictions, preventing data hoarding and ensuring reciprocity.",
-        "Early pilots are underway within NATO and Five Eyes for cyber threat intelligence sharing, and financial regulators are exploring frameworks for detecting cross-border illicit finance. These infrastructures align with data sovereignty and zero-trust trends, offering a path for continued collaboration amidst geopolitical fragmentation. Future development focuses on standardizing governance, expanding participation, and integrating real-time analytics."
+        "A solid-state battery is a lithium-ion cell in which a solid material, such as a ceramic, glass, polymer or composite, replaces the liquid or gel electrolyte. The solid electrolyte physically blocks the growth of lithium dendrites, which cause short circuits. It also allows lithium-metal or anode-less designs, which give a higher energy density than graphite anodes.",
+        "Without a flammable liquid electrolyte, the cell has better thermal stability and is safer. Solid-state batteries could give electric vehicles ranges above 500 miles and charging in minutes. In March 2026, Samsung SDI showed an all-solid-state prototype with a volumetric energy density of 900 Wh/L that charges to 80% in 9 minutes.",
+        "By 2026, all-solid-state batteries had moved beyond laboratory demonstrations into pilot production, and several automakers had announced pilot production or deployment plans for the mid-to-late 2020s. Toyota targets commercialization in 2027-2028, and its partner Idemitsu Kosan broke ground on a solid electrolyte pilot plant in January 2026. Sumitomo Metal Mining has agreements to supply cathode material for Toyota's batteries and to mass-produce cathode materials. Samsung SDI targets mass production in the second half of 2027, and Korean manufacturers, which hold a substantial share of the global EV battery market, invest heavily in the technology. In China, CATL and BYD make significant progress and compete intensely; as of October 2026, CATL's development stood at TRL 4 with 20 Ah samples in testing, and it aims for small-scale production in 2027 and large-scale manufacturing around 2030. Key hurdles remain: stable interfaces between electrode and electrolyte over many cycles, high ionic conductivity at room temperature, and the operating pressure the cells need. Cost-effective mass production and long-term cycle life are also unsolved."
       ],
       "history": [
         {
           "level": 1,
-          "reached_on": "1978",
-          "event": "Rivest, Adleman and Dertouzos propose privacy homomorphisms: computing on encrypted data.",
-          "confidence": "high",
+          "reached_on": "1834",
+          "event": "Michael Faraday identified the solid electrolytes silver sulfide and lead(II) fluoride, the base of solid-state ionics.",
+          "confidence": "low",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Homomorphic_encryption",
-            "title": "Homomorphic encryption"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1982",
-          "event": "Yao formulates secure two-party computation (the Millionaires' Problem): parties compute a joint function without revealing inputs. He generalised it in 1986.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Secure_multi-party_computation",
-            "title": "Secure multi-party computation"
+            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
+            "title": "Solid-state battery"
           }
         },
         {
           "level": 3,
-          "reached_on": "2004-08",
-          "event": "Fairplay, a full system for generic two-party secure function evaluation (compiler plus Yao-based evaluation), implemented and measured with several oblivious transfer variants.",
-          "confidence": "medium",
+          "reached_on": "1986",
+          "event": "Keiichi Kanehori is credited with the earliest thin-film solid-state battery with a lithium electrolyte (related Solid State Ionics paper dated 1983).",
+          "confidence": "low",
           "source": {
-            "url": "https://www.usenix.org/legacy/event/sec04/tech/malkhi.html",
-            "title": "Fairplay - A Secure Two-Party Computation System"
+            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
+            "title": "Solid-state battery"
           }
         },
         {
-          "level": 7,
-          "reached_on": "2023-07",
-          "event": "NCSC-NL runs SecureNed, an MPC platform (Roseman Labs) where participants submit attack reports and private analytics run on the pooled data. About 100 participants. It was used for a national ransomware review and for Ukraine-conflict risk analysis.",
-          "confidence": "low",
+          "level": 4,
+          "reached_on": "1992-02",
+          "event": "ORNL builds rechargeable thin-film cells with a lithium anode, a sputtered amorphous lithium phosphate nitride (LiPON) solid electrolyte and an amorphous vanadium oxide cathode: 3.6-3.7 V, 130 µAh/cm2.",
+          "confidence": "medium",
           "source": {
-            "url": "https://mpc.cs.berkeley.edu/posts/Crypto-SecureNed",
-            "title": "Deployments NCSC-NL SecureNed"
+            "url": "https://www.osti.gov/biblio/10133440",
+            "title": "New amorphous thin-film lithium electrolyte and rechargeable microbattery"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2012-09",
+          "event": "Toyota demonstrates a prototype all-solid-state lithium battery with the sulfide superionic electrolyte Li10GeP2S12 as the power source for an electric scooter at a green technology seminar.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://phys.org/news/2012-09-toyota-solid-state-lithium-superionic.html",
+            "title": "Toyota shows off all solid state lithium superionic conductor based prototype battery"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-08",
+          "event": "Toyota gets license plate registration for a vehicle with an all-solid-state battery and conducts test drives on public roads (reported 2021-09).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.thedrive.com/news/42287/toyota-is-road-testing-a-prototype-solid-state-battery-ev",
+            "title": "Toyota Is Road Testing a Prototype Solid-State Battery EV"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2022,
-          "statement": "During the next 18 to 24 months, we expect to see more organizations explore opportunities to create seamless, secure data-sharing capabilities that can help them monetize their own information assets",
-          "verdict": "faded",
+          "year": 2011,
+          "statement": "High-energy cells for cheaper electric cars",
+          "verdict": null,
           "about": {
-            "title": "Data sharing and privacy-preserving computation",
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-003"
+        },
+        {
+          "year": 2023,
+          "statement": "The lithium-ion battery is almost ubiquitous in phones, computers, and electric vehicles.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-117"
+        },
+        {
+          "year": 2024,
+          "statement": "Introducing a groundbreaking leap in making battery-powered flight a reality, NASA’s Solid-state Architecture Batteries for Enhanced Rechargeability and Safety (SABERS) team has unveiled a sulfur selenium prototype battery with a high energy density of 500 watt-hours per kilogram.",
+          "verdict": null,
+          "about": {
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-307"
+        },
+        {
+          "year": 2025,
+          "statement": "Solid-state batteries replace conventional liquid electrolytes with solid materials, improving safety, lifespan, and energy density for electric vehicles (EVs) and grid storage.",
+          "verdict": null,
+          "about": {
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-337"
+        }
+      ]
+    },
+    "tech:solid-state-batteries-064d3848-076a-44fa-822f-0c4e12905924": {
+      "level": 6,
+      "explainer": "solid-state-batteries",
+      "explainer_text": {
+        "headline": "A solid layer replaces the liquid, so the anode can be lithium metal instead of graphite.",
+        "caption": "The cell can be more compact and hold more energy, with no flammable liquid electrolyte inside."
+      },
+      "description": [
+        "A solid-state battery is a lithium-ion cell in which a solid material, such as a ceramic, glass, polymer or composite, replaces the liquid or gel electrolyte. The solid electrolyte physically blocks the growth of lithium dendrites, which cause short circuits. It also allows lithium-metal or anode-less designs, which give a higher energy density than graphite anodes.",
+        "Without a flammable liquid electrolyte, the cell has better thermal stability and is safer. Solid-state batteries could give electric vehicles ranges above 500 miles and charging in minutes. In March 2026, Samsung SDI showed an all-solid-state prototype with a volumetric energy density of 900 Wh/L that charges to 80% in 9 minutes.",
+        "By 2026, all-solid-state batteries had moved beyond laboratory demonstrations into pilot production, and several automakers had announced pilot production or deployment plans for the mid-to-late 2020s. Toyota targets commercialization in 2027-2028, and its partner Idemitsu Kosan broke ground on a solid electrolyte pilot plant in January 2026. Sumitomo Metal Mining has agreements to supply cathode material for Toyota's batteries and to mass-produce cathode materials. Samsung SDI targets mass production in the second half of 2027, and Korean manufacturers, which hold a substantial share of the global EV battery market, invest heavily in the technology. In China, CATL and BYD make significant progress and compete intensely; as of October 2026, CATL's development stood at TRL 4 with 20 Ah samples in testing, and it aims for small-scale production in 2027 and large-scale manufacturing around 2030. Key hurdles remain: stable interfaces between electrode and electrolyte over many cycles, high ionic conductivity at room temperature, and the operating pressure the cells need. Cost-effective mass production and long-term cycle life are also unsolved."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1834",
+          "event": "Michael Faraday identified the solid electrolytes silver sulfide and lead(II) fluoride, the base of solid-state ionics.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
+            "title": "Solid-state battery"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1986",
+          "event": "Keiichi Kanehori is credited with the earliest thin-film solid-state battery with a lithium electrolyte (related Solid State Ionics paper dated 1983).",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
+            "title": "Solid-state battery"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1992-02",
+          "event": "ORNL builds rechargeable thin-film cells with a lithium anode, a sputtered amorphous lithium phosphate nitride (LiPON) solid electrolyte and an amorphous vanadium oxide cathode: 3.6-3.7 V, 130 µAh/cm2.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/10133440",
+            "title": "New amorphous thin-film lithium electrolyte and rechargeable microbattery"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2012-09",
+          "event": "Toyota demonstrates a prototype all-solid-state lithium battery with the sulfide superionic electrolyte Li10GeP2S12 as the power source for an electric scooter at a green technology seminar.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://phys.org/news/2012-09-toyota-solid-state-lithium-superionic.html",
+            "title": "Toyota shows off all solid state lithium superionic conductor based prototype battery"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-08",
+          "event": "Toyota gets license plate registration for a vehicle with an all-solid-state battery and conducts test drives on public roads (reported 2021-09).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.thedrive.com/news/42287/toyota-is-road-testing-a-prototype-solid-state-battery-ev",
+            "title": "Toyota Is Road Testing a Prototype Solid-State Battery EV"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2011,
+          "statement": "High-energy cells for cheaper electric cars",
+          "verdict": null,
+          "about": {
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-003"
+        },
+        {
+          "year": 2023,
+          "statement": "The lithium-ion battery is almost ubiquitous in phones, computers, and electric vehicles.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-117"
+        },
+        {
+          "year": 2024,
+          "statement": "Introducing a groundbreaking leap in making battery-powered flight a reality, NASA’s Solid-state Architecture Batteries for Enhanced Rechargeability and Safety (SABERS) team has unveiled a sulfur selenium prototype battery with a high energy density of 500 watt-hours per kilogram.",
+          "verdict": null,
+          "about": {
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-307"
+        },
+        {
+          "year": 2025,
+          "statement": "Solid-state batteries replace conventional liquid electrolytes with solid materials, improving safety, lifespan, and energy density for electric vehicles (EVs) and grid storage.",
+          "verdict": null,
+          "about": {
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-337"
+        }
+      ]
+    },
+    "tech:tropical-climate-data-center-cooling-1432cd13-d38e-4b2d-96d2-346bc341628c": {
+      "level": 7,
+      "explainer": "tropical-climate-data-center-cooling",
+      "explainer_text": {
+        "headline": "Servers sit in a liquid that does not conduct electricity, and it takes heat straight off the chips.",
+        "caption": "Pilots in Thailand show 40 to 50% less cooling energy than conventional air cooling, in a region where the air stays above 30°C."
+      },
+      "description": [
+        "Southeast Asian data centers are addressing the challenge of cooling servers in equatorial climates where ambient temperatures consistently exceed 30°C. Traditional air cooling methods are becoming energy-prohibitive, leading to the adoption of more efficient technologies such as liquid immersion cooling, direct-to-chip cooling, and waste heat recovery systems.",
+        "In Thailand, data centers within the EEC are piloting liquid immersion tanks, submerging servers in dielectric fluids. This approach has demonstrated a significant reduction in cooling energy consumption, ranging from 40-50% compared to conventional air cooling. Concurrently, facilities in Malaysia's Johor region are experimenting with capturing waste heat from servers for agricultural applications, including powering vertical farms and food dehydration processes.",
+        "These innovations, driven by substantial data center investments in the region, have the potential to become essential for any tropical country developing AI infrastructure. Solving equatorial data center efficiency at scale could provide a blueprint for Africa, South America, South Asia, and the Pacific Islands."
+      ],
+      "history": [
+        {
+          "level": 5,
+          "reached_on": "2022-04-27",
+          "event": "STT GDC, Schneider Electric and Iceotope announced an immersion liquid cooling proof of concept at STT GDC's R&D Centre of Excellence in Singapore.",
+          "confidence": "low",
+          "source": {
+            "url": "https://datacentrereview.com/2022/04/st-telemedia-partners-with-iceotope-schneider-electric-in-liquid-cooling-poc/",
+            "title": "ST Telemedia partners with Iceotope & Schneider Electric in liquid cooling POC"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2023-11-29",
+          "event": "NUS and NTU launched the Sustainable Tropical Data Centre Testbed, a 770 m2 facility that is up and running and tests tropical cooling, including an immersion tank.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.ntu.edu.sg/research/research-at-ntu/detail/boosting-singapore-s-competitiveness-in-sustainable-data-centres-with-the-world-s-first-tropical-climate-data-centre-testbed",
+            "title": "Boosting Singapore's competitiveness in sustainable data centres with the world's first tropical climate data centre testbed"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-04-24",
+          "event": "STT GDC launched a direct-to-chip liquid cooling showcase at STT Bangkok 1. The release says the system is already operational there and supports live AI customers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sttgdc.com/newsroom/stt-gdc-unveils-direct-to-chip-liquid-cooling-showcase-in-thailand",
+            "title": "STT GDC unveils direct-to-chip liquid cooling showcase in Thailand"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2025,
+          "statement": "As hyperscale data centers continue to consume large amounts of water and AI workloads grow more intensive, traditional air-based cooling methods will likely become insufficient.",
+          "verdict": null,
+          "about": {
+            "title": "Advanced Cooling Technologies",
             "relation": "narrower"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2022-001"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-454"
+        }
+      ]
+    },
+    "tech:all-solid-state-batteries-fa82a983-c89b-4460-a7ee-6e85778545fc": {
+      "level": 6,
+      "explainer": "all-solid-state-batteries",
+      "explainer_text": {
+        "headline": "A solid electrolyte replaces the liquid one, opening the way to lithium metal anodes.",
+        "caption": "This enables higher energy density and mitigates fire risk, though cost-effective mass production remains a challenge."
+      },
+      "description": [
+        "A solid-state battery is a lithium-ion cell in which a solid material, such as a ceramic, glass, polymer or composite, replaces the liquid or gel electrolyte. The solid electrolyte physically blocks the growth of lithium dendrites, which cause short circuits. It also allows lithium-metal or anode-less designs, which give a higher energy density than graphite anodes.",
+        "Without a flammable liquid electrolyte, the cell has better thermal stability and is safer. Solid-state batteries could give electric vehicles ranges above 500 miles and charging in minutes. In March 2026, Samsung SDI showed an all-solid-state prototype with a volumetric energy density of 900 Wh/L that charges to 80% in 9 minutes.",
+        "By 2026, all-solid-state batteries had moved beyond laboratory demonstrations into pilot production, and several automakers had announced pilot production or deployment plans for the mid-to-late 2020s. Toyota targets commercialization in 2027-2028, and its partner Idemitsu Kosan broke ground on a solid electrolyte pilot plant in January 2026. Sumitomo Metal Mining has agreements to supply cathode material for Toyota's batteries and to mass-produce cathode materials. Samsung SDI targets mass production in the second half of 2027, and Korean manufacturers, which hold a substantial share of the global EV battery market, invest heavily in the technology. In China, CATL and BYD make significant progress and compete intensely; as of October 2026, CATL's development stood at TRL 4 with 20 Ah samples in testing, and it aims for small-scale production in 2027 and large-scale manufacturing around 2030. Key hurdles remain: stable interfaces between electrode and electrolyte over many cycles, high ionic conductivity at room temperature, and the operating pressure the cells need. Cost-effective mass production and long-term cycle life are also unsolved."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1834",
+          "event": "Michael Faraday identified the solid electrolytes silver sulfide and lead(II) fluoride, the base of solid-state ionics.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
+            "title": "Solid-state battery"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1986",
+          "event": "Keiichi Kanehori is credited with the earliest thin-film solid-state battery with a lithium electrolyte (related Solid State Ionics paper dated 1983).",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Solid-state_battery",
+            "title": "Solid-state battery"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1992-02",
+          "event": "ORNL builds rechargeable thin-film cells with a lithium anode, a sputtered amorphous lithium phosphate nitride (LiPON) solid electrolyte and an amorphous vanadium oxide cathode: 3.6-3.7 V, 130 µAh/cm2.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/10133440",
+            "title": "New amorphous thin-film lithium electrolyte and rechargeable microbattery"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2012-09",
+          "event": "Toyota demonstrates a prototype all-solid-state lithium battery with the sulfide superionic electrolyte Li10GeP2S12 as the power source for an electric scooter at a green technology seminar.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://phys.org/news/2012-09-toyota-solid-state-lithium-superionic.html",
+            "title": "Toyota shows off all solid state lithium superionic conductor based prototype battery"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2020-08",
+          "event": "Toyota gets license plate registration for a vehicle with an all-solid-state battery and conducts test drives on public roads (reported 2021-09).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.thedrive.com/news/42287/toyota-is-road-testing-a-prototype-solid-state-battery-ev",
+            "title": "Toyota Is Road Testing a Prototype Solid-State Battery EV"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2011,
+          "statement": "High-energy cells for cheaper electric cars",
+          "verdict": null,
+          "about": {
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2011-003"
+        },
+        {
+          "year": 2023,
+          "statement": "The lithium-ion battery is almost ubiquitous in phones, computers, and electric vehicles.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-117"
+        },
+        {
+          "year": 2024,
+          "statement": "Introducing a groundbreaking leap in making battery-powered flight a reality, NASA’s Solid-state Architecture Batteries for Enhanced Rechargeability and Safety (SABERS) team has unveiled a sulfur selenium prototype battery with a high energy density of 500 watt-hours per kilogram.",
+          "verdict": null,
+          "about": {
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-307"
+        },
+        {
+          "year": 2025,
+          "statement": "Solid-state batteries replace conventional liquid electrolytes with solid materials, improving safety, lifespan, and energy density for electric vehicles (EVs) and grid storage.",
+          "verdict": null,
+          "about": {
+            "title": "Solid-State Batteries",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-337"
         }
       ]
     },
