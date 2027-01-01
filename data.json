@@ -7811,6 +7811,8 @@
         "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "Distributed sensors and smart meters feed grid measurements to the algorithms, which use machine learning to spot anomalies. When a fault appears, the software diagnoses it and isolates the affected section. It then calculates a new route for power that keeps the rest of the system stable.",
         "The aim is shorter outages, because the network reconfigures itself instead of waiting for people to find the fault and switch lines. The same monitoring can flag degrading equipment, so crews can repair it before it fails."
       ],
@@ -7887,6 +7889,8 @@
         "caption": "Its electronics also regulate voltage, isolate the two sides and let power flow both ways, for AC or DC."
       },
       "description": [
+        "A prototype works in real conditions, but we found no use outside tests.",
+        "No record yet: Cost, Fiction.",
         "A solid-state transformer converts incoming power in stages and switches it at a frequency far above that of the grid. High frequency allows a much smaller magnetic core, which still isolates the two sides. Control electronics regulate the output voltage and steer power in either direction, with AC or DC connections.",
         "The job is to link grids, chargers, solar panels, storage and data centers while actively controlling voltage, which a passive transformer cannot do. Its limit comes from the electronics: the design can fail in more ways than an iron-core transformer, especially under grid faults."
       ],
@@ -7983,6 +7987,8 @@
         "caption": "Each new reading revises the forecast, which helps utilities decide which power plants to run."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The forecasting model, typically a deep neural network, takes in past demand, weather, consumer behavior, the layout of the grid and live sensor readings. It learns how these factors combine, including effects that do not rise in a straight line. Its output is the expected load over several time spans, revised as new readings arrive.",
         "Grid operators and utilities use the forecasts to decide which power plants to run and when to ask customers to use less. Unlike methods built on historical averages and simple statistics, the model can follow many interacting causes of demand at once."
       ],
@@ -8067,6 +8073,8 @@
         "caption": "Stored renewable surplus can cover periods of low generation, so fossil fuel peaker plants can be retired."
       },
       "description": [
+        "It is fully proven, and early adopters use it.",
+        "No record yet: Dependencies.",
         "Long-duration storage takes surplus electricity, keeps it in another form and turns it back into power later. Pumped hydro lifts water to a higher reservoir, and compressed air systems push air into underground caverns. Both drive turbines on release. Flow batteries circulate liquid electrolytes, and larger tanks add storage capacity. Iron-air batteries work by reversible rusting.",
         "The purpose is to cover long stretches of weak wind and sun, so grids rely less on fossil peaker plants and waste less renewable power."
       ],
@@ -8203,6 +8211,8 @@
         "caption": "Power is generated and distributed on site, and the containerized format cuts deployment from months to weeks."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Rules, Fiction, Dependencies.",
         "One or two containers hold the main equipment of the mini-grid, including batteries, inverters and controls. They are delivered to the site, installed and connected to solar panels. The batteries store energy from the panels, and local wires carry power to nearby homes and businesses.",
         "These systems bring electricity to places such as villages without a national grid connection. Assembling the equipment in advance shortens the work on site, compared with designing and building each power station individually."
       ],
@@ -8264,6 +8274,8 @@
     "tech:800-volt-dc-power-distribution-in-data-centers-84d1f697-76af-503f-9bab-e3517ac48ab3": {
       "level": 7,
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A single stage converts the grid's alternating current into high-voltage direct current for the racks. This equipment can sit in a power rack beside the computers, or convert medium-voltage grid power for a whole hall. Higher voltage means less current for the same power, so conductors can be thinner.",
         "The design feeds dense AI racks with less copper and fewer conversions than lower-voltage distribution. Its limit is protection: direct current never passes through zero, which makes faults hard to interrupt, and fault current can rise within microseconds."
       ]
@@ -8271,6 +8283,8 @@
     "tech:ambient-loop-heat-networks-ab320797-de67-5ad4-a7a3-53e5f825c0b9": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Pipes in an ambient-loop network carry water at roughly 5 to 30 °C. A heat pump in each building draws heat from the loop or puts heat into it, raising or lowering the temperature as needed. Heat rejected by one building's cooling can therefore warm another. Mine water and data centers can also feed the loop.",
         "One shared loop supplies both heating and cooling and loses less heat than a hot-water network. It works best where the two demands are similar in size. The design depends on an extensive pipe network, which suits dense areas where many buildings connect."
       ]
@@ -8283,6 +8297,8 @@
         "caption": "In favorable weather, existing lines can carry up to 30% more power, which helps utilities defer upgrades."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Fiction, Dependencies.",
         "Sensors along the line track the temperature and sag of the conductor, the wire that carries the power. They also measure air temperature, wind and sunlight. Algorithms combine these readings with weather forecasts to calculate the ampacity, the highest current the line can safely carry. Grid operators use that figure when they dispatch power and manage congestion.",
         "A fixed rating assumes hot, still, sunny weather, while dynamic rating lets existing lines carry more when conditions cool them. This relieves bottlenecks without building new lines. The extra room depends on the weather, and other equipment connected to the line can cap how much of it is usable."
       ],
@@ -8379,6 +8395,8 @@
         "caption": "Real-time data keeps the replica current, and physics models with machine learning predict what a failure or a fix would do."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Adoption, Fiction, Dependencies.",
         "The twin takes in readings from grid control systems, smart meters and weather sensors, along with records of the equipment. Physics-based models calculate how power flows, how equipment heats and how generators respond. Machine learning finds patterns in the data and predicts the states the system is heading toward.",
         "Grid operators use the replica to rehearse the loss of a line or generator without putting equipment or service at risk. It also helps them judge proposed investments, check new control methods and schedule maintenance according to the actual wear on equipment."
       ],
@@ -8460,6 +8478,8 @@
     "tech:grid-flexible-ai-computing-c593e0fd-d37f-5d24-abd3-c625a67e2c92": {
       "level": 8,
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "The control software receives a signal from a utility or grid operator. It then pauses or delays low-priority jobs, gives some jobs fewer processors, limits processor power or moves work to another site. Urgent services keep running throughout.",
         "The purpose is to turn down the computing work itself, rather than cover demand with batteries or generators at the data center. The design limits how far the load can drop, because only work that can slow, wait or move is free to cut."
       ]
@@ -8472,6 +8492,8 @@
         "caption": "Its software behaves like a spinning generator, so it can keep an islanded grid running."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction.",
         "A grid-forming inverter's control software sets the voltage and frequency at its connection, instead of copying a signal already on the grid. Algorithms make it behave like a spinning generator, including inertia, which is resistance to sudden frequency changes. Fast current limiting restrains its output during faults.",
         "These inverters help keep grids stable where few spinning generators are running. They can also run an isolated section of grid and restart a network after a blackout, which inverters that only follow the grid are not designed to do."
       ],
@@ -8568,6 +8590,8 @@
         "caption": "It takes more when renewable power is abundant and eases off when supply is short, which helps stabilise the grid."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "Control systems watch grid frequency, voltage and price signals and adjust production automatically. An aluminum smelter can briefly reduce the current to its electrolytic cells. A data center can move computing work to another time or place, or change how it runs its cooling.",
         "Flexible demand helps balance a grid with much wind and solar power, using more when supply is plentiful and less when it is short. The limit is the process itself: a plant can only shift as far and as long as its equipment and output allow."
       ],
@@ -8594,7 +8618,7 @@
         },
         {
           "level": 5,
-          "reached_on": "2005-07-28",
+          "reached_on": "2006",
           "event": "The EU CRISP project field test used PowerMatcher to steer flexible local installations and cut the imbalance of a portfolio with a wind farm by over 40%.",
           "confidence": "medium",
           "source": {
@@ -8629,6 +8653,8 @@
     "tech:liquid-cooling-for-data-centers-7520c266-795f-4ae5-95a9-cc8ede19fce1": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "In direct-to-chip cooling, coolant flows through a cold plate on each hot processor and picks up its heat. A distribution unit then passes that heat to the building's water loop. In immersion cooling, servers sit in a bath of fluid that does not conduct electricity.",
         "Liquids carry far more heat than air, which suits densely packed racks of powerful chips. The loop can run with warmer water, so chillers can often be reduced or removed. Bringing fluid to the hardware adds maintenance work and, in piped systems, a risk of coolant leaks."
       ],
@@ -8653,6 +8679,8 @@
         "caption": "Stored renewable surplus can cover periods of low generation, so fossil fuel peaker plants can be retired."
       },
       "description": [
+        "It is fully proven, and early adopters use it.",
+        "No record yet: Dependencies.",
         "Long-duration storage takes surplus electricity, keeps it in another form and turns it back into power later. Pumped hydro lifts water to a higher reservoir, and compressed air systems push air into underground caverns. Both drive turbines on release. Flow batteries circulate liquid electrolytes, and larger tanks add storage capacity. Iron-air batteries work by reversible rusting.",
         "The purpose is to cover long stretches of weak wind and sun, so grids rely less on fossil peaker plants and waste less renewable power."
       ],
@@ -8789,6 +8817,8 @@
         "caption": "Critical facilities such as hospitals can stay powered while grid-forming inverters hold voltage and frequency stable."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A microgrid links sources such as solar panels, wind turbines, batteries and backup generators within a defined area. Local controllers manage each asset, while a higher-level system coordinates them. When the main grid fails, the microgrid disconnects and runs as an island. Grid-forming inverters then hold voltage and frequency stable.",
         "The job is to keep places such as hospitals, water plants and emergency centers powered when a wider blackout hits. With renewables and storage, a microgrid can ride through long outages with less reliance on fuel deliveries than backup generators need."
       ],
@@ -8890,6 +8920,8 @@
     "tech:sovereign-cloud-computing-infrastructure-adce156b-5c86-4e6a-b85f-e5b98c140484": {
       "level": 9,
       "description": [
+        "It is fully proven, and early adopters use it in the European Union: 15% of European cloud computing market.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A sovereign cloud provides computing, storage and databases from data centers inside the chosen jurisdiction. Local staff and local legal entities run it. It is kept separate from the provider's other cloud regions and may be built to keep working if outside links are cut.",
         "Public bodies and other buyers use this design to control who can reach their systems and which law applies. Sovereignty remains a matter of degree. A separated cloud still depends on any foreign parent company, and on chips and software made elsewhere."
       ],
@@ -8954,6 +8986,8 @@
         "caption": "Blade angle and rotor speed change with the wind, and the electricity output changes with the weather."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 8.1% of global electricity generation.",
+        "No record yet: Dependencies.",
         "Each onshore wind turbine carries three blades on a steel tower. The wind pushes the blades, which turn a shaft and a generator inside the housing at the top. Most modern turbines adjust blade angle and rotor speed as the wind changes. A wind farm groups turbines that share roads and cables.",
         "Onshore wind supplies electricity to the grid, and taller towers with longer blades capture more energy at a site. Its output follows the weather, so the grid needs other plants, storage or flexible demand to balance it."
       ],
