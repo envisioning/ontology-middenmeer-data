@@ -7907,12 +7907,12 @@
         },
         {
           "level": 3,
-          "reached_on": "1995-08",
-          "event": "EPRI report on a hardware proof of concept of the solid-state transformer: an AC/AC switchmode regulator with buck and buck-boost stages and bidirectional switches. It concludes the concept is feasible.",
-          "confidence": "medium",
+          "reached_on": "1971-07",
+          "event": "William McMurray of General Electric published a thyristor \"electronic transformer\" that turns a low-frequency voltage into a roughly 10,000 Hz wave, passes it through a small isolating transformer and rebuilds it at the output. The paper reports experimental data confirming the theory.",
+          "confidence": "high",
           "source": {
-            "url": "https://www.osti.gov/biblio/106457-proof-principle-solid-state-transformer-ac-ac-switchmode-regulator-final-report",
-            "title": "Proof of principle of the solid-state transformer: The AC/AC switchmode regulator. Final report"
+            "url": "https://colab.ws/articles/10.1109%2FTIGA.1971.4181326",
+            "title": "The Thyristor Electronic Transformer: a Power Converter Using a High-Frequency Link"
           }
         },
         {
@@ -8278,6 +8278,38 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "A single stage converts the grid's alternating current into high-voltage direct current for the racks. This equipment can sit in a power rack beside the computers, or convert medium-voltage grid power for a whole hall. Higher voltage means less current for the same power, so conductors can be thinner.",
         "The design feeds dense AI racks with less copper and fewer conversions than lower-voltage distribution. Its limit is protection: direct current never passes through zero, which makes faults hard to interrupt, and fault current can rise within microseconds."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1999",
+          "event": "Yamashita, Muroyama, Furubo and Ohtsu published a design case for a 270 V DC power supply system serving both telecom and data equipment cabinets, an early high-voltage DC proposal.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://doi.org/10.1109/intlec.1999.794002",
+            "title": "270 V DC system-a highly efficient and reliable power supply system for both telecom and datacom systems"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2025-08",
+          "event": "Jinpan Technology completed the design and build of a solid-state transformer prototype for 800 V DC data center power supply.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.sohu.com/a/1081818104_122121789",
+            "title": "金盘科技：2025年8月完成HVDC 800V固态变压器样机"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2026-02",
+          "event": "Data center operator Chindata put Delta's solid-state transformer into its North China site, which steps medium-voltage grid power down to DC outputs of up to 800 V.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://brandnews.deltaww.com/EN/SpecialDetail/12748",
+            "title": "Delta special report"
+          }
+        }
       ]
     },
     "tech:ambient-loop-heat-networks-ab320797-de67-5ad4-a7a3-53e5f825c0b9": {
@@ -8287,6 +8319,48 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Pipes in an ambient-loop network carry water at roughly 5 to 30 °C. A heat pump in each building draws heat from the loop or puts heat into it, raising or lowering the temperature as needed. Heat rejected by one building's cooling can therefore warm another. Mine water and data centers can also feed the loop.",
         "One shared loop supplies both heating and cooling and loses less heat than a hot-water network. It works best where the two demands are similar in size. The design depends on an extensive pipe network, which suits dense areas where many buildings connect."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1951-09-10",
+          "event": "William S. Stair of York Corporation filed a patent for a building system in which room heat pumps take heat from, or reject it to, one shared circulating liquid loop.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US2715514A/en",
+            "title": "US2715514A - Air conditioning system"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2008-10",
+          "event": "The municipality of Heerlen started operating a low-temperature district system that uses water from flooded coal mines to heat and cool buildings.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Minewater_Project",
+            "title": "Minewater Project"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2017-06-16",
+          "event": "Glen Dimplex launched the Zeroth Energy System, a commercial ambient-loop product with a heat pump in each apartment for heating and cooling.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://phpionline.co.uk/feature-articles/glen-dimplex-launches-zeroth-energy-system/",
+            "title": "Glen Dimplex launches Zeroth Energy System"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2019",
+          "event": "A peer-reviewed survey by Buffa and colleagues examined 40 networks of this type already operating in Europe, with Germany and Switzerland leading.",
+          "confidence": "high",
+          "source": {
+            "url": "https://econpapers.repec.org/RePEc:eee:rensus:v:104:y:2019:i:c:p:504-522",
+            "title": "5th generation district heating and cooling systems: A review of existing cases in Europe"
+          }
+        }
       ]
     },
     "tech:dynamic-line-rating-dlr-da0e8b83-a177-451c-8ae4-bfa3060b1d1c": {
@@ -8355,12 +8429,12 @@
         },
         {
           "level": 8,
-          "reached_on": "2014-11",
-          "event": "Elia awarded Ampacimon a contract for real-time DLR sensors and forecast software for eight cross-border interconnectors. The project was operational in November 2014.",
+          "reached_on": "2000",
+          "event": "A trade article reported that several competing dynamic equipment rating systems were on the market, while utilities such as BC Hydro and Salt River Project ran EPRI's DTCR rating system on their lines and cables.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.tdworld.com/overhead-transmission/article/20969403/dynamic-ratings-increase-efficiency",
-            "title": "Dynamic Ratings Increase Efficiency"
+            "url": "https://go.gale.com/ps/i.do?asid=33ff10ef&id=GALE%7CA62793323&it=r&p=AONE&sid=AONE&u=googlescholar&v=2.1",
+            "title": "Dynamic Ratings Boost Transmission Margins"
           }
         }
       ],
@@ -8482,6 +8556,78 @@
         "No record yet: Cost, Rules, Adoption, Fiction, Dependencies.",
         "The control software receives a signal from a utility or grid operator. It then pauses or delays low-priority jobs, gives some jobs fewer processors, limits processor power or moves work to another site. Urgent services keep running throughout.",
         "The purpose is to turn down the computing work itself, rather than cover demand with batteries or generators at the data center. The design limits how far the load can drop, because only work that can slow, wait or move is free to cut."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2010-01",
+          "event": "Lawrence Berkeley National Laboratory set out how data centers could take part in automated demand response, with virtualization of IT equipment as the largest opportunity to reduce load.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://gridintegration.lbl.gov/publications/demand-response-and-open-automated",
+            "title": "Demand Response and Open Automated Demand Response Opportunities for Data Centers"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "2011-03",
+          "event": "University of Massachusetts Amherst researchers presented Blink, which switches servers in a cluster between active and inactive states so that their power draw follows a limited, changing power supply.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.sciweavers.org/node/330010",
+            "title": "Blink: managing server clusters on intermittent power"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2012-01-17",
+          "event": "UC Berkeley researchers reported a prototype computing cluster whose power use adapts, and studied a grid-aware scheduler for it using cluster traces and wind farm data.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www2.eecs.berkeley.edu/Pubs/TechRpts/2012/EECS-2012-13.html",
+            "title": "Design and Evaluation of an Energy Agile Computing Cluster"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2012-08",
+          "event": "Lawrence Berkeley National Laboratory reported field tests of demand response in California data centers, including IT load shedding and moving load between sites.",
+          "confidence": "high",
+          "source": {
+            "url": "https://eta-publications.lbl.gov/publications/demand-response-opportunities-and",
+            "title": "Demand Response Opportunities and Enabling Technologies for Data Centers: Findings From Field Studies"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2023-10-04",
+          "event": "Google said it had developed and piloted a way to cut data center power during grid stress by shifting non-urgent computing tasks to other times and places.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cloud.google.com/blog/products/infrastructure/using-demand-response-to-reduce-data-center-power-consumption",
+            "title": "Using demand response to reduce data center power consumption"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2024",
+          "event": "Google reduced the power demand of machine learning workloads during three grid events in a demonstration with Omaha Public Power District.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.latitudemedia.com/news/google-expands-demand-response-to-target-machine-learning-workloads/",
+            "title": null
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2025-08-04",
+          "event": "Google signed utility agreements with Indiana Michigan Power and the Tennessee Valley Authority to provide data center demand response by targeting machine learning workloads.",
+          "confidence": "high",
+          "source": {
+            "url": "https://blog.google/inside-google/infrastructure/how-were-making-data-centers-more-flexible-to-benefit-power-grids/",
+            "title": "How we’re making data centers more flexible to benefit power grids"
+          }
+        }
       ]
     },
     "tech:grid-forming-inverters-046bb48b-2274-4444-a159-6f5ed0a9f1f4": {
@@ -8509,63 +8655,13 @@
           }
         },
         {
-          "level": 3,
-          "reached_on": "2007-10",
-          "event": "Beck and Hesse apply the virtual synchronous machine (VISMA), an inverter emulating a synchronous generator, at the 9th Int. Conf. on Electrical Power Quality and Utilisation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.mdpi.com/1996-1073/13/10/2589",
-            "title": "Grid-forming inverter review (Energies 2020, 13(10), 2589)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2010-05",
-          "event": "Zhong and Weiss publish the synchronverter, an inverter that mimics a synchronous generator. Its abstract reports simulation and experimental results, with a low-voltage, low-power unit tested on a grid.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ablesci.com/scholar/paper?id=3DmpjpV6E",
-            "title": "Synchronverters: Inverters That Mimic Synchronous Generators"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2016-12-27",
-          "event": "The last PV unit with virtual synchronous machine control is connected and commissioned at the State Grid wind-solar-storage station in Zhangbei. The world's first VSM demonstration project starts trial operation.",
-          "confidence": "high",
-          "source": {
-            "url": "http://paper.people.com.cn/zgnyb/html/2017-01/02/content_1740630.htm",
-            "title": "虚拟同步机示范工程投运"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-12-27",
-          "event": "State Grid commissions the world's first renewable station with virtual synchronous machine function in Zhangbei: 59 retrofitted wind turbines (118 MW), 24 PV inverters (12 MW) and two new 5 MW station-type VSMs.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.escn.com.cn/news/show-486704.html",
-            "title": "世界首个具备虚拟同步机功能新能源电站建成投运"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2018-09",
-          "event": "ElectraNet's Dalrymple North 30 MW/8 MWh battery on the Yorke Peninsula ran in islanding mode and supplied local consumers cut off from the main grid, while AGL's Wattle Point wind farm output was set to zero. Commissioning was still under way.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://reneweconomy.com.au/south-australias-second-big-battery-takes-peninsula-off-grid-as-tests-continue-83320",
-            "title": "South Australia's second big battery takes peninsula off grid as tests continue"
-          }
-        },
-        {
           "level": 8,
-          "reached_on": "2022-07-27",
-          "event": "AEMO approves Neoen's Hornsdale Power Reserve to provide inertia services with Tesla grid-forming Virtual Machine Mode (about 2,000 MWs equivalent inertia).",
+          "reached_on": "2001",
+          "event": "SMA launched the Sunny Island, a battery inverter that lets users build their own grid where connecting to the main network is too expensive.",
           "confidence": "medium",
           "source": {
-            "url": "http://www.pv-magazine.com/2022/07/27/tesla-big-battery-begins-providing-inertia-grid-services-at-scale-in-world-first-in-australia/",
-            "title": "Tesla big battery begins providing inertia grid services at scale in world first in Australia"
+            "url": "https://www.sma-sunny.com/en/sma-has-turned-30/",
+            "title": "SMA has turned 30"
           }
         }
       ],
@@ -8657,6 +8753,78 @@
         "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "In direct-to-chip cooling, coolant flows through a cold plate on each hot processor and picks up its heat. A distribution unit then passes that heat to the building's water loop. In immersion cooling, servers sit in a bath of fluid that does not conduct electricity.",
         "Liquids carry far more heat than air, which suits densely packed racks of powerful chips. The loop can run with warmer water, so chillers can often be reduced or removed. Bringing fluid to the hardware adds maintenance work and, in piped systems, a risk of coolant leaks."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1934",
+          "event": "Shiro Nukiyama published measurements of how much heat passes from hot metal into boiling water, the boiling behaviour that later liquid cooling of electronics draws on.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.intechopen.com/chapters/89015",
+            "title": "Chapter on boiling heat transfer citing Nukiyama (1934)"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1949-04-13",
+          "event": "Albert D. Greene filed a patent for cooling electronic equipment by putting a dielectric liquid refrigerant in direct contact with its circuit elements, then condensing and reusing the vapour.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US2643282",
+            "title": "US2643282A: Electronic equipment cooling means"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1963-02-06",
+          "event": "Ariel R. Davis filed a patent reporting that rectifiers cooled by a boiling non-conductive liquid ran for sustained periods at well above their rated current.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US3270250",
+            "title": "US3270250A: Liquid vapor cooling of electrical components"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1968",
+          "event": "At IBM's Advanced Computing System project, Bill Mooney built a precursor computer system with circuit boards in a fluorocarbon-liquid-cooled thermal module.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://mark.people.clemson.edu/acs_technical.html",
+            "title": "Technical Description of IBM ACS Project"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1976-03",
+          "event": "The first Cray-1 supercomputer, cooled by liquid Freon in pipes, was installed at Los Alamos Scientific Laboratory for a trial period.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cray-history.net/2021/07/28/serial-number-1/",
+            "title": "Serial Number 1 aka SN1"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "1980-11-12",
+          "event": "IBM introduced the 3081 mainframe, whose processor chips sat in Thermal Conduction Modules fitted with water-cooled cold plates.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/IBM_308X",
+            "title": "IBM 308X"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "1987",
+          "event": "A Datamation list of mainframe makers showed that companies using liquid cooling earned 92% of mainframe revenue.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.electronics-cooling.com/2005/08/liquid-cooling-is-back/",
+            "title": "Liquid Cooling is Back"
+          }
+        }
       ],
       "forecasts": [
         {
